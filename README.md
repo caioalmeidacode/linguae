@@ -8,7 +8,7 @@ Language course for Windows: Latin, English, Japanese and French, with lessons, 
 | --- | --- |
 | Body, Time, Colors, Greetings, Pronouns, Family and friends, Actions, Buying and money, Food and drink, Weapons | Words with voice, transcription, grammar and picture; sentences that use them; notes on the language |
 | Numbers and math | Numbers, ordinals, operations, fractions, shapes; drills with random numbers; Roman numerals and kanji; any number up to 999,999 in the four languages |
-| Judo (Japanese) | Words of the dojo, the 62 throws, holds, chokes and locks of the notebook with Kodokan videos, rules and history, exam of each belt from white and gray to purple |
+| Judo (Japanese) | Words of the dojo; 62 throws, holds, chokes and locks with video, 60 of them by the Kodokan; rules and history; exam of each belt from white and gray to purple |
 
 | Language | Detail |
 | --- | --- |

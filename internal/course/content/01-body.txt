@@ -1,0 +1,270 @@
+module body | Body | Corpo | noun
+picture muscular-torso
+about From the head to the feet | Da cabeça aos pés
+
+lesson Head and face | Cabeça e rosto
+
+head | head | cabeça | head
+  la caput, capitis | n.
+  la! The root of capital, captain and decapitate. | Raiz de capital, capitão e decapitar.
+  ja {頭:あたま} | 3
+  ja! Atama is also the mind: atama ga ii means "clever". | Atama também é a mente: atama ga ii quer dizer "inteligente".
+  fr la tête | f.
+  fr! The circumflex marks a lost s: teste became tête, close to "testa". | O circunflexo marca um s que sumiu: teste virou tête, parente de "testa".
+
+hair | hair | cabelo | hair-strands
+  la capillus, capillī | m.
+  la! One hair is capillus; for the whole head, capillī. | Um fio é capillus; para o cabelo todo, capillī.
+  en hair
+  en! Não tem plural quando é o cabelo da cabeça: my hair is long. Hairs são fios soltos.
+  ja {髪:かみ} | 2
+  ja! Same sounds as paper (kami). Kami no ke is also common. | Mesmo som de papel (kami). Kami no ke também é comum.
+  ja~ {髪:かみ}の{毛:け}
+  fr les cheveux | m. pl.
+  fr! Always plural for the hair on the head. Un cheveu is a single hair. | Sempre no plural para o cabelo da cabeça. Un cheveu é um fio só.
+
+face | face | rosto
+  la faciēs, faciēī | f.
+  la~ vultus, ōs
+  ja {顔:かお} | 0
+  fr le visage | m.
+  fr! False friend: la figure is also the face, not a figure. | Falso amigo: la figure também é o rosto, e não uma figura.
+  fr~ la figure
+
+eye | eye | olho | eyeball
+  la oculus, oculī | m.
+  ja {目:め} | 1
+  fr l'œil | m.
+  fr! Irregular plural: un œil, des yeux. | Plural irregular: un œil, des yeux.
+
+ear | ear | orelha | human-ear
+  la auris, auris | f. | aurium
+  la! Auscultō, I listen closely, is built on auris. | Auscultō, escuto com atenção, vem de auris: daí auscultar.
+  ja {耳:みみ} | 2
+  fr l'oreille | f.
+
+nose | nose | nariz | nose-side
+  la nāsus, nāsī | m.
+  ja {鼻:はな} | 0
+  ja! Flower is also hana (花). Before a particle the pitch differs: hana ga (nose) stays high, hana ga (flower) falls. | Flor também é hana (花). Antes de uma partícula o tom muda: em nariz ele continua alto, em flor ele cai.
+  fr le nez | m.
+  fr! The z is silent and the plural is the same: les nez. | O z não se pronuncia e o plural é igual: les nez.
+
+mouth | mouth | boca | lips
+  la ōs, ōris | n. | —
+  la! Long ō: mouth. Short o, os, ossis: bone. | Ō longo: boca. O breve, os, ossis: osso.
+  ja {口:くち} | 0
+  fr la bouche | f.
+
+lesson From tooth to elbow | Do dente ao cotovelo
+
+tooth | tooth | dente | tooth
+  la dēns, dentis | m. | dentium
+  en tooth, teeth
+  en! Plural irregular: one tooth, two teeth.
+  ja {歯:は} | 1
+  fr la dent | f.
+  fr! Feminine in French: une dent. | Em francês é feminino: une dent.
+
+tongue | tongue | língua (da boca) | tongue
+  la lingua, linguae | f.
+  la! Tongue and language. Linguae is the plural: tongues, languages. | Língua e idioma. Linguae é o plural: línguas.
+  en! O final -ue não se pronuncia. Idioma é language; tongue fica para a boca e para mother tongue.
+  ja {舌:した} | 2
+  fr la langue | f.
+  fr! Also "language": la langue latine. | Também é idioma: la langue latine.
+
+neck | neck | pescoço
+  la collum, collī | n.
+  ja {首:くび} | 0
+  ja! Kubi ni naru, "to become a neck", means to be fired. | Kubi ni naru, "virar pescoço", quer dizer ser demitido.
+  fr le cou | m.
+  fr! Same sound as le coup (blow) and le coût (cost). | Mesmo som de le coup (golpe) e le coût (custo).
+
+shoulder | shoulder | ombro
+  la umerus, umerī | m.
+  ja {肩:かた} | 1
+  ja! The kata of kata-guruma. | O kata de kata-guruma.
+  fr l'épaule | f.
+
+arm | arm | braço | arm
+  la bracchium, bracchiī | n.
+  en! No plural, arms também são armas.
+  ja {腕:うで} | 2
+  ja! In judo: ude-garami, ude-gatame. | No judô: ude-garami, ude-gatame.
+  fr le bras | m.
+  fr! The s is silent, singular and plural. | O s não se pronuncia, nem no singular nem no plural.
+
+elbow | elbow | cotovelo
+  la cubitum, cubitī | n.
+  la~ cubitus
+  ja {肘:ひじ} | 2
+  fr le coude | m.
+
+lesson Hand and trunk | Mão e tronco
+
+hand | hand | mão | hand
+  la manus, manūs | f.
+  la! Fourth declension and feminine, against the look of its ending. | Quarta declinação e feminino, apesar da terminação.
+  ja {手:て} | 1
+  fr la main | f.
+
+finger | finger | dedo
+  la digitus, digitī | m.
+  la! Digital and digit come from counting on the fingers. | Digital e dígito vêm de contar nos dedos.
+  en! Só o dedo da mão. O do pé é toe.
+  ja {指:ゆび} | 2
+  fr le doigt | m.
+  fr! Say only "dwa": g and t are silent. | Fala-se só "duá": o g e o t são mudos.
+
+chest | chest | peito | muscular-torso
+  la pectus, pectoris | n.
+  ja {胸:むね} | 2
+  fr la poitrine | f.
+
+back | back | costas
+  la tergum, tergī | n.
+  la~ dorsum
+  en! Singular em inglês: my back hurts.
+  ja {背中:せなか} | 0
+  fr le dos | m.
+  fr! Singular, with a silent s: j'ai mal au dos. | Singular, com s mudo: j'ai mal au dos.
+
+belly | belly | barriga
+  la venter, ventris | m. | ventrium
+  en~ stomach
+  en! No dia a dia, "minha barriga dói" é my stomach hurts.
+  ja お{腹:なか} | 0
+  ja! Hara is the blunt word and the one of martial arts: hara-gatame. | Hara é a palavra crua, e a das artes marciais: hara-gatame.
+  fr le ventre | m.
+
+heart | heart | coração | hearts
+  la cor, cordis | n. | cordium
+  la! To record comes from recordārī, to call back to the heart. | Recordar vem de recordārī, trazer de volta ao coração. Decorar também vem de cor.
+  ja {心臓:しんぞう} | 0
+  ja! The organ. The heart that feels is 心 (kokoro). | O órgão. O coração que sente é 心 (kokoro).
+  fr le cœur | m.
+
+lesson Legs, skin and bone | Pernas, pele e osso
+
+leg | leg | perna | leg
+  la crūs, crūris | n.
+  ja {脚:あし} | 2
+  ja! Ashi is the whole limb. Written 脚 for the leg and 足 for the foot. | Ashi é o membro inteiro. Escreve-se 脚 para a perna e 足 para o pé.
+  fr la jambe | f.
+
+knee | knee | joelho | knee-cap
+  la genū, genūs | n.
+  en! O k não se pronuncia, como em know e knife.
+  ja {膝:ひざ} | 0
+  ja! In judo: hiza-guruma. | No judô: hiza-guruma.
+  fr le genou | m.
+  fr! Plural with x: les genoux. | Plural com x: les genoux.
+
+foot | foot | pé | barefoot
+  la pēs, pedis | m.
+  en foot, feet
+  en! Plural irregular: one foot, two feet.
+  ja {足:あし} | 2
+  ja! In judo: ashi-waza, foot and leg techniques. | No judô: ashi-waza, técnicas de pé e perna.
+  fr le pied | m.
+  fr! The d is silent. | O d é mudo.
+
+skin | skin | pele
+  la cutis, cutis | f. | cutium
+  ja {皮膚:ひふ} | 1
+  ja~ {肌:はだ}
+  ja! Medical and neutral. For the look and feel of skin, 肌 (hada). | Neutro e médico. Para a aparência e o toque da pele, 肌 (hada).
+  fr la peau | f.
+
+bone | bone | osso | crossed-bones
+  la os, ossis | n. | ossium
+  ja {骨:ほね} | 2
+  fr l'os | m.
+  fr! The s is heard in the singular (un os) and lost in the plural (des os, "o"). | O s soa no singular (un os) e some no plural (des os, "ô").
+
+blood | blood | sangue | drop
+  la sanguis, sanguinis | m. | sg
+  en! Rima com mud, não com food.
+  ja {血:ち} | 0
+  fr le sang | m.
+  fr! The g is silent: it sounds like sans (without). | O g é mudo: soa igual a sans (sem).
+
+say head | My head hurts. | Minha cabeça dói.
+  la Caput mihi dolet.
+  ja {頭:あたま} が {痛:いた}い です。
+  fr J'ai mal à la tête.
+
+say eye | She has blue eyes. | Ela tem olhos azuis.
+  la Oculōs caeruleōs habet.
+  ja {彼女:かのじょ} は {目:め} が {青:あお}い です。
+  fr Elle a les yeux bleus.
+
+say mouth | Open your mouth. | Abra a boca.
+  la Aperī ōs.
+  ja {口:くち} を {開:あ}けて ください。
+  fr Ouvre la bouche.
+
+say hand | Wash your hands. | Lave as mãos.
+  la Lavā manūs.
+  ja {手:て} を {洗:あら}って ください。
+  fr Lave-toi les mains.
+
+say heart chest | The heart is in the chest. | O coração fica no peito.
+  la Cor in pectore est.
+  ja {心臓:しんぞう} は {胸:むね} の {中:なか} に あります。
+  fr Le cœur est dans la poitrine.
+
+say tongue | The dog has a long tongue. | O cachorro tem a língua comprida.
+  la Canis linguam longam habet.
+  ja その {犬:いぬ} は {舌:した} が {長:なが}い です。
+  fr Le chien a une longue langue.
+
+say eye ear | We see with our eyes and hear with our ears. | Vemos com os olhos e ouvimos com os ouvidos.
+  la Oculīs vidēmus, auribus audīmus.
+  ja {目:め} で {見:み}て、 {耳:みみ} で {聞:き}きます。
+  fr On voit avec les yeux et on entend avec les oreilles.
+
+say blood | Blood is red. | O sangue é vermelho.
+  la Sanguis ruber est.
+  ja {血:ち} は {赤:あか}い です。
+  fr Le sang est rouge.
+
+say hair | Her hair is long. | O cabelo dela é comprido.
+  la Capillī eius longī sunt.
+  ja {彼女:かのじょ} の {髪:かみ} は {長:なが}い です。
+  fr Ses cheveux sont longs.
+
+say knee | Bend your knees. | Dobre os joelhos.
+  la Flecte genua.
+  ja {膝:ひざ} を {曲:ま}げて ください。
+  fr Plie les genoux.
+
+guide la | No articles | Sem artigos
+  en Latin has no word for "the" or "a": caput is head, a head or the head. The context tells.
+  pt O latim não tem artigo: caput é cabeça, uma cabeça ou a cabeça. O contexto diz qual.
+guide la | Learn two forms | Aprenda duas formas
+  en A dictionary gives caput, capitis: the subject form and the "of" form. The second one shows the real stem, capit-, used in every other case.
+  pt O dicionário dá caput, capitis: a forma do sujeito e a forma "de". A segunda mostra o radical de verdade, capit-, usado em todos os outros casos.
+guide la | The ending does the work | Quem manda é a terminação
+  en The hand that acts is manus; the hand that is washed is manum. Word order is free because the ending says who does what.
+  pt A mão que age é manus; a mão que é lavada é manum. A ordem das palavras é livre porque a terminação diz quem faz o quê.
+
+guide en | My, your, his | Sempre com possessivo
+  pt O inglês diz de quem é a parte do corpo: I wash my hands, he broke his arm. Em português bastam "as mãos", "o braço".
+guide en | Hurt | Doer
+  pt A parte do corpo é o sujeito: my head hurts, my knees hurt. No singular o verbo leva s.
+
+guide ja | One word, one or many | Uma palavra, um ou vários
+  en Japanese nouns have no plural, gender or article: 目 is an eye, the eye or eyes.
+  pt Substantivos em japonês não têm plural, gênero nem artigo: 目 é um olho, o olho ou os olhos.
+guide ja | X wa Y ga | X wa Y ga
+  en To describe someone's body, the person takes は and the part takes が: 彼女は目が青い, "as for her, the eyes are blue".
+  pt Para descrever o corpo de alguém, a pessoa leva は e a parte leva が: 彼女は目が青い, "quanto a ela, os olhos são azuis".
+
+guide fr | The article, not the owner | O artigo, não o dono
+  en French uses the article with the body: j'ai mal à la tête, je me lave les mains. The owner is already in j'ai or je me.
+  pt O francês usa o artigo com o corpo: j'ai mal à la tête, je me lave les mains. O dono já está no j'ai ou no je me.
+guide fr | Learn the article with the word | Aprenda o artigo junto
+  en Gender rarely follows a rule, so learn la main and le pied as one piece. Before a vowel both le and la become l'.
+  pt O gênero quase nunca segue regra, então aprenda la main e le pied como uma peça só. Antes de vogal, le e la viram l'.

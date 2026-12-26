@@ -1,0 +1,303 @@
+module money | Buying and money | Compras e dinheiro | noun
+picture two-coins
+about Buy, sell, pay, cheap, expensive | Comprar, vender, pagar, barato, caro
+
+lesson Buy and sell | Comprar e vender
+
+buy | to buy | comprar | shopping-cart | verb
+  la emō, emere, ēmī, ēmptum
+  la# emō, emis, emit, emimus, emitis, emunt
+  en buy, bought, bought
+  ja {買:か}う | 0 | v5
+  fr acheter
+  fr# achète, achètes, achète, achetons, achetez, achètent
+
+sell | to sell | vender | price-tag | verb
+  la vēndō, vēndere, vēndidī, vēnditum
+  la# vēndō, vēndis, vēndit, vēndimus, vēnditis, vēndunt
+  en sell, sold, sold
+  ja {売:う}る | 0 | v5
+  fr vendre
+  fr# vends, vends, vend, vendons, vendez, vendent
+
+pay | to pay | pagar | pay-money | verb
+  la solvō, solvere, solvī, solūtum
+  la# solvō, solvis, solvit, solvimus, solvitis, solvunt
+  la! First "to untie": paying unties the debt. | Antes "desatar": pagar desata a dívida.
+  en pay, paid, paid
+  ja {払:はら}う | 2 | v5
+  fr payer
+  fr# paie, paies, paie, payons, payez, paient
+  fr! No preposition: payer le pain. | Sem preposição: payer le pain.
+
+cost | to cost | custar | | verb
+  la cōnstō, cōnstāre, cōnstitī
+  la# cōnstō, cōnstās, cōnstat, cōnstāmus, cōnstātis, cōnstant
+  en cost, cost, cost
+  en! Igual nos três tempos.
+  ja かかる | 2 | v5
+  ja! For money and for time: 三時間かかる, it takes three hours. | Para dinheiro e para tempo: 三時間かかる, leva três horas.
+  fr coûter
+  fr# coûte, coûtes, coûte, coûtons, coûtez, coûtent
+
+money | money | dinheiro | cash
+  la pecūnia, pecūniae | f.
+  la! From pecus, cattle, the first wealth. | De pecus, gado, a primeira riqueza.
+  en! Não tem plural e pede singular: the money is here.
+  ja お{金:かね} | 0
+  ja! 金 is also gold, and read kin in 金曜日. | 金 também é ouro, e se lê kin em 金曜日.
+  fr l'argent | m.
+  fr! Also "silver". | Também é "prata".
+
+price | price | preço
+  la pretium, pretiī | n.
+  ja {値段:ねだん} | 0
+  fr le prix | m.
+  fr! The x is silent. Also "prize". | O x é mudo. Também é "prêmio".
+
+lesson At the shop | Na loja
+
+shop | shop, store | loja | shop
+  la taberna, tabernae | f.
+  la! Shop, workshop or inn; tavern came from the last one. | Loja, oficina ou estalagem; desta veio taverna.
+  en store
+  en~ shop
+  en! Store nos Estados Unidos, shop no Reino Unido.
+  ja {店:みせ} | 2
+  ja~ お{店:みせ}
+  fr le magasin | m.
+  fr~ la boutique
+
+market | market | mercado | basket
+  la forum, forī | n.
+  la~ macellum, mercātus
+  la! Market square and center of public life. The food market was the macellum. | Praça do mercado e centro da vida pública. O mercado de comida era o macellum.
+  ja {市場:いちば} | 1
+  fr le marché | m.
+
+customer | customer | cliente
+  la ēmptor, ēmptōris | m.
+  la! "Buyer." | "Comprador."
+  ja お{客:きゃく}さん | 0
+  fr le client, la cliente | m. f.
+
+seller | seller | vendedor
+  la vēnditor, vēnditōris | m.
+  ja {店員:てんいん} | 0
+  ja! The person who works in the shop. | A pessoa que trabalha na loja.
+  fr le vendeur, la vendeuse | m. f.
+
+how-much | how much is it? | quanto custa? | | phrase
+  la quantī cōnstat?
+  en~ how much does it cost?, how much?
+  ja いくら です か | 1
+  fr c'est combien ?
+  fr~ combien ça coûte ?, ça coûte combien ?, combien ?
+
+receipt | receipt | recibo
+  la apocha, apochae | f.
+  en! O p não se pronuncia.
+  ja レシート | 2
+  ja~ {領収書:りょうしゅうしょ}
+  ja! With your name on it, for work, 領収書 (ryōshūsho). | Com o seu nome, para o trabalho, 領収書 (ryōshūsho).
+  fr le reçu | m.
+  fr~ le ticket, le ticket de caisse
+
+lesson Cheap, expensive, free | Barato, caro, grátis
+
+cheap | cheap | barato | | adj
+  la vīlis, vīle
+  la! From "of little price" it slid to "vile". | De "pouco preço" escorregou para "vil".
+  ja {安:やす}い | 2
+  fr bon marché
+  fr~ pas cher
+  fr! Never changes. In speech, pas cher. | Nunca muda. Na fala, pas cher.
+
+expensive | expensive | caro | | adj
+  la cārus, cāra, cārum
+  la! Dear in both senses: costly and beloved. | Caro nos dois sentidos: que custa muito e que é querido.
+  ja {高:たか}い | 2
+  ja! Also "high" and "tall". | Também é "alto".
+  fr cher, chère
+
+free | free (no charge) | grátis | | adj
+  la grātīs
+  la! Short for grātiīs, "for thanks". | Abreviação de grātiīs, "por um obrigado".
+  en free
+  en! Também é "livre". Free as in beer, free as in speech.
+  ja {無料:むりょう} | 0
+  ja~ ただ
+  fr gratuit, gratuite
+
+rich | rich | rico | | adj
+  la dīves, dīvitis
+  ja お{金持:かねも}ち | 3
+  ja! A noun: "one who holds money". | É substantivo: "quem tem dinheiro".
+  fr riche
+
+poor | poor | pobre | | adj
+  la pauper, pauperis
+  ja {貧乏:びんぼう} | 1
+  ja~ {貧:まず}しい
+  fr pauvre
+  fr! Before the noun, "unfortunate": un pauvre homme. After, "without money": un homme pauvre. | Antes do substantivo, "coitado": un pauvre homme. Depois, "sem dinheiro": un homme pauvre.
+
+discount | discount | desconto
+  no la
+  ja {割引:わりびき} | 0
+  fr la réduction | f.
+  fr~ la remise
+
+lesson Coins and bank | Moedas e banco
+
+coin | coin | moeda | two-coins
+  la nummus, nummī | m.
+  ja {硬貨:こうか} | 1
+  ja~ {小銭:こぜに}, コイン
+  fr la pièce | f.
+  fr~ la pièce de monnaie
+  fr! Also "room" and "play". | Também é "cômodo" e "peça de teatro".
+
+bill | bill | nota (dinheiro) | banknote
+  no la
+  en! Bill nos Estados Unidos, note no Reino Unido. Bill também é a conta.
+  en~ note, banknote
+  ja お{札:さつ} | 0
+  fr le billet | m.
+  fr! Also "ticket". | Também é "bilhete".
+
+card | card | cartão | swipe-card
+  no la
+  ja カード | 1
+  fr la carte | f.
+  fr! Also "map" and "menu". | Também é "mapa" e "cardápio".
+
+change | change | troco | receive-money
+  no la
+  ja お{釣:つ}り | 0
+  fr la monnaie | f.
+  fr! False friend: it is change, not money. | Falso amigo: é troco, e não dinheiro.
+
+wallet | wallet | carteira | wallet
+  la marsuppium, marsuppiī | n.
+  la! A pouch for coins. Marsupials carry one too. | Uma bolsa para moedas. Os marsupiais também têm a sua.
+  ja {財布:さいふ} | 0
+  fr le portefeuille | m.
+  fr! "Leaf carrier". For coins, le porte-monnaie. | "Porta-folhas". Para moedas, le porte-monnaie.
+
+bank | bank | banco | bank
+  la argentāria, argentāriae | f.
+  la! From argentum, silver. | De argentum, prata.
+  ja {銀行:ぎんこう} | 0
+  ja! 銀 is silver: the silver house. | 銀 é prata: a casa da prata.
+  fr la banque | f.
+
+lesson Spend, save, give | Gastar, guardar, dar
+
+spend | to spend | gastar | | verb
+  la impendō, impendere, impendī, impēnsum
+  la# impendō, impendis, impendit, impendimus, impenditis, impendunt
+  en spend, spent, spent
+  en! Também vale para o tempo: spend a day.
+  ja {使:つか}う | 0 | v5
+  ja! "To use". | "Usar".
+  fr dépenser
+  fr# dépense, dépenses, dépense, dépensons, dépensez, dépensent
+
+save | to save (money) | economizar | piggy-bank | verb
+  la repōnō, repōnere, reposuī, repositum
+  la# repōnō, repōnis, repōnit, repōnimus, repōnitis, repōnunt
+  la! "To put away." | "Pôr de lado."
+  en save, saved, saved
+  ja {貯金:ちょきん} する | 0 | vs
+  ja~ {節約:せつやく}する
+  fr économiser
+  fr# économise, économises, économise, économisons, économisez, économisent
+
+debt | debt | dívida
+  la dēbitum, dēbitī | n.
+  la~ aes aliēnum
+  la! Romans also said aes aliēnum, "someone else's bronze". | Os romanos também diziam aes aliēnum, "bronze dos outros".
+  en! O b não se pronuncia.
+  ja {借金:しゃっきん} | 3
+  fr la dette | f.
+
+gift | gift | presente | present
+  la dōnum, dōnī | n.
+  en~ present
+  ja プレゼント | 2
+  ja~ {贈:おく}り{物:もの}
+  fr le cadeau | m.
+  fr! Plural with x: les cadeaux. | Plural com x: les cadeaux.
+
+say how-much cost | How much does this book cost? | Quanto custa este livro?
+  la Quantī hic liber cōnstat?
+  ja この {本:ほん} は いくら です か。
+  fr Combien coûte ce livre ?
+
+say expensive | It's too expensive. | É caro demais.
+  la Nimis cārum est.
+  ja {高:たか}すぎます。
+  fr C'est trop cher.
+
+say buy | I want to buy bread. | Quero comprar pão.
+  la Pānem emere volō.
+  ja パン を {買:か}いたい です。
+  fr Je veux acheter du pain.
+
+say sell | He sold his house. | Ele vendeu a casa.
+  la Domum suam vēndidit.
+  ja {彼:かれ} は {家:いえ} を {売:う}りました。
+  fr Il a vendu sa maison.
+
+say money | I have no money. | Eu não tenho dinheiro.
+  la Pecūniam nōn habeō.
+  ja お{金:かね} が ありません。
+  fr Je n'ai pas d'argent.
+
+say pay card | Can I pay by card? | Posso pagar com cartão?
+  ja カード で {払:はら}えます か。
+  fr Je peux payer par carte ?
+
+say shop | The shop is closed today. | A loja está fechada hoje.
+  la Taberna hodiē clausa est.
+  ja {今日:きょう}、 {店:みせ} は {閉:し}まって います。
+  fr Le magasin est fermé aujourd'hui.
+
+say rich poor money | The rich man gives money to the poor man. | O rico dá dinheiro ao pobre.
+  la Dīves pauperī pecūniam dat.
+  ja お{金持:かねも}ち は {貧:まず}しい {人:ひと} に お{金:かね} を あげます。
+  fr Le riche donne de l'argent au pauvre.
+
+say gift | This gift is for you. | Este presente é para você.
+  la Hoc dōnum tibi est.
+  ja これ は あなた へ の プレゼント です。
+  fr Ce cadeau est pour toi.
+
+say customer | Let the buyer beware. | O comprador que se cuide.
+  la Caveat ēmptor.
+  ja {買:か}い{手:て} は {注意:ちゅうい} せよ。
+  fr Que l'acheteur prenne garde.
+
+guide la | The price in the ablative | O preço no ablativo
+  en What you pay goes into the ablative: librum decem nummīs ēmī, I bought the book for ten coins. The question "for how much?" is quantī.
+  pt O que se paga vai para o ablativo: librum decem nummīs ēmī, comprei o livro por dez moedas. A pergunta "por quanto?" é quantī.
+
+guide en | How much, how many | How much, how many
+  pt How much para o que não se conta (how much money), how many para o que se conta (how many coins). Preço sempre com how much.
+guide en | For and by | For e by
+  pt Comprar por um preço é for: I bought it for ten dollars. Pagar com cartão é by card; em dinheiro, in cash.
+
+guide ja | Thousands of yen | Milhares de ienes
+  en Prices run high: 百円 is a hundred yen, 千円 a thousand, 一万円 ten thousand. Japanese counts by ten thousands (万), not by thousands.
+  pt Os preços têm muitos zeros: 百円 são cem ienes, 千円 mil, 一万円 dez mil. O japonês conta de dez em dez mil (万), não de mil em mil.
+guide ja | を marks what you buy | を marca o que se compra
+  en パンを買います, I buy bread; カードで払います, I pay by card. で is the means.
+  pt パンを買います, compro pão; カードで払います, pago com cartão. で é o meio.
+
+guide fr | Du, de la, pas de | Du, de la, pas de
+  en Some bread is du pain, some water de l'eau. After a negative everything becomes de: je n'ai pas d'argent.
+  pt "Pão", sem dizer quanto, é du pain; água, de l'eau. Depois de negação tudo vira de: je n'ai pas d'argent.
+guide fr | Asking politely | Pedir com educação
+  en Je voudrais, "I would like", is the key of every shop: je voudrais un café, s'il vous plaît.
+  pt Je voudrais, "eu gostaria", é a chave de toda loja: je voudrais un café, s'il vous plaît.

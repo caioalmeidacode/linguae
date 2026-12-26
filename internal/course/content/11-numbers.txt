@@ -1,0 +1,524 @@
+module numbers | Numbers and math | Números e matemática | num
+picture abacus
+about Counting, sums, fractions, shapes | Contar, contas, frações, formas
+
+lesson Zero to five | Zero a cinco
+
+n0 | 0 | 0 | =0
+  la zērum, zērī | n. | -
+  la~ nihil, nūlla
+  la! Romans had no zero. It came from India through the Arabs. | Os romanos não tinham o zero. Ele veio da Índia pelos árabes.
+  en zero
+  ja {零:れい} | 1
+  ja~ ゼロ, まる
+  ja! In speech, ゼロ (zero) is just as common. | Na fala, ゼロ (zero) é igualmente comum.
+  fr zéro
+
+n1 | 1 | 1 | =1
+  la ūnus, ūna, ūnum
+  la! One, two and three change with the gender. | Um, dois e três mudam com o gênero.
+  en one
+  ja {一:いち} | 2
+  fr un, une
+
+n2 | 2 | 2 | =2
+  la duo, duae, duo
+  en two
+  en! O w não se pronuncia.
+  ja {二:に} | 1
+  fr deux
+
+n3 | 3 | 3 | =3
+  la trēs, tria
+  en three
+  ja {三:さん} | 0
+  fr trois
+
+n4 | 4 | 4 | =4
+  la quattuor
+  en four
+  ja {四:よん} | 1
+  ja~ {四:し}
+  ja! Shi sounds like death (死), so yon is preferred outside of counting aloud. | Shi soa como morte (死), por isso yon é preferido fora da contagem em voz alta.
+  fr quatre
+
+n5 | 5 | 5 | =5
+  la quīnque
+  en five
+  ja {五:ご} | 1
+  fr cinq
+
+lesson Six to ten | Seis a dez
+
+n6 | 6 | 6 | =6
+  la sex
+  en six
+  ja {六:ろく} | 2
+  fr six
+  fr! Alone, "siss". Before a consonant, "si": six livres. | Sozinho, "siss". Antes de consoante, "si": six livres.
+
+n7 | 7 | 7 | =7
+  la septem
+  en seven
+  ja {七:なな} | 1
+  ja~ {七:しち}
+  ja! Counting aloud, shichi. | Contando em voz alta, shichi.
+  fr sept
+  fr! The p is silent. | O p é mudo.
+
+n8 | 8 | 8 | =8
+  la octō
+  en eight
+  ja {八:はち} | 2
+  fr huit
+
+n9 | 9 | 9 | =9
+  la novem
+  en nine
+  ja {九:きゅう} | 1
+  ja~ {九:く}
+  ja! Ku sounds like suffering (苦): kyū is safer. | Ku soa como sofrimento (苦): kyū é mais seguro.
+  fr neuf
+  fr! Also "brand new". | Também é "novo em folha".
+
+n10 | 10 | 10 | =10
+  la decem
+  en ten
+  ja {十:じゅう} | 1
+  fr dix
+
+lesson Eleven to fifteen | Onze a quinze
+
+n11 | 11 | 11 | =11
+  la ūndecim
+  en eleven
+  ja {十一:じゅういち} | 4
+  ja! Ten and one. All of them are built this way. | Dez e um. Todos se montam assim.
+  fr onze
+
+n12 | 12 | 12 | =12
+  la duodecim
+  en twelve
+  ja {十二:じゅうに} | 3
+  fr douze
+
+n13 | 13 | 13 | =13
+  la tredecim
+  en thirteen
+  en! Força no fim: thirTEEN. Trinta é THIRty.
+  ja {十三:じゅうさん} | 1
+  fr treize
+
+n14 | 14 | 14 | =14
+  la quattuordecim
+  en fourteen
+  ja {十四:じゅうよん} | 3
+  ja~ {十四:じゅうし}
+  fr quatorze
+
+n15 | 15 | 15 | =15
+  la quīndecim
+  en fifteen
+  ja {十五:じゅうご} | 1
+  fr quinze
+
+lesson Sixteen to twenty | Dezesseis a vinte
+
+n16 | 16 | 16 | =16
+  la sēdecim
+  en sixteen
+  ja {十六:じゅうろく} | 4
+  fr seize
+
+n17 | 17 | 17 | =17
+  la septendecim
+  en seventeen
+  ja {十七:じゅうなな} | 3
+  ja~ {十七:じゅうしち}
+  fr dix-sept
+
+n18 | 18 | 18 | =18
+  la duodēvīgintī
+  la! "Two from twenty". | "Dois tirados de vinte".
+  en eighteen
+  ja {十八:じゅうはち} | 4
+  fr dix-huit
+
+n19 | 19 | 19 | =19
+  la ūndēvīgintī
+  la! "One from twenty". | "Um tirado de vinte".
+  en nineteen
+  ja {十九:じゅうきゅう} | 3
+  ja~ {十九:じゅうく}
+  fr dix-neuf
+
+n20 | 20 | 20 | =20
+  la vīgintī
+  en twenty
+  ja {二十:にじゅう} | 1
+  ja! Two tens. But "twenty years old" is hatachi. | Dois dez. Mas "vinte anos de idade" é hatachi.
+  fr vingt
+  fr! The g and the t are silent. | O g e o t são mudos.
+
+lesson The tens | As dezenas
+
+n30 | 30 | 30 | =30
+  la trīgintā
+  en thirty
+  ja {三十:さんじゅう} | 1
+  fr trente
+
+n40 | 40 | 40 | =40
+  la quadrāgintā
+  en forty
+  en! Sem o u de four: forty.
+  ja {四十:よんじゅう} | 1
+  fr quarante
+
+n50 | 50 | 50 | =50
+  la quīnquāgintā
+  en fifty
+  ja {五十:ごじゅう} | 2
+  fr cinquante
+
+n60 | 60 | 60 | =60
+  la sexāgintā
+  en sixty
+  ja {六十:ろくじゅう} | 3
+  fr soixante
+  fr! The x sounds like ss. | O x soa como ss.
+
+n70 | 70 | 70 | =70
+  la septuāgintā
+  en seventy
+  ja {七十:ななじゅう} | 2
+  ja~ {七十:しちじゅう}
+  fr soixante-dix
+  fr~ septante
+  fr! "Sixty-ten". Belgians and Swiss say septante. | "Sessenta e dez". Belgas e suíços dizem septante.
+
+n80 | 80 | 80 | =80
+  la octōgintā
+  en eighty
+  ja {八十:はちじゅう} | 3
+  fr quatre-vingts
+  fr! "Four twenties". The s falls when another number follows: quatre-vingt-un. | "Quatro vintes". O s cai quando vem outro número: quatre-vingt-un.
+
+n90 | 90 | 90 | =90
+  la nōnāgintā
+  en ninety
+  ja {九十:きゅうじゅう} | 1
+  fr quatre-vingt-dix
+  fr~ nonante
+  fr! "Four twenties and ten". | "Quatro vintes e dez".
+
+lesson Hundreds and beyond | Centenas em diante
+
+n100 | 100 | 100 | =100
+  la centum
+  en one hundred
+  en~ a hundred, hundred
+  ja {百:ひゃく} | 2
+  ja! Three, six and eight change the sound: sanbyaku, roppyaku, happyaku. | Três, seis e oito mudam o som: sanbyaku, roppyaku, happyaku.
+  fr cent
+
+n1000 | 1,000 | 1.000 | =1000
+  la mīlle
+  la! In the plural, mīlia: duo mīlia, two thousand. | No plural, mīlia: duo mīlia, dois mil.
+  en one thousand
+  en~ a thousand, thousand
+  ja {千:せん} | 1
+  fr mille
+  fr! Never takes an s: deux mille. | Nunca leva s: deux mille.
+
+n10000 | 10,000 | 10.000 | =10000
+  la decem mīlia
+  en ten thousand
+  ja {一万:いちまん} | 3
+  ja~ {万:まん}
+  ja! The great unit of Japanese: 十万 is a hundred thousand. | A grande unidade do japonês: 十万 são cem mil.
+  fr dix mille
+
+n1000000 | 1,000,000 | 1.000.000 | =1000000
+  la deciēs centēna mīlia
+  la! "Ten times a hundred thousand": there was no word for million. | "Dez vezes cem mil": não havia palavra para milhão.
+  en one million
+  en~ a million, million
+  ja {百万:ひゃくまん} | 3
+  fr un million
+
+lesson First, second, third | Primeiro, segundo, terceiro
+
+first | first | primeiro
+  la prīmus, prīma, prīmum
+  ja {一番目:いちばんめ} | -
+  ja~ {第一:だいいち}, {最初:さいしょ}, {一:ひと}つ{目:め}
+  fr premier, première
+  fr~ le premier, la première
+
+second | second | segundo
+  la secundus, secunda, secundum
+  la! "The one that follows", from sequor. | "O que segue", de sequor.
+  ja {二番目:にばんめ} | 4
+  ja~ {第二:だいに}, {二:ふた}つ{目:め}
+  fr deuxième
+  fr~ second, seconde
+
+third | third | terceiro
+  la tertius, tertia, tertium
+  ja {三番目:さんばんめ} | -
+  ja~ {第三:だいさん}, {三:みっ}つ{目:め}
+  fr troisième
+
+half | half | metade
+  la dīmidium, dīmidiī | n.
+  en half, halves
+  en! O l não se pronuncia.
+  ja {半分:はんぶん} | 3
+  fr la moitié | f.
+
+double | double | dobro
+  la duplum, duplī | n.
+  ja {二倍:にばい} | 0
+  ja~ {倍:ばい}
+  ja! 倍 multiplies: 三倍, three times as much. | 倍 multiplica: 三倍, o triplo.
+  fr le double | m.
+
+quarter | a quarter | um quarto
+  la quārta pars | f.
+  la~ quadrāns
+  en a quarter
+  en~ quarter, one quarter, one fourth
+  ja {四分:よんぶん} の {一:いち} | -
+  ja! "Of four parts, one." The bottom number comes first. | "De quatro partes, uma." O número de baixo vem primeiro.
+  fr un quart | m.
+  fr~ le quart
+
+lesson The four operations | As quatro operações
+
+plus | plus (+) | mais (+) | =+
+  la et
+  la~ plūs
+  la! Duo et duo sunt quattuor. Plūs as a sign is modern. | Duo et duo sunt quattuor. Plūs como sinal é moderno.
+  en plus
+  ja {足:た}す | 0
+  ja~ プラス
+  fr plus
+  fr! In sums the s is heard: "pluss". | Nas contas o s soa: "pluss".
+
+minus | minus (−) | menos (−) | =−
+  la minus
+  la! Romans took away with dē: trēs dē decem, three from ten. | Os romanos tiravam com dē: trēs dē decem, três de dez.
+  en minus
+  ja {引:ひ}く | 0
+  ja~ マイナス
+  ja! "To pull": in judo, hikite is the pulling hand. | "Puxar": no judô, hikite é a mão que puxa.
+  fr moins
+
+times | times (×) | vezes (×) | =×
+  la multiplicātum per
+  la! Romans had adverbs: bis, ter, quater. Ter quattuor sunt duodecim. | Os romanos tinham advérbios: bis, ter, quater. Ter quattuor sunt duodecim.
+  en times
+  ja {掛:か}ける | 2
+  fr fois
+  fr~ multiplié par
+
+divided-by | divided by (÷) | dividido por (÷) | =÷
+  la dīvīsum per
+  en divided by
+  ja {割:わ}る | 0
+  ja! "To split." A discount, 割引, comes from here. | "Rachar." Desconto, 割引, vem daqui.
+  fr divisé par
+
+equals | equals (=) | é igual a (=) | ==
+  la aequat
+  la~ aequāle est, sunt, est
+  la! In speech, sunt: "are". | Na fala, sunt: "são".
+  en equals
+  en~ is, makes
+  ja イコール | 2
+  ja~ は
+  ja! In speech, just は: 二足す二は四. | Na fala, só は: 二足す二は四.
+  fr égale
+  fr~ font, est égal à
+  fr! In speech, font: deux et deux font quatre. | Na fala, font: deux et deux font quatre.
+
+percent | percent | por cento | =%
+  la prō centum
+  la~ per centum, centēsima
+  en percent
+  en~ per cent
+  ja パーセント | 3
+  fr pour cent
+
+lesson Even, odd, more, less | Par, ímpar, maior, menor
+
+number | number | número
+  la numerus, numerī | m.
+  ja {数:かず} | 1
+  ja~ {数字:すうじ}, {番号:ばんごう}
+  ja! The quantity. The digit is 数字, a phone number 番号. | A quantidade. O algarismo é 数字, o número de telefone, 番号.
+  fr le nombre | m.
+  fr! The quantity. A digit is un chiffre; a phone or a house has un numéro. | A quantidade. O algarismo é un chiffre; telefone e casa têm un numéro.
+
+count | to count | contar | | verb
+  la numerō, numerāre, numerāvī, numerātum
+  la# numerō, numerās, numerat, numerāmus, numerātis, numerant
+  en count, counted, counted
+  ja {数:かぞ}える | 3 | v1
+  fr compter
+  fr# compte, comptes, compte, comptons, comptez, comptent
+  fr! The p is silent: it sounds like conter, to tell a story. | O p é mudo: soa como conter, contar uma história.
+
+sum | sum | soma
+  la summa, summae | f.
+  la! "The top one": Romans wrote the total above the column. | "A de cima": os romanos escreviam o total acima da coluna.
+  ja {合計:ごうけい} | 0
+  ja~ {和:わ}
+  fr la somme | f.
+
+even | even | par | | adj
+  la pār, paris
+  ja {偶数:ぐうすう} | 3
+  fr pair, paire
+
+odd | odd | ímpar | | adj
+  la impār, imparis
+  en! Também é "estranho".
+  ja {奇数:きすう} | 2
+  fr impair, impaire
+
+greater-than | greater than (>) | maior que (>) | =>
+  la maior quam
+  la~ plūs quam
+  en greater than
+  en~ more than, bigger than
+  ja より {大:おお}きい | -
+  ja! 九は五より大きい: "nine, than five, is big". | 九は五より大きい: "nove, em relação a cinco, é grande".
+  fr plus grand que
+  fr~ supérieur à
+
+less-than | less than (<) | menor que (<) | =<
+  la minor quam
+  la~ minus quam
+  en less than
+  en~ smaller than
+  ja より {小:ちい}さい | -
+  fr plus petit que
+  fr~ inférieur à
+
+lesson Shapes | Formas
+
+line | line | linha
+  la līnea, līneae | f.
+  la! A linen thread, from līnum. | Um fio de linho, de līnum.
+  ja {線:せん} | 1
+  fr la ligne | f.
+
+angle | angle | ângulo
+  la angulus, angulī | m.
+  ja {角:かく} | 2
+  ja~ {角度:かくど}
+  fr l'angle | m.
+
+circle | circle | círculo
+  la circulus, circulī | m.
+  ja {円:えん} | 1
+  ja~ {丸:まる}
+  ja! Also the yen. | Também é o iene.
+  fr le cercle | m.
+  fr~ le rond
+
+square | square | quadrado
+  la quadrātum, quadrātī | n.
+  ja {正方形:せいほうけい} | 3
+  ja~ {四角:しかく}, {四角形:しかくけい}
+  fr le carré | m.
+
+triangle | triangle | triângulo
+  la triangulum, triangulī | n.
+  ja {三角形:さんかくけい} | 4
+  ja~ {三角:さんかく}, {三角形:さんかっけい}
+  ja! In judo and jiu-jitsu, sankaku-jime is the triangle choke. | No judô e no jiu-jitsu, sankaku-jime é o triângulo.
+  fr le triangle | m.
+
+say n2 plus n4 | Two plus two is four. | Dois mais dois são quatro.
+  la Duo et duo sunt quattuor.
+  ja {二:に} {足:た}す {二:に} は {四:よん} です。
+  fr Deux plus deux égale quatre.
+
+say n7 n8 times | Seven times eight is fifty-six. | Sete vezes oito são cinquenta e seis.
+  la Septiēs octō sunt quīnquāgintā sex.
+  ja {七:なな} {掛:か}ける {八:はち} は {五十六:ごじゅうろく} です。
+  fr Sept fois huit font cinquante-six.
+
+say n10 n3 minus | Ten minus three is seven. | Dez menos três são sete.
+  ja {十:じゅう} {引:ひ}く {三:さん} は {七:なな} です。
+  fr Dix moins trois égale sept.
+
+say n20 n4 divided-by | Twenty divided by four is five. | Vinte dividido por quatro são cinco.
+  ja {二十:にじゅう} {割:わ}る {四:よん} は {五:ご} です。
+  fr Vingt divisé par quatre égale cinq.
+
+say n9 n6 plus | How much is nine plus six? | Quanto é nove mais seis?
+  la Quot sunt novem et sex?
+  ja {九:きゅう} {足:た}す {六:ろく} は いくつ です か。
+  fr Combien font neuf plus six ?
+
+say half n8 | Half of eight is four. | A metade de oito é quatro.
+  ja {八:はち} の {半分:はんぶん} は {四:よん} です。
+  fr La moitié de huit est quatre.
+
+say even number | Eight is an even number. | Oito é um número par.
+  la Octō numerus pār est.
+  ja {八:はち} は {偶数:ぐうすう} です。
+  fr Huit est un nombre pair.
+
+say triangle angle | A triangle has three angles. | Um triângulo tem três ângulos.
+  la Triangulum trēs angulōs habet.
+  ja {三角形:さんかくけい} に は {角:かく} が {三:みっ}つ あります。
+  fr Un triangle a trois angles.
+
+say count n10 | Count to ten. | Conte até dez.
+  la Numerā ūsque ad decem.
+  ja {十:じゅう} まで {数:かぞ}えて ください。
+  fr Compte jusqu'à dix.
+
+say greater-than n9 | Nine is greater than five. | Nove é maior que cinco.
+  la Novem plūs sunt quam quīnque.
+  ja {九:きゅう} は {五:ご} より {大:おお}きい です。
+  fr Neuf est plus grand que cinq.
+
+guide la | Roman numerals | Algarismos romanos
+  en I 1, V 5, X 10, L 50, C 100, D 500, M 1000. A smaller one before subtracts, after adds: IV 4, VI 6, XC 90, CX 110.
+  pt I 1, V 5, X 10, L 50, C 100, D 500, M 1000. Um menor antes subtrai, depois soma: IV 4, VI 6, XC 90, CX 110.
+guide la | Counting backwards | Contar para trás
+  en Eight and nine of each ten look at the next one: duodēvīgintī (20 − 2), ūndēvīgintī (20 − 1), duodētrīgintā 28, ūndētrīgintā 29.
+  pt O oito e o nove de cada dezena olham para a seguinte: duodēvīgintī (20 − 2), ūndēvīgintī (20 − 1), duodētrīgintā 28, ūndētrīgintā 29.
+guide la | Which ones decline | Quais declinam
+  en Only 1, 2, 3, the hundreds from 200 on (ducentī, ducentae, ducenta) and mīlia. All the rest never change.
+  pt Só 1, 2, 3, as centenas a partir de 200 (ducentī, ducentae, ducenta) e mīlia. O resto nunca muda.
+
+guide en | Teen or ty | Teen ou ty
+  pt De 13 a 19 a força é no fim (fourTEEN); nas dezenas, no começo (FORty). É o erro de escuta mais comum.
+guide en | Comma and point | Vírgula e ponto
+  pt É o contrário do português: 1,000 é mil; 1.5 é um e meio.
+guide en | How to build them | Como se montam
+  pt Hífen entre dezena e unidade (twenty-one). Hundred e thousand não levam s depois de número: three hundred.
+
+guide ja | Ten, hundred, thousand, ten thousand | Dez, cem, mil, dez mil
+  en With 1 to 9, 十, 百, 千 and 万 you say any number: 342 is 三百四十二. No "one" before 十, 百 and 千, but always before 万: 一万.
+  pt Com 1 a 9, 十, 百, 千 e 万 se diz qualquer número: 342 é 三百四十二. Não vai "um" antes de 十, 百 e 千, mas sempre antes de 万: 一万.
+guide ja | Changes of sound | Mudanças de som
+  en 300 sanbyaku, 600 roppyaku, 800 happyaku, 3000 sanzen, 8000 hassen.
+  pt 300 sanbyaku, 600 roppyaku, 800 happyaku, 3000 sanzen, 8000 hassen.
+guide ja | Things have counters | Coisas têm contador
+  en These numbers are for math. To count things there is another series up to ten: 一つ (hitotsu), 二つ (futatsu), 三つ (mittsu).
+  pt Esses números são os da matemática. Para contar coisas há outra série até dez: 一つ (hitotsu), 二つ (futatsu), 三つ (mittsu).
+
+guide fr | Seventy to ninety-nine | De setenta a noventa e nove
+  en 70 is sixty-ten, 71 soixante et onze, 80 four twenties, 90 four twenties and ten, 99 quatre-vingt-dix-neuf: 4 × 20 + 10 + 9.
+  pt 70 é sessenta e dez, 71 soixante et onze, 80 quatro vintes, 90 quatro vintes e dez, 99 quatre-vingt-dix-neuf: 4 × 20 + 10 + 9.
+guide fr | Et only before one | Et só antes do um
+  en Vingt et un, trente et un, soixante et onze. All the others take a hyphen: vingt-deux. But 81 is quatre-vingt-un.
+  pt Vingt et un, trente et un, soixante et onze. Os outros levam hífen: vingt-deux. Mas 81 é quatre-vingt-un.

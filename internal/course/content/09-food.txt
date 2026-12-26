@@ -1,0 +1,316 @@
+module food | Food and drink | Comida e bebida | noun
+picture meal
+about Fish, water, meat, bread, wine | Peixe, água, carne, pão, vinho
+
+lesson Bread, water, wine | Pão, água, vinho
+
+water | water | água | water-drop
+  la aqua, aquae | f.
+  ja {水:みず} | 0
+  ja! Cold water only. Hot water is another word: お湯 (oyu). | Só a água fria. A quente tem outra palavra: お湯 (oyu).
+  fr l'eau | f.
+  fr! Three vowels, one sound: "o". | Três vogais, um som só: "ô".
+
+bread | bread | pão | bread
+  la pānis, pānis | m. | pānium
+  en! Não se conta: some bread, a loaf of bread.
+  ja パン | 1
+  ja! From Portuguese: the first Europeans in Japan were Portuguese. | Do português: os primeiros europeus no Japão foram portugueses.
+  fr le pain | m.
+
+wine | wine | vinho | wine-bottle
+  la vīnum, vīnī | n.
+  ja ワイン | 1
+  fr le vin | m.
+  fr! Nasal vowel, like vingt (twenty). | Vogal nasal, igual a vingt (vinte).
+
+fish | fish | peixe | double-fish
+  la piscis, piscis | m. | piscium
+  en! Plural igual: one fish, two fish.
+  ja {魚:さかな} | 0
+  fr le poisson | m.
+  fr! With two s's. With one it is poison. | Com dois s. Com um só é veneno: poison.
+
+meat | meat | carne | steak
+  la carō, carnis | f. | carnium
+  ja {肉:にく} | 2
+  fr la viande | f.
+
+salt | salt | sal | salt-shaker
+  la sāl, salis | m. | sg
+  la! Salārium, salt money, became salary. | Salārium, dinheiro do sal, virou salário.
+  ja {塩:しお} | 2
+  fr le sel | m.
+
+lesson Breakfast table | Mesa do café da manhã
+
+milk | milk | leite | milk-carton
+  la lac, lactis | n. | sg
+  ja {牛乳:ぎゅうにゅう} | 0
+  ja~ ミルク
+  fr le lait | m.
+
+egg | egg | ovo | big-egg
+  la ōvum, ōvī | n.
+  la! Ab ōvō, "from the egg": from the very start. | Ab ōvō, "desde o ovo": desde o começo.
+  ja {卵:たまご} | 2
+  fr l'œuf | m.
+  fr! The f is heard in un œuf and lost in des œufs. | O f soa em un œuf e some em des œufs.
+
+cheese | cheese | queijo | cheese-wedge
+  la cāseus, cāseī | m.
+  ja チーズ | 1
+  fr le fromage | m.
+
+butter | butter | manteiga | butter
+  la būtȳrum, būtȳrī | n. | sg
+  la! Romans cooked with oil and left butter to the barbarians. | Os romanos cozinhavam com azeite e deixavam a manteiga aos bárbaros.
+  ja バター | 1
+  fr le beurre | m.
+
+coffee | coffee | café | coffee-cup
+  la caffea, caffeae | f.
+  la~ cafaeum, coffea
+  la! Modern Latin: coffee reached Europe in the 1600s. | Latim moderno: o café chegou à Europa nos anos 1600.
+  ja コーヒー | 3
+  fr le café | m.
+
+tea | tea | chá | teapot
+  la thea, theae | f.
+  la! Modern Latin. | Latim moderno.
+  ja お{茶:ちゃ} | 0
+  ja! Green tea. Black tea is 紅茶 (kōcha), "crimson tea". | Chá verde. O preto é 紅茶 (kōcha), "chá carmim".
+  fr le thé | m.
+
+sugar | sugar | açúcar
+  la saccharum, saccharī | n. | sg
+  la~ saccharon
+  la! For Romans a rare medicine from India. They sweetened with honey. | Para os romanos, um remédio raro da Índia. Eles adoçavam com mel.
+  ja {砂糖:さとう} | 2
+  fr le sucre | m.
+
+lesson Fruit and vegetables | Frutas e verduras
+
+fruit | fruit | fruta | fruit-bowl
+  la pōmum, pōmī | n.
+  la! Any fruit from a tree. | Qualquer fruta de árvore.
+  ja {果物:くだもの} | 2
+  fr le fruit | m.
+  fr! The t is silent. | O t é mudo.
+
+apple | apple | maçã | shiny-apple
+  la mālum, mālī | n.
+  la! Long ā, apple; short a, malum, evil. The pun may have given Eve her apple. | Ā longo, maçã; a breve, malum, mal. O trocadilho pode ter dado a Eva a sua maçã.
+  ja りんご | 0
+  fr la pomme | f.
+
+vegetable | vegetable | verdura, legume | carrot
+  la holus, holeris | n.
+  la~ olus
+  ja {野菜:やさい} | 0
+  fr le légume | m.
+
+potato | potato | batata | potato
+  no la
+  en potato, potatoes
+  ja じゃがいも | 0
+  ja! "Jakarta yam": the Dutch brought it from there. | "Inhame de Jacarta": os holandeses o trouxeram de lá.
+  fr la pomme de terre | f.
+  fr! "Apple of the earth". | "Maçã da terra".
+
+tomato | tomato | tomate | tomato
+  no la
+  en tomato, tomatoes
+  ja トマト | 1
+  fr la tomate | f.
+
+rice | rice | arroz | bowl-of-rice
+  la orȳza, orȳzae | f.
+  ja ご{飯:はん} | 1
+  ja~ お{米:こめ}, {米:こめ}, ライス
+  ja! Cooked rice, and also "meal". Raw rice is お米 (okome). | Arroz cozido, e também "refeição". O arroz cru é お米 (okome).
+  fr le riz | m.
+
+soup | soup | sopa | cauldron
+  la iūs, iūris | n.
+  la! Also "law": iūs is justice and broth. | Também é "direito": iūs é justiça e caldo.
+  ja スープ | 1
+  fr la soupe | f.
+
+lesson Drinks and meats | Bebidas e carnes
+
+beer | beer | cerveja | beer-stein
+  la cervīsia, cervīsiae | f.
+  la! A word taken from the Gauls. | Palavra tomada dos gauleses.
+  ja ビール | 1
+  ja! Long: bīru is beer, biru is a building. | Longo: bīru é cerveja, biru é prédio.
+  fr la bière | f.
+
+juice | juice | suco
+  la sūcus, sūcī | m.
+  ja ジュース | 1
+  fr le jus | m.
+
+chicken | chicken | frango | roast-chicken
+  la pullus, pullī | m.
+  ja {鶏肉:とりにく} | 0
+  fr le poulet | m.
+
+pork | pork | carne de porco | ham-shank
+  la porcīna, porcīnae | f. | sg
+  la~ suīlla
+  en! O bicho é pig, a carne é pork: o inglês pegou do francês os nomes das carnes.
+  ja {豚肉:ぶたにく} | 0
+  fr le porc | m.
+  fr! The c is silent. | O c é mudo.
+
+beef | beef | carne de boi | meat
+  la būbula, būbulae | f. | sg
+  en! O bicho é cow ou ox, a carne é beef.
+  ja {牛肉:ぎゅうにく} | 0
+  fr le bœuf | m.
+  fr! Like œuf: the f is lost in the plural. | Como œuf: o f some no plural.
+
+oil | oil | óleo, azeite | jug
+  la oleum, oleī | n.
+  la! Olive oil, unless said otherwise. | Azeite de oliva, salvo aviso.
+  ja {油:あぶら} | 0
+  fr l'huile | f.
+
+honey | honey | mel | honey-jar
+  la mel, mellis | n. | sg
+  ja {蜂蜜:はちみつ} | 0
+  fr le miel | m.
+
+lesson Meals | Refeições
+
+food | food | comida | knife-fork
+  la cibus, cibī | m.
+  ja {食:た}べ{物:もの} | 2
+  fr la nourriture | f.
+
+breakfast | breakfast | café da manhã
+  la ientāculum, ientāculī | n.
+  en! "Break the fast", quebrar o jejum. Fala-se "brékfast".
+  ja {朝:あさ}ご{飯:はん} | 3
+  ja~ {朝食:ちょうしょく}
+  ja! "Morning rice". | "Arroz da manhã".
+  fr le petit déjeuner | m.
+
+lunch | lunch | almoço
+  la prandium, prandiī | n.
+  ja {昼:ひる}ご{飯:はん} | 3
+  ja~ {昼食:ちゅうしょく}
+  fr le déjeuner | m.
+
+dinner | dinner | jantar | hot-meal
+  la cēna, cēnae | f.
+  ja {晩:ばん}ご{飯:はん} | 3
+  ja~ {夕食:ゆうしょく}, {夕飯:ゆうはん}
+  fr le dîner | m.
+
+delicious | delicious | delicioso | | adj
+  la suāvis, suāve
+  la! Sweet and pleasant to any of the senses. | Doce e agradável a qualquer sentido.
+  ja おいしい | 0
+  fr délicieux, délicieuse
+  fr! In speech, c'est bon ! | Na fala, c'est bon !
+
+hungry | I'm hungry | estou com fome | | phrase
+  la ēsuriō
+  en~ I am hungry
+  en! Em inglês a pessoa "é" faminta: I'm hungry, e não I have hunger.
+  ja お{腹:なか} が {空:す}きました | -
+  ja~ お{腹:なか}が{空:す}いた
+  ja! "The belly emptied." | "A barriga esvaziou."
+  fr j'ai faim
+
+thirsty | I'm thirsty | estou com sede | | phrase
+  la sitiō
+  la! One of the last words of Christ on the cross. | Uma das últimas palavras de Cristo na cruz.
+  en~ I am thirsty
+  ja {喉:のど} が {渇:かわ}きました | -
+  ja~ {喉:のど}が{渇:かわ}いた
+  ja! "The throat dried." | "A garganta secou."
+  fr j'ai soif
+
+say fish water | The fish is in the water. | O peixe está na água.
+  la Piscis in aquā est.
+  ja {魚:さかな} は {水:みず} の {中:なか} に います。
+  fr Le poisson est dans l'eau.
+
+say coffee sugar | I drink coffee without sugar. | Eu tomo café sem açúcar.
+  la Caffeam sine saccharō bibō.
+  ja {私:わたし} は コーヒー を {砂糖:さとう} なし で {飲:の}みます。
+  fr Je bois du café sans sucre.
+
+say bread | There is no bread. | Não tem pão.
+  la Nūllus pānis est.
+  ja パン が ありません。
+  fr Il n'y a pas de pain.
+
+say wine | Red wine or white wine? | Vinho tinto ou vinho branco?
+  la Vīnum rubrum an album?
+  ja {赤:あか}ワイン です か、 {白:しろ}ワイン です か。
+  fr Du vin rouge ou du vin blanc ?
+
+say egg breakfast | I eat two eggs for breakfast. | Eu como dois ovos no café da manhã.
+  la Duo ōva in ientāculō edō.
+  ja {朝:あさ}ご{飯:はん} に {卵:たまご} を {二:ふた}つ {食:た}べます。
+  fr Je mange deux œufs au petit déjeuner.
+
+say meat delicious | The meat is very good. | A carne está muito boa.
+  la Carō valdē bona est.
+  ja この {肉:にく} は とても おいしい です。
+  fr La viande est très bonne.
+
+say meat | She doesn't eat meat. | Ela não come carne.
+  la Carnem nōn ēst.
+  ja {彼女:かのじょ} は {肉:にく} を {食:た}べません。
+  fr Elle ne mange pas de viande.
+
+say water | Give me some water, please. | Me dê água, por favor.
+  la Dā mihi aquam, quaesō.
+  ja お{水:みず} を ください。
+  fr Donnez-moi de l'eau, s'il vous plaît.
+
+say dinner | Dinner is ready. | O jantar está pronto.
+  la Cēna parāta est.
+  ja {晩:ばん}ご{飯:はん} が できました。
+  fr Le dîner est prêt.
+
+say wine | In wine there is truth. | No vinho está a verdade.
+  la In vīnō vēritās.
+  ja ワイン の {中:なか} に {真実:しんじつ} が ある。
+  fr La vérité est dans le vin.
+
+say bread | Bread and circuses. | Pão e circo.
+  la Pānem et circēnsēs.
+  ja パン と サーカス。
+  fr Du pain et des jeux.
+
+guide la | What Romans never tasted | O que os romanos nunca provaram
+  en No potato, tomato, corn or chocolate: all came from the Americas. Coffee, tea and sugar came from the East. Their names in Latin are modern.
+  pt Nada de batata, tomate, milho ou chocolate: tudo veio das Américas. Café, chá e açúcar vieram do Oriente. Os nomes deles em latim são modernos.
+guide la | Eating something | Comer alguma coisa
+  en What is eaten goes into the accusative: pānis becomes pānem, aqua becomes aquam. Neuters do not change: vīnum bibō.
+  pt O que se come vai para o acusativo: pānis vira pānem, aqua vira aquam. Os neutros não mudam: vīnum bibō.
+
+guide en | Some, any, a | Some, any, a
+  pt O que não se conta leva some: some bread, some water. Na pergunta e na negação, any: is there any milk? Para contar, use a medida: a glass of water.
+guide en | Meals without article | Refeição sem artigo
+  pt Breakfast, lunch e dinner vão sem the e com for ou at: eggs for breakfast, see you at lunch.
+
+guide ja | Before and after eating | Antes e depois de comer
+  en Before: いただきます (itadakimasu), "I humbly receive". After: ごちそうさまでした (gochisōsama deshita), "it was a feast".
+  pt Antes: いただきます (itadakimasu), "recebo com humildade". Depois: ごちそうさまでした (gochisōsama deshita), "foi um banquete".
+guide ja | Katakana for foreign food | Katakana para comida de fora
+  en What came from abroad is written in katakana: パン, ワイン, チーズ, コーヒー. What was there keeps its kanji: 魚, 水, 塩.
+  pt O que veio de fora se escreve em katakana: パン, ワイン, チーズ, コーヒー. O que já existia guarda o kanji: 魚, 水, 塩.
+
+guide fr | Du, de la, des | Du, de la, des
+  en An unmeasured amount takes the partitive: du pain, de la viande, de l'eau, des fruits. After a negative, only de: pas de pain.
+  pt Quantidade sem medida leva o partitivo: du pain, de la viande, de l'eau, des fruits. Depois de negação, só de: pas de pain.
+guide fr | Having hunger | Ter fome
+  en Hunger and thirst are things you have: j'ai faim, j'ai soif, and so is age: j'ai vingt ans.
+  pt Fome e sede se têm, como em português: j'ai faim, j'ai soif. A idade também: j'ai vingt ans.

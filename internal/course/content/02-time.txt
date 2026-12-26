@@ -1,0 +1,378 @@
+module time | Time | Tempo | noun
+picture calendar
+about Days, weeks, months, years | Dias, semanas, meses, anos
+
+lesson Day and year | Dia e ano
+
+day | day | dia | sun
+  la diēs, diēī | m.
+  la! Carpe diem: pluck the day. | Carpe diem: colha o dia.
+  ja {日:ひ} | 0
+  ja! Also the sun. It is the 日 of 日本, Japan. | Também é o sol. É o 日 de 日本, Japão.
+  fr le jour | m.
+  fr! La journée is the day with all that fills it: bonne journée! | La journée é o dia com tudo o que cabe nele: bonne journée!
+
+night | night | noite | night-sky
+  la nox, noctis | f. | noctium
+  ja {夜:よる} | 1
+  fr la nuit | f.
+
+morning | morning | manhã | sunrise
+  la māne | n. indecl.
+  la! Never changes its form. Alone it also means "in the morning". | Nunca muda de forma. Sozinho também quer dizer "de manhã".
+  ja {朝:あさ} | 1
+  fr le matin | m.
+
+week | week | semana
+  la hebdomas, hebdomadis | f.
+  la~ septimāna
+  la! From Greek "seven". The later septimāna gave semana and semaine. | Do grego "sete". O tardio septimāna deu semana e semaine.
+  ja {週:しゅう} | 1
+  ja~ {週間:しゅうかん}
+  ja! To count weeks, 週間 (shūkan): 一週間, one week. | Para contar semanas, 週間 (shūkan): 一週間, uma semana.
+  fr la semaine | f.
+
+month | month | mês | moon
+  la mēnsis, mēnsis | m. | mēnsium
+  ja {月:つき} | 2
+  ja! Also the moon. In month names it is read gatsu, and in "this month" getsu. | Também é a lua. Nos nomes dos meses lê-se gatsu, e em "este mês", getsu.
+  fr le mois | m.
+  fr! Same form in the plural: douze mois. | Igual no plural: douze mois.
+
+year | year | ano | calendar
+  la annus, annī | m.
+  la! Two n's: ānus is something else. | Com dois n: ānus é outra coisa.
+  ja {年:とし} | 2
+  ja! Toshi is also age. After numbers it is read nen: 二年, two years. | Toshi também é idade. Depois de número lê-se nen: 二年, dois anos.
+  fr l'année | f.
+  fr~ l'an
+  fr! An counts (deux ans); année looks at the length (toute l'année). | An conta (deux ans); année olha a duração (toute l'année).
+
+lesson Today and tomorrow | Hoje e amanhã | adv
+
+now | now | agora
+  la nunc
+  ja {今:いま} | 1
+  fr maintenant
+
+today | today | hoje
+  la hodiē
+  la! From hōc diē, on this day. | De hōc diē, neste dia.
+  ja {今日:きょう} | 1
+  ja! Irregular reading: the pair of kanji is read as one piece. | Leitura irregular: os dois kanji são lidos como uma peça só.
+  fr aujourd'hui
+
+yesterday | yesterday | ontem
+  la herī
+  ja {昨日:きのう} | 2
+  fr hier
+
+tomorrow | tomorrow | amanhã
+  la crās
+  la! To procrastinate is to push things to crās. | Procrastinar é empurrar para crās.
+  ja {明日:あした} | 3
+  ja~ {明日:あす}
+  ja! Ashita in speech, asu in the news. | Ashita na fala, asu no jornal.
+  fr demain
+
+every-day | every day | todos os dias
+  la cottīdiē
+  la~ cotīdiē, quotīdiē
+  en! Separado: every day é "todos os dias"; everyday, junto, é "comum, do dia a dia".
+  ja {毎日:まいにち} | 1
+  fr tous les jours
+  fr~ chaque jour
+
+lesson Days of the week | Dias da semana
+
+monday | Monday | segunda-feira
+  la diēs Lūnae | m.
+  la! The Moon's day. | O dia da Lua.
+  en! Dias da semana sempre com maiúscula, e com on: on Monday.
+  ja {月曜日:げつようび} | 3
+  ja! Moon day. | Dia da lua.
+  fr lundi | m.
+  fr! No capital letter. Le lundi means "on Mondays". | Sem maiúscula. Le lundi quer dizer "às segundas".
+
+tuesday | Tuesday | terça-feira
+  la diēs Mārtis | m.
+  la! The day of Mars, god of war. | O dia de Marte, deus da guerra.
+  ja {火曜日:かようび} | 2
+  ja! Fire day. Mars is 火星, the fire star. | Dia do fogo. Marte é 火星, a estrela de fogo.
+  fr mardi | m.
+
+wednesday | Wednesday | quarta-feira
+  la diēs Mercuriī | m.
+  la! The day of Mercury. | O dia de Mercúrio.
+  en! Fala-se "uénzdei": o primeiro d não soa.
+  ja {水曜日:すいようび} | 3
+  ja! Water day. | Dia da água.
+  fr mercredi | m.
+
+thursday | Thursday | quinta-feira
+  la diēs Iovis | m.
+  la! The day of Jupiter, whose genitive is Iovis. | O dia de Júpiter, cujo genitivo é Iovis.
+  en! O dia de Thor, como quinta é o dia de Júpiter em latim.
+  ja {木曜日:もくようび} | 3
+  ja! Wood day. | Dia da madeira.
+  fr jeudi | m.
+
+friday | Friday | sexta-feira
+  la diēs Veneris | m.
+  la! The day of Venus. | O dia de Vênus.
+  ja {金曜日:きんようび} | 3
+  ja! Gold or metal day. | Dia do ouro, ou do metal.
+  fr vendredi | m.
+
+saturday | Saturday | sábado
+  la diēs Sāturnī | m.
+  la~ sabbatum
+  la! The day of Saturn. Sabbatum came with the Church. | O dia de Saturno. Sabbatum veio com a Igreja.
+  ja {土曜日:どようび} | 2
+  ja! Earth day. | Dia da terra.
+  fr samedi | m.
+
+sunday | Sunday | domingo
+  la diēs Sōlis | m.
+  la~ diēs dominica, diēs dominicus
+  la! The Sun's day. The Church renamed it diēs dominica, the Lord's day. | O dia do Sol. A Igreja mudou para diēs dominica, o dia do Senhor.
+  ja {日曜日:にちようび} | 3
+  ja! Sun day. | Dia do sol.
+  fr dimanche | m.
+
+lesson January to June | De janeiro a junho
+
+january | January | janeiro
+  la Iānuārius, Iānuāriī | m. | -
+  la! The month of Janus, god of doors, who looks both ways. | O mês de Jano, deus das portas, que olha para os dois lados.
+  en! Meses com maiúscula e com in: in January.
+  ja {一月:いちがつ} | 4
+  ja! Japanese months are numbers: "first month". | Em japonês os meses são números: "mês um".
+  fr janvier | m.
+  fr! No capital letter: en janvier. | Sem maiúscula: en janvier.
+
+february | February | fevereiro
+  la Februārius, Februāriī | m. | -
+  ja {二月:にがつ} | 3
+  fr février | m.
+
+march | March | março
+  la Mārtius, Mārtiī | m. | -
+  la! The month of Mars, and the first of the old Roman year. | O mês de Marte, e o primeiro do antigo ano romano.
+  ja {三月:さんがつ} | 1
+  fr mars | m.
+  fr! The s is pronounced. | O s se pronuncia.
+
+april | April | abril
+  la Aprīlis, Aprīlis | m. | -
+  ja {四月:しがつ} | 3
+  ja! Always shi, never yon: shigatsu. | Sempre shi, nunca yon: shigatsu.
+  fr avril | m.
+
+may | May | maio
+  la Māius, Māiī | m. | -
+  ja {五月:ごがつ} | 1
+  fr mai | m.
+
+june | June | junho
+  la Iūnius, Iūniī | m. | -
+  ja {六月:ろくがつ} | 4
+  fr juin | m.
+
+lesson July to December | De julho a dezembro
+
+july | July | julho
+  la Iūlius, Iūliī | m. | -
+  la! Named after Julius Caesar. Before him it was Quīntīlis, the fifth. | Nome de Júlio César. Antes era Quīntīlis, o quinto.
+  ja {七月:しちがつ} | 4
+  ja! Always shichi: shichigatsu. | Sempre shichi: shichigatsu.
+  fr juillet | m.
+
+august | August | agosto
+  la Augustus, Augustī | m. | -
+  la! Named after the emperor Augustus. Before him it was Sextīlis, the sixth. | Nome do imperador Augusto. Antes era Sextīlis, o sexto.
+  ja {八月:はちがつ} | 4
+  fr août | m.
+  fr! Say "oot" or "oo": the a is silent. | Fala-se "ut" ou "u": o a é mudo.
+
+september | September | setembro
+  la September, Septembris | m. | -
+  la! The seventh month, back when the year began in March. | O sétimo mês, quando o ano começava em março.
+  ja {九月:くがつ} | 1
+  ja! Always ku, never kyū: kugatsu. | Sempre ku, nunca kyū: kugatsu.
+  fr septembre | m.
+
+october | October | outubro
+  la Octōber, Octōbris | m. | -
+  ja {十月:じゅうがつ} | 4
+  fr octobre | m.
+
+november | November | novembro
+  la November, Novembris | m. | -
+  ja {十一月:じゅういちがつ} | 6
+  fr novembre | m.
+
+december | December | dezembro
+  la December, Decembris | m. | -
+  la! From decem, ten: the tenth month. | De decem, dez: o décimo mês.
+  ja {十二月:じゅうにがつ} | 5
+  fr décembre | m.
+
+lesson This, last, next | Este, passado, que vem | adv
+
+this-year | this year | este ano
+  la hōc annō
+  la! Ablative of time: Latin needs no word for "in". | Ablativo de tempo: o latim dispensa a palavra "em".
+  ja {今年:ことし} | 0
+  ja! Irregular reading: not konnen. | Leitura irregular: não é konnen.
+  fr cette année
+  fr! Cette for the feminine, ce for the masculine: cette année, ce mois-ci. | Cette no feminino, ce no masculino: cette année, ce mois-ci.
+
+last-year | last year | ano passado
+  la superiōre annō
+  la~ annō superiōre, priōre annō, annō priōre
+  en! Sem the e sem in: last year, e não in the last year.
+  ja {去年:きょねん} | 1
+  fr l'année dernière
+  fr~ l'an dernier, l'an passé, l'année passée
+
+next-year | next year | ano que vem
+  la proximō annō
+  la~ annō proximō
+  la! Proximus is "nearest": looking back it can also be last year, so the verb decides. | Proximus é "o mais perto": olhando para trás também pode ser o ano passado, e o verbo decide.
+  ja {来年:らいねん} | 0
+  fr l'année prochaine
+  fr~ l'an prochain
+
+this-month | this month | este mês
+  la hōc mēnse
+  ja {今月:こんげつ} | 0
+  fr ce mois-ci
+  fr~ ce mois
+
+last-month | last month | mês passado
+  la superiōre mēnse
+  la~ mēnse superiōre, priōre mēnse, mēnse priōre
+  ja {先月:せんげつ} | 1
+  fr le mois dernier
+  fr~ le mois passé
+
+next-month | next month | mês que vem
+  la proximō mēnse
+  la~ mēnse proximō
+  ja {来月:らいげつ} | 1
+  fr le mois prochain
+
+lesson Weeks and every year | Semanas e todo ano | adv
+
+this-week | this week | esta semana
+  la hāc hebdomade
+  ja {今週:こんしゅう} | 0
+  fr cette semaine
+
+last-week | last week | semana passada
+  la superiōre hebdomade
+  la~ hebdomade superiōre, priōre hebdomade
+  ja {先週:せんしゅう} | 0
+  fr la semaine dernière
+  fr~ la semaine passée
+
+next-week | next week | semana que vem
+  la proximā hebdomade
+  la~ hebdomade proximā
+  ja {来週:らいしゅう} | 0
+  fr la semaine prochaine
+
+every-year | every year | todo ano
+  la quotannīs
+  ja {毎年:まいとし} | 0
+  ja~ {毎年:まいねん}
+  fr tous les ans
+  fr~ chaque année
+
+say today monday | Today is Monday. | Hoje é segunda-feira.
+  la Hodiē diēs Lūnae est.
+  ja {今日:きょう} は {月曜日:げつようび} です。
+  fr Aujourd'hui, c'est lundi.
+
+say yesterday sunday | Yesterday was Sunday. | Ontem foi domingo.
+  la Herī diēs Sōlis fuit.
+  ja {昨日:きのう} は {日曜日:にちようび} でした。
+  fr Hier, c'était dimanche.
+
+say every-day | I work every day. | Eu trabalho todos os dias.
+  la Cottīdiē labōrō.
+  ja {私:わたし} は {毎日:まいにち} {働:はたら}きます。
+  fr Je travaille tous les jours.
+
+say last-year | Last year I went to Japan. | Ano passado eu fui ao Japão.
+  la Superiōre annō in Iapōniam īvī.
+  ja {去年:きょねん}、 {日本:にほん} へ {行:い}きました。
+  fr L'année dernière, je suis allé au Japon.
+
+say next-year | Next year I will learn Latin. | Ano que vem eu vou aprender latim.
+  la Proximō annō linguam Latīnam discam.
+  ja {来年:らいねん}、 ラテン{語:ご} を {習:なら}います。
+  fr L'année prochaine, j'apprendrai le latin.
+
+say year month | A year has twelve months. | Um ano tem doze meses.
+  la Annus duodecim mēnsēs habet.
+  ja {一年:いちねん} は {十二:じゅうに}か{月:げつ} です。
+  fr Une année a douze mois.
+
+say august | My birthday is in August. | Meu aniversário é em agosto.
+  la Diēs nātālis meus mēnse Augustō est.
+  ja {私:わたし} の {誕生日:たんじょうび} は {八月:はちがつ} です。
+  fr Mon anniversaire est en août.
+
+say saturday | On Saturday we train. | No sábado nós treinamos.
+  la Diē Sāturnī nōs exercēmus.
+  ja {土曜日:どようび} に {練習:れんしゅう} します。
+  fr Samedi, nous nous entraînons.
+
+say this-week | This week is long. | Esta semana está comprida.
+  la Haec hebdomas longa est.
+  ja {今週:こんしゅう} は {長:なが}い です。
+  fr Cette semaine est longue.
+
+say last-month | Where were you last month? | Onde você estava no mês passado?
+  la Ubi superiōre mēnse erās?
+  ja {先月:せんげつ} は どこ に いました か。
+  fr Où étais-tu le mois dernier ?
+
+say tomorrow friday | Tomorrow is Friday. | Amanhã é sexta-feira.
+  la Crās diēs Veneris erit.
+  ja {明日:あした} は {金曜日:きんようび} です。
+  fr Demain, c'est vendredi.
+
+guide la | When? The ablative | Quando? O ablativo
+  en A point in time goes into the ablative with no preposition: hōc annō, this year; mēnse Augustō, in August; diē Lūnae, on Monday.
+  pt O momento vai para o ablativo, sem preposição: hōc annō, este ano; mēnse Augustō, em agosto; diē Lūnae, na segunda.
+guide la | The gods of the week | Os deuses da semana
+  en Each day belongs to a planet and its god. Spanish, French and Italian kept them: Lūnae is lunes, lundi, lunedì. Portuguese changed to the numbered days of the Church.
+  pt Cada dia pertence a um planeta e a seu deus. Espanhol, francês e italiano guardaram os nomes: Lūnae é lunes, lundi, lunedì. O português trocou pelos dias numerados da Igreja.
+guide la | The months are adjectives | Os meses são adjetivos
+  en Iānuārius really means "of Janus", with mēnsis understood. That is why it agrees: mēnse Iānuāriō, in January.
+  pt Iānuārius quer dizer "de Jano", com mēnsis subentendido. Por isso concorda: mēnse Iānuāriō, em janeiro.
+
+guide en | On, in, at | On, in, at
+  pt On para dias (on Monday), in para meses e anos (in May, in 2026), at para horas (at six). Com this, last, next e every não vai preposição: last year, every day.
+guide en | Capital letters | Maiúsculas
+  pt Dias e meses levam maiúscula sempre: Monday, January. Em português, francês e espanhol não levam.
+
+guide ja | 今 先 来 毎 | 今 先 来 毎
+  en Four kanji build the whole lesson: 今 this, 先 last, 来 next, 毎 every. Put them before 週 (week), 月 (month) and 年 (year). Only "last year" escapes: 去年.
+  pt Quatro kanji montam a lição toda: 今 este, 先 passado, 来 próximo, 毎 todo. Eles vêm antes de 週 (semana), 月 (mês) e 年 (ano). Só "ano passado" escapa: 去年.
+guide ja | に for dates | に nas datas
+  en Days of the week and months take に: 土曜日に, on Saturday; 八月に, in August. Today, tomorrow, last year and the like take nothing.
+  pt Dias da semana e meses levam に: 土曜日に, no sábado; 八月に, em agosto. Hoje, amanhã, ano passado e parecidos não levam nada.
+guide ja | Seven elements | Sete elementos
+  en The first kanji of each weekday is a planet and an element: moon, fire, water, wood, gold, earth, sun. All end in 曜日 (yōbi).
+  pt O primeiro kanji de cada dia é um planeta e um elemento: lua, fogo, água, madeira, ouro, terra, sol. Todos terminam em 曜日 (yōbi).
+
+guide fr | Dernier and prochain | Dernier e prochain
+  en They come after the noun and agree: le mois dernier, la semaine dernière. Before it, dernier is "the final one": la dernière semaine.
+  pt Vêm depois do substantivo e concordam: le mois dernier, la semaine dernière. Antes dele, dernier é "o último de todos": la dernière semaine.
+guide fr | En janvier, lundi | En janvier, lundi
+  en Months take en (en mai); a single weekday takes nothing (lundi, je travaille); a habit takes le (le lundi).
+  pt Mês leva en (en mai); um dia só não leva nada (lundi, je travaille); costume leva le (le lundi).

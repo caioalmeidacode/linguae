@@ -1,0 +1,813 @@
+module judo | Judo | Judô | noun
+only ja
+picture black-belt
+about The words of the dojo, the throws and the belt exams | As palavras do dojô, os golpes e os exames de faixa
+
+section Fundamentals | Fundamentos
+
+lesson The body on the mat | O corpo no tatame
+use body.head body.face body.eye body.ear body.nose body.mouth body.neck body.shoulder body.chest body.back body.arm body.elbow body.hand body.finger body.knee body.foot
+
+hara | belly | barriga
+  ja {腹:はら} | 2
+waki | armpit | axila
+  ja {脇:わき} | 2
+tekubi | wrist | pulso
+  ja {手首:てくび} | 1
+koshi | hip, waist | quadril
+  ja {腰:こし} | 0
+momo | thigh | coxa
+  ja {腿:もも} | 1
+ashikubi | ankle | tornozelo
+  ja {足首:あしくび} | 2
+kakato | heel | calcanhar
+  ja {踵:かかと} | 0
+
+lesson The judogi | O judogui
+
+judogi | judo uniform | uniforme de judô | kimono
+  ja {柔道着:じゅうどうぎ} | -
+  ja! In Brazil, judogui. | No Brasil, judogui.
+uwagi | jacket | casaco
+  ja {上着:うわぎ} | 0
+  ja! Also a coat. In the dojo people often say just "wagui". | Também é paletó. No dojô se diz muitas vezes só wagui.
+shitabaki | trousers | calça
+  ja {下穿:したば}き | 0
+  ja~ ズボン
+  ja! Also zubon. | Também zubon.
+obi | belt | faixa | black-belt
+  ja {帯:おび} | 1
+eri | collar, lapel | gola, lapela
+  ja {襟:えり} | 2
+sode | sleeve | manga
+  ja {袖:そで} | 0
+sode-guchi | sleeve opening | boca da manga
+  ja {袖口:そでぐち} | 0
+suso | trouser hem | barra da calça
+  ja {裾:すそ} | 0
+zori | sandals | chinelo
+  ja {草履:ぞうり} | 0
+
+ask close | How does the judogi jacket close? | Como se fecha o casaco do judogui?
+  right Left side over the right | Lado esquerdo por cima do direito
+  wrong Right side over the left | Lado direito por cima do esquerdo
+  wrong Either way | Tanto faz
+  wrong Both ends inside the trousers | As duas pontas por dentro da calça
+  why Left over right, for men and women. | Esquerda sobre direita, para homens e mulheres.
+
+lesson Bows and posture | Cumprimentos e saudação
+
+rei | bow | saudação, cumprimento
+  ja {礼:れい} | 1
+ritsu-rei | standing bow | saudação em pé
+  ja {立礼:りつれい} | 0
+  ja! Also called tachi-rei. | Também chamada tachi-rei.
+  ja~ {立:たち}{礼:れい}
+za-rei | kneeling bow | saudação ajoelhado
+  ja {座礼:ざれい} | 0
+seiza | sitting on the heels | sentado sobre os calcanhares
+  ja {正座:せいざ} | 0
+agura | sitting with crossed legs | sentado com as pernas cruzadas
+  ja {胡坐:あぐら} | 0
+chokuritsu | standing straight, heels together, arms at the sides | em pé, calcanhares juntos, braços ao lado do corpo
+  ja {直立:ちょくりつ} | 0
+kiotsuke | attention | atenção, posição de sentido
+  ja {気:き}をつけ | -
+mokuso | meditation, at the start and end of class | meditação, no início e no fim da aula
+  ja {黙想:もくそう} | 0
+shomen-ni-rei | bow to the front of the dojo | saudação à frente do dojô
+  ja {正面:しょうめん}に{礼:れい} | -
+sensei-ni-rei | bow to the teacher | saudação ao professor
+  ja {先生:せんせい}に{礼:れい} | -
+otagai-ni-rei | bow to each other | saudação entre os colegas
+  ja お{互:たが}いに{礼:れい} | -
+
+ask thirty | In the standing bow, how far does the body lean? | No ritsu-rei, o tronco se inclina cerca de…
+  right 30° | 30°
+  wrong 10° | 10°
+  wrong 45° | 45°
+  wrong 90° | 90°
+  why About 30°, with the hands sliding down to just above the knees. | Cerca de 30°, com as mãos deslizando até acima dos joelhos.
+ask hands | In the kneeling bow, where do the hands go? | No za-rei, onde vão as mãos?
+  right On the mat, in front of the knees | No tatame, à frente dos joelhos
+  wrong On the thighs | Nas coxas
+  wrong Beside the hips | Ao lado do quadril
+  wrong Behind the back | Atrás das costas
+  why About 10 to 12 cm in front of the knees. | A cerca de 10 a 12 cm dos joelhos.
+
+lesson Who is who | Hierarquia
+
+sensei | teacher | professor
+  ja {先生:せんせい} | 3
+shihan | master, the title of Jigoro Kano | mestre, título dado a Jigoro Kano
+  ja {師範:しはん} | 1
+senpai | senior student | aluno mais antigo
+  ja {先輩:せんぱい} | 0
+kohai | junior student | aluno mais novo no grupo
+  ja {後輩:こうはい} | 0
+kyu | grade of the colored belts | cada grau das faixas coloridas
+  ja {級:きゅう} | 1
+dan | grade of the black belt | cada grau da faixa preta
+  ja {段:だん} | 1
+dangai | everyone below black belt | grupo de todas as faixas antes da preta
+  ja {段外:だんがい} | -
+yudansha | black belts from 1st to 5th dan | grupo do 1º ao 5º dan
+  ja {有段者:ゆうだんしゃ} | 3
+kodansha | from 6th dan up | grupo do 6º dan em diante
+  ja {高段者:こうだんしゃ} | -
+shodan | first dan | primeiro dan
+  ja {初段:しょだん} | 0
+
+lesson The belts | Ordem das faixas
+
+belt11 | white and gray belt (11th kyu) | faixa branca e cinza (11º kyu) | #ffffff #8a8a8a
+  ja {十一級:じゅういっきゅう} | -
+belt10 | gray belt (10th kyu) | faixa cinza (10º kyu) | #8a8a8a
+  ja {十級:じゅっきゅう} | -
+  ja~ {十級:じっきゅう}
+belt9 | gray and blue belt (9th kyu) | faixa cinza e azul (9º kyu) | #8a8a8a #1f5fbf
+  ja {九級:きゅうきゅう} | -
+belt8 | blue belt (8th kyu) | faixa azul (8º kyu) | #1f5fbf
+  ja {八級:はっきゅう} | -
+  ja~ {八級:はちきゅう}
+belt7 | blue and yellow belt (7th kyu) | faixa azul e amarela (7º kyu) | #1f5fbf #f2cf1d
+  ja {七級:ななきゅう} | -
+  ja~ {七級:しちきゅう}
+belt6 | yellow belt (6th kyu) | faixa amarela (6º kyu) | #f2cf1d
+  ja {六級:ろっきゅう} | -
+belt5 | yellow and orange belt (5th kyu) | faixa amarela e laranja (5º kyu) | #f2cf1d #ee7a1a
+  ja {五級:ごきゅう} | -
+belt4 | orange belt (4th kyu) | faixa laranja (4º kyu) | #ee7a1a
+  ja {四級:よんきゅう} | -
+belt3 | green belt (3rd kyu) | faixa verde (3º kyu) | #1f8a4c
+  ja {三級:さんきゅう} | -
+belt2 | purple belt (2nd kyu) | faixa roxa (2º kyu) | #6b3fa0
+  ja {二級:にきゅう} | -
+belt1 | brown belt (1st kyu) | faixa marrom (1º kyu) | #7a4a26
+  ja {一級:いっきゅう} | -
+
+ask d1 | Which belt goes from 1st to 5th dan? | Que faixa usa quem é do 1º ao 5º dan?
+  right Black | Preta
+  wrong Brown | Marrom
+  wrong Red | Vermelha
+  wrong Red and white | Vermelha e branca
+  why 1st to 5th dan: black belt, 黒帯 (kuroobi). | 1º ao 5º dan: faixa preta, 黒帯 (kuroobi).
+ask d6 | Which belt goes from 6th to 8th dan? | Que faixa usa quem é do 6º ao 8º dan?
+  right Red and white | Vermelha e branca
+  wrong Black | Preta
+  wrong Red | Vermelha
+  wrong Purple | Roxa
+  why 6th to 8th dan: red and white, 紅白帯 (kōhakuobi). | 6º ao 8º dan: vermelha e branca, 紅白帯 (kōhakuobi).
+ask d9 | Which belt do 9th and 10th dan wear? | Que faixa usa quem é 9º ou 10º dan?
+  right Red | Vermelha
+  wrong Black | Preta
+  wrong Red and white | Vermelha e branca
+  wrong Brown | Marrom
+  why 9th and 10th dan: red, 赤帯 (akaobi). | 9º e 10º dan: vermelha, 赤帯 (akaobi).
+
+lesson Counting | Contagem
+use numbers.n1 numbers.n2 numbers.n3 numbers.n4 numbers.n5 numbers.n6 numbers.n7 numbers.n8 numbers.n9 numbers.n10
+
+lesson Directions and sizes | Direções e tamanhos
+
+migi | right | direita
+  ja {右:みぎ} | 0
+hidari | left | esquerda
+  ja {左:ひだり} | 0
+mae | front | frente
+  ja {前:まえ} | 1
+ushiro | back, behind | trás
+  ja {後:うし}ろ | 0
+yoko | side | lado
+  ja {横:よこ} | 0
+sumi | corner, diagonal | canto, diagonal
+  ja {隅:すみ} | 1
+ue | up, above | em cima
+  ja {上:うえ} | 0
+shita | down, below | embaixo
+  ja {下:した} | 0
+uchi | inside | dentro
+  ja {内:うち} | 0
+soto | outside | fora
+  ja {外:そと} | 1
+naka | middle | meio
+  ja {中:なか} | 1
+o | big (in names) | grande (nos nomes)
+  ja {大:おお} | -
+ko | small (in names) | pequeno (nos nomes)
+  ja {小:こ} | -
+
+lesson Dojo and training | Dojô e treino
+
+dojo | place of training | local onde se treina
+  ja {道場:どうじょう} | 1
+  ja! "Place of the way". | "Lugar do caminho".
+tatami | mat | piso onde se luta
+  ja {畳:たたみ} | 0
+keiko | training, practice | treino, prática
+  ja {稽古:けいこ} | 1
+randori | free practice | treino livre
+  ja {乱取:らんどり} | 0
+uchi-komi | repeating the entry without throwing | repetição da entrada do golpe, sem projetar
+  ja {打込:うちこみ} | 0
+nage-komi | repeating the throw to the end | repetição do golpe, projetando
+  ja {投込:なげこみ} | 0
+kata | forms: techniques in a fixed order | formas: técnicas em sequência fixa
+  ja {形:かた} | 2
+tori | the one who applies the technique | quem aplica a técnica
+  ja {取:とり} | -
+uke | the one who receives the technique | quem recebe a técnica
+  ja {受:うけ} | -
+kiai | shout that joins energy and spirit | grito que une energia e espírito
+  ja {気合:きあい} | 0
+
+lesson What people say | Expressões
+use greetings.please greetings.thank-you greetings.yes greetings.no
+
+arigato-gozaimashita | thank you very much (when class is over) | muito obrigado (no fim da aula)
+  ja ありがとう ございました | -
+maitta | I give up | desisto
+  ja {参:まい}った | 1
+  ja! Said, or tapped twice on the partner or the mat. | Dito, ou batendo duas vezes no colega ou no tatame.
+
+lesson History and principles | História e princípios
+
+judo | gentle way | caminho suave
+  ja {柔道:じゅうどう} | 1
+kodokan | the first judo school, in Tokyo | a primeira escola de judô, em Tóquio
+  ja {講道館:こうどうかん} | -
+  ja! "Hall to teach the way". | "Casa para ensinar o caminho".
+seiryoku-zenyo | best use of energy | melhor uso da energia
+  ja {精力善用:せいりょくぜんよう} | -
+jita-kyoei | mutual prosperity and benefit | prosperidade e benefício mútuos
+  ja {自他共栄:じたきょうえい} | -
+
+ask kano | Who created judo? | Quem criou o judô?
+  right Jigoro Kano | Jigoro Kano
+  wrong Kyuzo Mifune | Kyuzo Mifune
+  wrong Mitsuyo Maeda | Mitsuyo Maeda
+  wrong Gichin Funakoshi | Gichin Funakoshi
+  why Jigoro Kano (嘉納治五郎), called shihan. | Jigoro Kano (嘉納治五郎), chamado de shihan.
+ask ju | What does "ju" (柔) mean? | O que significa "ju" (柔)?
+  right Gentle | Suave
+  wrong Way | Caminho
+  wrong Strong | Forte
+  wrong Fight | Luta
+  why 柔 is gentle, yielding. | 柔 é suave, que cede.
+ask do | What does "do" (道) mean? | O que significa "dô" (道)?
+  right Way | Caminho
+  wrong Gentle | Suave
+  wrong House | Casa
+  wrong Throw | Golpe
+  why 道 is way, path. | 道 é caminho.
+ask y1882 | In what year was the Kodokan founded? | Em que ano o Kodokan foi fundado?
+  right 1882 | 1882
+  wrong 1860 | 1860
+  wrong 1938 | 1938
+  wrong 1964 | 1964
+  why May 1882. | Maio de 1882.
+ask jujutsu | From which art did judo come? | De qual arte o judô se originou?
+  right Jujutsu | Ju-jutsu
+  wrong Karate | Karatê
+  wrong Sumo | Sumô
+  wrong Kendo | Kendô
+  why Kano built judo from jujutsu (柔術). | Kano criou o judô a partir do ju-jutsu (柔術).
+ask born | In what year was Jigoro Kano born? | Em que ano Jigoro Kano nasceu?
+  right 1860 | 1860
+  wrong 1882 | 1882
+  wrong 1900 | 1900
+  wrong 1938 | 1938
+  why October 28, 1860. | 28 de outubro de 1860.
+ask died | In what year did Jigoro Kano die? | Em que ano Jigoro Kano morreu?
+  right 1938 | 1938
+  wrong 1882 | 1882
+  wrong 1954 | 1954
+  wrong 1964 | 1964
+  why May 4, 1938, on board a ship. | 4 de maio de 1938, em viagem de navio.
+ask br54 | In what year was the first Brazilian Judo Championship? | Em que ano foi o 1º Campeonato Brasileiro de Judô?
+  right 1954 | 1954
+  wrong 1938 | 1938
+  wrong 1964 | 1964
+  wrong 1972 | 1972
+  why 1954. | 1954.
+ask oly64 | At which Olympics did judo first appear? | Em que Olimpíada o judô estreou?
+  right Tokyo 1964 | Tóquio 1964
+  wrong Rome 1960 | Roma 1960
+  wrong Munich 1972 | Munique 1972
+  wrong Seoul 1988 | Seul 1988
+  why Tokyo 1964. The CBJ treats Munich 1972 as the official entry. | Tóquio 1964. A CBJ trata Munique 1972 como a entrada oficial.
+ask oly72 | After 1964, at which Olympics did judo come back, now as an official sport? | Depois de 1964, em que Olimpíada o judô voltou, já como esporte oficial?
+  right Munich 1972 | Munique 1972
+  wrong Mexico 1968 | México 1968
+  wrong Montreal 1976 | Montreal 1976
+  wrong Moscow 1980 | Moscou 1980
+  why Out in 1968, back in Munich 1972. | Ficou fora em 1968 e voltou em Munique 1972.
+ask world56 | In what year was the first Judo World Championship? | Em que ano foi o 1º Campeonato Mundial de Judô?
+  right 1956 | 1956
+  wrong 1954 | 1954
+  wrong 1964 | 1964
+  wrong 1972 | 1972
+  why 1956, in Japan. | 1956, no Japão.
+ask rio | Which city hosted the World Championships of 1965, 2007 and 2013? | Em que cidade foram os Mundiais de 1965, 2007 e 2013?
+  right Rio de Janeiro | Rio de Janeiro
+  wrong São Paulo | São Paulo
+  wrong Tokyo | Tóquio
+  wrong Brasília | Brasília
+  why All three were in Rio de Janeiro. | Os três foram no Rio de Janeiro.
+
+section Techniques | Técnicas
+
+lesson How techniques are divided | Divisões das técnicas
+
+tachi-waza | standing techniques | técnicas em pé
+  ja {立技:たちわざ} | -
+ne-waza | ground techniques | técnicas no solo
+  ja {寝技:ねわざ} | -
+nage-waza | throwing techniques | técnicas de projeção
+  ja {投技:なげわざ} | -
+katame-waza | control techniques | técnicas de controle
+  ja {固技:かためわざ} | -
+  ja! Holds, chokes and armlocks together. | Reúne imobilização, estrangulamento e chave.
+atemi-waza | striking techniques to vital points | técnicas de ataque a pontos vitais
+  ja {当身技:あてみわざ} | -
+te-waza | hand and arm techniques | técnicas de mão e braço
+  ja {手技:てわざ} | -
+koshi-waza | hip techniques | técnicas de quadril
+  ja {腰技:こしわざ} | -
+ashi-waza | foot and leg techniques | técnicas de pé e perna
+  ja {足技:あしわざ} | -
+ma-sutemi-waza | sacrifice techniques, falling on the back | técnicas de sacrifício, caindo de costas
+  ja {真捨身技:ますてみわざ} | -
+yoko-sutemi-waza | sacrifice techniques, falling on the side | técnicas de sacrifício, caindo de lado
+  ja {横捨身技:よこすてみわざ} | -
+osaekomi-waza | holding techniques | técnicas de imobilização
+  ja {抑込技:おさえこみわざ} | -
+shime-waza | choking techniques | técnicas de estrangulamento
+  ja {絞技:しめわざ} | -
+kansetsu-waza | armlock techniques | técnicas de chave de braço
+  ja {関節技:かんせつわざ} | -
+
+lesson Combinations and counters | Combinações, contragolpes e defesas
+
+renraku-henka-waza | techniques combined in opposite directions | técnicas combinadas em sentidos opostos
+  ja {連絡変化技:れんらくへんかわざ} | -
+  ja! Some handouts write renraku-renka-waza. | Algumas apostilas escrevem renraku-renka-waza.
+renzoku-waza | techniques combined in the same direction | técnicas combinadas no mesmo sentido
+  ja {連続技:れんぞくわざ} | -
+kaeshi-waza | counter | contragolpe
+  ja {返技:かえしわざ} | -
+fusegi | defense | defesa
+  ja {防:ふせ}ぎ | -
+nogare-kata | escape from a hold | saída de imobilização
+  ja {逃:のが}れ{方:かた} | -
+tokui-waza | a judoka's favorite technique | golpe preferido do judoca
+  ja {得意技:とくいわざ} | -
+
+lesson Falling | Ukemi
+
+ukemi | breakfall | técnica de amortecer a queda
+  ja {受身:うけみ} | 3
+ushiro-ukemi | backward fall | queda para trás
+  ja {後受身:うしろうけみ} | -
+yoko-ukemi | sideways fall | queda para o lado
+  ja {横受身:よこうけみ} | -
+mae-ukemi | forward fall | queda para a frente
+  ja {前受身:まえうけみ} | -
+zenpo-kaiten-ukemi | forward rolling fall | queda com rolamento para a frente
+  ja {前方回転受身:ぜんぽうかいてんうけみ} | -
+  ja! Often written zempo-kaiten-ukemi. | Escreve-se muito zempo-kaiten-ukemi.
+
+lesson Posture | Posturas
+
+shisei | posture | postura
+  ja {姿勢:しせい} | 0
+shizen-hontai | basic natural posture | postura natural básica
+  ja {自然本体:しぜんほんたい} | -
+migi-shizentai | natural posture, right foot forward | postura natural, pé direito à frente
+  ja {右自然体:みぎしぜんたい} | -
+hidari-shizentai | natural posture, left foot forward | postura natural, pé esquerdo à frente
+  ja {左自然体:ひだりしぜんたい} | -
+jigo-hontai | basic defensive posture | postura defensiva básica
+  ja {自護本体:じごほんたい} | -
+migi-jigotai | defensive posture, right foot forward | postura defensiva, pé direito à frente
+  ja {右自護体:みぎじごたい} | -
+hidari-jigotai | defensive posture, left foot forward | postura defensiva, pé esquerdo à frente
+  ja {左自護体:ひだりじごたい} | -
+
+lesson Moving | Deslocamentos
+
+shintai | moving on the mat | deslocamento
+  ja {進退:しんたい} | 1
+ayumi-ashi | normal steps, one foot passing the other | passada natural, um pé passa o outro
+  ja {歩:あゆ}み{足:あし} | -
+tsugi-ashi | one foot follows the other without passing it | passada em que um pé segue o outro sem passar
+  ja {継:つ}ぎ{足:あし} | -
+suri-ashi | sliding the feet on the mat | andar deslizando os pés no tatame
+  ja {摺:す}り{足:あし} | -
+tai-sabaki | turning the body to dodge or enter | giro do corpo para esquivar ou entrar
+  ja {体捌:たいさば}き | -
+
+lesson Grips | Pegadas
+
+kumi-kata | way of gripping | forma de pegada
+  ja {組:く}み{方:かた} | -
+naka-sode | grip on the middle of the sleeve | pegada no meio da manga
+  ja {中袖:なかそで} | -
+oku-sode | grip deep on the sleeve | pegada no fundo da manga
+  ja {奥袖:おくそで} | -
+naka-eri | grip on the middle of the lapel | pegada no meio da gola
+  ja {中襟:なかえり} | -
+oku-eri | grip high on the collar | pegada no alto da gola
+  ja {奥襟:おくえり} | -
+ushiro-eri | grip on the back of the collar | pegada atrás da gola
+  ja {後襟:うしろえり} | -
+hikite | pulling hand | mão que puxa
+  ja {引手:ひきて} | -
+tsurite | lifting hand | mão que levanta
+  ja {釣手:つりて} | -
+ai-yotsu | both fighters gripping on the same side | os dois lutadores com pegada do mesmo lado
+  ja {相四:あいよ}つ | -
+kenka-yotsu | fighters gripping on opposite sides | os dois lutadores com pegadas de lados opostos
+  ja {喧嘩四:けんかよ}つ | -
+
+lesson Phases of a throw | Fases do golpe e desequilíbrio
+
+kuzushi | breaking the balance | desequilíbrio
+  ja {崩:くず}し | 3
+tsukuri | fitting in, preparation | preparação, encaixe
+  ja {作:つく}り | 3
+kake | execution | execução
+  ja {掛:か}け | 2
+happo-no-kuzushi | breaking the balance in eight directions | desequilíbrio nas oito direções
+  ja {八方:はっぽう}の{崩:くず}し | -
+mae-kuzushi | off balance to the front | desequilíbrio para a frente
+  ja {前崩:まえくず}し | -
+ushiro-kuzushi | off balance to the back | desequilíbrio para trás
+  ja {後崩:うしろくず}し | -
+migi-kuzushi | off balance to the right | desequilíbrio para a direita
+  ja {右崩:みぎくず}し | -
+hidari-kuzushi | off balance to the left | desequilíbrio para a esquerda
+  ja {左崩:ひだりくず}し | -
+migi-mae-sumi-kuzushi | off balance to the right front corner | desequilíbrio na diagonal direita da frente
+  ja {右前隅崩:みぎまえすみくず}し | -
+hidari-mae-sumi-kuzushi | off balance to the left front corner | desequilíbrio na diagonal esquerda da frente
+  ja {左前隅崩:ひだりまえすみくず}し | -
+migi-ushiro-sumi-kuzushi | off balance to the right back corner | desequilíbrio na diagonal direita de trás
+  ja {右後隅崩:みぎうしろすみくず}し | -
+hidari-ushiro-sumi-kuzushi | off balance to the left back corner | desequilíbrio na diagonal esquerda de trás
+  ja {左後隅崩:ひだりうしろすみくず}し | -
+
+lesson Words inside the names | Palavras dos golpes
+
+nage | throw | projetar
+  ja {投:なげ} | -
+gari | reap | ceifar
+  ja {刈:がり} | -
+harai | sweep | varrer
+  ja {払:はらい} | -
+gake | hook | enganchar
+  ja {掛:がけ} | -
+guruma | wheel | roda
+  ja {車:ぐるま} | -
+otoshi | drop | derrubar
+  ja {落:おとし} | -
+makikomi | wrap with the body | enrolar junto com o corpo
+  ja {巻込:まきこみ} | -
+tsuri-komi | lift and pull | puxar levantando
+  ja {釣込:つりこみ} | -
+seoi | carry on the back | carregar nas costas
+  ja {背負:せおい} | -
+uki | float | flutuar
+  ja {浮:うき} | -
+hane | spring | saltar, impulsionar
+  ja {跳:はね} | -
+sutemi | sacrifice | sacrifício
+  ja {捨身:すてみ} | -
+morote | two hands | duas mãos
+  ja {双手:もろて} | -
+gatame | hold, lock | controlar, prender
+  ja {固:がため} | -
+jime | choke | estrangular
+  ja {絞:じめ} | -
+juji | cross | cruz
+  ja {十字:じゅうじ} | -
+sankaku | triangle | triângulo
+  ja {三角:さんかく} | -
+shiho | four sides | quatro lados
+  ja {四方:しほう} | -
+kuzure | variation | variação
+  ja {崩:くずれ} | -
+
+section Throws and holds | Golpes
+
+lesson Te-waza | Te-waza
+about Hand and arm throws | Golpes de mão e braço
+
+seoi-nage | shoulder throw | projeção carregando nas costas
+  ja {背負投:せおいなげ} | -
+  move te 1 zIq0xI0ogxk
+tai-otoshi | body drop | queda do corpo
+  ja {体落:たいおとし} | -
+  move te 2 4x6S3Q-Ktv8
+kata-guruma | shoulder wheel | roda pelos ombros
+  ja {肩車:かたぐるま} | -
+  move te 3 cnHRhSy8yi4
+sukui-nage | scooping throw | projeção em concha, recolhendo
+  ja {掬投:すくいなげ} | -
+  move te 4 vU6aJ2kFxoI
+uki-otoshi | floating drop | queda flutuante
+  ja {浮落:うきおとし} | -
+  move te 4 6H5tmncOY4Q
+ippon-seoi-nage | one-arm shoulder throw | projeção nas costas com um braço só
+  ja {一本背負投:いっぽんせおいなげ} | -
+  move te 0 FQnOlCxo4oI
+morote-seoi-nage | two-hand shoulder throw | projeção nas costas com as duas mãos
+  ja {双手背負投:もろてせおいなげ} | -
+  move te 0 UjtL1h9htb8 other
+seoi-otoshi | shoulder drop | queda carregando nas costas
+  ja {背負落:せおいおとし} | -
+  move te 0 vu1TMVNnq34
+te-guruma | hand wheel | roda com as mãos
+  ja {手車:てぐるま} | -
+  move te 0 i1vdi8hEAPU other
+
+lesson Koshi-waza | Koshi-waza
+about Hip throws | Golpes de quadril
+
+uki-goshi | floating hip | quadril flutuante
+  ja {浮腰:うきごし} | -
+  move koshi 1 bPKwtB4lyOQ
+o-goshi | large hip throw | grande golpe de quadril
+  ja {大腰:おおごし} | -
+  move koshi 1 yhu1mfy2vJ4
+koshi-guruma | hip wheel | roda de quadril
+  ja {腰車:こしぐるま} | -
+  move koshi 2 SU7Id6uVJ44
+tsuri-komi-goshi | lifting and pulling hip throw | quadril puxando e levantando
+  ja {釣込腰:つりこみごし} | -
+  move koshi 2 McfzA0yRVt4
+harai-goshi | sweeping hip throw | varrida de quadril
+  ja {払腰:はらいごし} | -
+  move koshi 2 qTo8HlAAkOo
+tsuri-goshi | lifting hip throw, by the belt | quadril suspendendo pela faixa
+  ja {釣腰:つりごし} | -
+  move koshi 3 51Htlp7xEvE
+hane-goshi | spring hip throw | quadril com impulso (salto)
+  ja {跳腰:はねごし} | -
+  move koshi 3 M9_7De6A1kk
+utsuri-goshi | changing hip throw | quadril com transferência (troca)
+  ja {移腰:うつりごし} | -
+  move koshi 4 4pQd_bEnlf0
+sode-tsuri-komi-goshi | sleeve lifting and pulling hip throw | quadril puxando e levantando pela manga
+  ja {袖釣込腰:そでつりこみごし} | -
+  move koshi 0 QsmAxpmYLOI
+ushiro-goshi | rear hip throw | quadril para trás
+  ja {後腰:うしろごし} | -
+  move koshi 0 ORIYstuxYT8
+
+lesson Ashi-waza | Ashi-waza
+about Foot and leg throws | Golpes de pé e perna
+
+de-ashi-harai | advancing foot sweep | varrida do pé que avança
+  ja {出足払:であしはらい} | -
+  move ashi 1 4BUUvqxi_Kk
+hiza-guruma | knee wheel | roda no joelho
+  ja {膝車:ひざぐるま} | -
+  move ashi 1 JPJx9-oAVns
+sasae-tsuri-komi-ashi | blocking the supporting foot, lifting and pulling | bloqueio do pé de apoio, puxando e levantando
+  ja {支釣込足:ささえつりこみあし} | -
+  move ashi 1 699i--pvYmE
+o-soto-gari | large outer reap | grande ceifada por fora
+  ja {大外刈:おおそとがり} | -
+  move ashi 1 c-A_nP7mKAc
+o-uchi-gari | large inner reap | grande ceifada por dentro
+  ja {大内刈:おおうちがり} | -
+  move ashi 1 0itJFhV9pDQ
+ko-soto-gari | small outer reap | pequena ceifada por fora
+  ja {小外刈:こそとがり} | -
+  move ashi 2 jeQ541ScLB4
+ko-uchi-gari | small inner reap | pequena ceifada por dentro
+  ja {小内刈:こうちがり} | -
+  move ashi 2 3Jb3tZvr9Ng
+okuri-ashi-harai | sweep of both feet, following the step | varrida dos dois pés, acompanhando o passo
+  ja {送足払:おくりあしはらい} | -
+  move ashi 2 nw1ZdRjrdRI
+uchi-mata | inner thigh throw | parte interna da coxa
+  ja {内股:うちまた} | -
+  move ashi 2 iUpSu5J-bgw
+ko-soto-gake | small outer hook | pequeno gancho por fora
+  ja {小外掛:こそとがけ} | -
+  move ashi 3 8b6kY4s4zH4
+ashi-guruma | leg wheel | roda na perna
+  ja {足車:あしぐるま} | -
+  move ashi 3 ROeayhvom9U
+harai-tsuri-komi-ashi | foot sweep, lifting and pulling | varrida do pé, puxando e levantando
+  ja {払釣込足:はらいつりこみあし} | -
+  move ashi 3 gGPXvWL8VbE
+o-guruma | large wheel | grande roda
+  ja {大車:おおぐるま} | -
+  move ashi 4 SnZciTAY9vc
+
+lesson Sutemi-waza | Sutemi-waza
+about Sacrifice throws | Golpes de sacrifício
+
+yoko-otoshi | side drop | queda lateral
+  ja {横落:よこおとし} | -
+  move sutemi 3 MnNG67pF_a0
+tomoe-nage | circle throw | projeção em círculo
+  ja {巴投:ともえなげ} | -
+  move sutemi 3 880WbHvHv6A
+sumi-gaeshi | corner reversal | virada no canto
+  ja {隅返:すみがえし} | -
+  move sutemi 4 5VhduA5xkbA
+tani-otoshi | valley drop | queda no vale
+  ja {谷落:たにおとし} | -
+  move sutemi 4 3b9Me3Fohpk
+hane-makikomi | springing wraparound throw | enrolamento com impulso (salto)
+  ja {跳巻込:はねまきこみ} | -
+  move sutemi 4 6CRBGLGz9j8
+soto-makikomi | outer wraparound throw | enrolamento por fora
+  ja {外巻込:そとまきこみ} | -
+  move sutemi 4 bWG9O1BVKtQ
+
+lesson Osaekomi-waza | Osaekomi-waza
+about Holds | Imobilizações
+
+kesa-gatame | scarf hold, on the diagonal | imobilização em diagonal
+  ja {袈裟固:けさがため} | -
+  ja! Kesa is the sash a monk wears across the chest. | Kesa é a faixa que o monge usa atravessada no peito.
+  move osaekomi 0 NDaQuJOFBYk
+kuzure-kesa-gatame | variation of the scarf hold | variação da imobilização em diagonal
+  ja {崩袈裟固:くずれけさがため} | -
+  move osaekomi 0 Q2fb9jaoUFQ
+yoko-shiho-gatame | four-point hold from the side | quatro apoios, pela lateral
+  ja {横四方固:よこしほうがため} | -
+  move osaekomi 0 TT7XJVSEQxA
+kami-shiho-gatame | four-point hold from the head side | quatro apoios, pelo lado da cabeça
+  ja {上四方固:かみしほうがため} | -
+  move osaekomi 0 HFuMjOv0WN8
+tate-shiho-gatame | four-point hold, mounted | quatro apoios, montado
+  ja {縦四方固:たてしほうがため} | -
+  move osaekomi 0 55-rFmBx53g
+kata-gatame | shoulder hold | imobilização pelo ombro
+  ja {肩固:かたがため} | -
+  move osaekomi 0 zQR3IOXxO_Q
+kuzure-kami-shiho-gatame | variation of the four-point hold from the head side | variação da quatro apoios pelo lado da cabeça
+  ja {崩上四方固:くずれかみしほうがため} | -
+  move osaekomi 0 YUrogQWdwiY
+ushiro-kesa-gatame | reverse scarf hold | imobilização em diagonal, invertida
+  ja {後袈裟固:うしろけさがため} | -
+  move osaekomi 0 SBapox2M2dE
+uki-gatame | floating hold | imobilização flutuante
+  ja {浮固:うきがため} | -
+  move osaekomi 0 e_lAjik1SUM
+
+lesson Shime-waza | Shime-waza
+about Chokes | Estrangulamentos
+
+hadaka-jime | naked choke, without the collar | estrangulamento nu, sem usar a gola
+  ja {裸絞:はだかじめ} | -
+  move shime 0 9f0n8jez7iA
+okuri-eri-jime | sliding collar choke | estrangulamento deslizando a gola
+  ja {送襟絞:おくりえりじめ} | -
+  move shime 0 EiqyoVcIAi8
+kataha-jime | single-wing choke, trapping one arm | estrangulamento com uma asa (prende um braço)
+  ja {片羽絞:かたはじめ} | -
+  move shime 0 yaTGgRjnwB8
+nami-juji-jime | normal cross choke, palms down | estrangulamento em cruz normal, palmas para baixo
+  ja {並十字絞:なみじゅうじじめ} | -
+  move shime 0 k2cHry9HByQ
+gyaku-juji-jime | reverse cross choke, palms up | estrangulamento em cruz invertida, palmas para cima
+  ja {逆十字絞:ぎゃくじゅうじじめ} | -
+  move shime 0 t3tQriIPdlI
+kata-juji-jime | half cross choke, one palm each way | estrangulamento em meia cruz, uma palma para cada lado
+  ja {片十字絞:かたじゅうじじめ} | -
+  move shime 0 3VZVUAmiMD8
+sankaku-jime | triangle choke with the legs | estrangulamento em triângulo, com as pernas
+  ja {三角絞:さんかくじめ} | -
+  move shime 0 lq1CUBRAm7s
+sode-guruma-jime | sleeve wheel choke | estrangulamento em roda, com a manga
+  ja {袖車絞:そでぐるまじめ} | -
+  move shime 0 E3nvQzClcAU
+
+lesson Kansetsu-waza | Kansetsu-waza
+about Armlocks | Chaves de braço
+
+ude-garami | entangled armlock, arm bent | chave com o braço dobrado, enrolado
+  ja {腕緘:うでがらみ} | -
+  move kansetsu 0 AIlTvZb4RlE
+ude-hishigi-juji-gatame | cross armlock | chave de braço em cruz
+  ja {腕挫十字固:うでひしぎじゅうじがため} | -
+  ja~ {十字固:じゅうじがため}
+  move kansetsu 0 OWgSOlCuMXw
+ude-gatame | armlock with the hands | chave de braço com as mãos
+  ja {腕固:うでがため} | -
+  move kansetsu 0 SBf0aTma1VI
+hiza-gatame | armlock with the knee | chave de braço com o joelho
+  ja {膝固:ひざがため} | -
+  move kansetsu 0 H2HtAJdiJcE
+waki-gatame | armlock with the armpit | chave de braço com a axila
+  ja {腋固:わきがため} | -
+  move kansetsu 0 8F5p1zuJRG0
+hara-gatame | armlock with the belly | chave de braço com a barriga
+  ja {腹固:はらがため} | -
+  move kansetsu 0 ZzEycg8R_9M
+sankaku-gatame | triangle armlock with the legs | chave de braço em triângulo, com as pernas
+  ja {三角固:さんかくがため} | -
+  move kansetsu 0 WefAmW4azhk
+
+lesson Nage-no-kata | Nage-no-kata
+about The forms of throwing, first three series | As técnicas das três primeiras séries
+
+nage-no-kata | forms of throwing | formas de projeção
+  ja {投:なげ}の{形:かた} | -
+
+ask series | How many techniques are in each series of the nage-no-kata? | Quantas técnicas tem cada série do nage-no-kata?
+  right 3 | 3
+  wrong 2 | 2
+  wrong 5 | 5
+  wrong 8 | 8
+  why Five series of three techniques, fifteen in all. | São 5 séries de 3 técnicas, 15 no total.
+
+section Competition | Competição
+
+lesson Referee commands | Shiai-jô e comandos do árbitro
+
+shiai | match, competition | competição
+  ja {試合:しあい} | 0
+shiai-jo | contest area | área de luta
+  ja {試合場:しあいじょう} | -
+shinpan | referee | árbitro
+  ja {審判:しんぱん} | 0
+kachi | victory | vitória
+  ja {勝:か}ち | 2
+hikiwake | draw | empate
+  ja {引:ひ}き{分:わ}け | 0
+hajime | begin | começar
+  ja {始:はじ}め | -
+mate | stop | parar
+  ja {待:ま}て | 1
+sore-made | end of the match | fim da luta
+  ja それまで | -
+sonomama | do not move | não se mexam
+  ja そのまま | -
+yoshi | carry on | continuar
+  ja よし | 1
+  ja! Used after sonomama. | Usado depois do sonomama.
+osaekomi | the hold counts, the clock starts | imobilização valendo, começa a contagem
+  ja {抑:おさ}え{込:こ}み | -
+toketa | the hold is broken, the clock stops | imobilização desfeita, para a contagem
+  ja {解:と}けた | -
+
+lesson Scores and penalties | Pontuação e punições
+about IJF rules, 2025 to 2028 | Regras da FIJ, 2025 a 2028
+
+ippon | full point, ends the match | ponto completo, encerra a luta
+  ja {一本:いっぽん} | 1
+waza-ari | almost ippon; two end the match | quase ippon; dois encerram a luta
+  ja {技:わざ}あり | -
+yuko | the smallest score | a menor pontuação
+  ja {有効:ゆうこう} | 0
+  ja! Back in the rules of 2025. Any number of yuko never adds up to a waza-ari. | Voltou nas regras de 2025. Vários yuko nunca somam um waza-ari.
+waza-ari-awasete-ippon | two waza-ari making an ippon | dois waza-ari formando ippon
+  ja {技:わざ}あり{合:あ}わせて{一本:いっぽん} | -
+shido | minor penalty | punição leve
+  ja {指導:しどう} | 0
+hansoku-make | disqualification | desclassificação
+  ja {反則負:はんそくま}け | -
+  ja! For a serious offense or the third shido. | Por falta grave ou pelo terceiro shido.
+
+ask shidos | How many shido lead to disqualification? | Quantos shido levam à desclassificação?
+  right 3 | 3
+  wrong 2 | 2
+  wrong 4 | 4
+  wrong 5 | 5
+  why The third shido is hansoku-make. | O terceiro shido é hansoku-make.
+ask s20 | How many seconds of hold give an ippon? | Quantos segundos de imobilização dão ippon?
+  right 20 | 20
+  wrong 10 | 10
+  wrong 15 | 15
+  wrong 30 | 30
+  why 20 seconds: ippon. | 20 segundos: ippon.
+ask s10 | A hold of 10 to 19 seconds is worth… | Imobilização de 10 a 19 segundos vale…
+  right Waza-ari | Waza-ari
+  wrong Ippon | Ippon
+  wrong Yuko | Yuko
+  wrong Nothing | Nada
+  why From 10 seconds on: waza-ari. | A partir de 10 segundos: waza-ari.
+ask s5 | A hold of 5 to 9 seconds is worth… | Imobilização de 5 a 9 segundos vale…
+  right Yuko | Yuko
+  wrong Waza-ari | Waza-ari
+  wrong Ippon | Ippon
+  wrong Shido | Shido
+  why From 5 seconds on: yuko. | A partir de 5 segundos: yuko.
+
+guide ja | How a throw gets its name | Como um golpe ganha o nome
+  en The last kanji says what happens, the ones before say how or where: 大外刈 is big, outside, reap; 膝車 is knee, wheel.
+  pt O último kanji diz o que acontece, os anteriores dizem como ou onde: 大外刈 é grande, fora, ceifar; 膝車 é joelho, roda.
+guide ja | Why koshi becomes goshi | Por que koshi vira goshi
+  en Inside a compound the first consonant softens: koshi, uki-goshi; kuruma, hiza-guruma; katame, kesa-gatame; shime, hadaka-jime; kari, osoto-gari.
+  pt Dentro de um composto a primeira consoante amolece: koshi, uki-goshi; kuruma, hiza-guruma; katame, kesa-gatame; shime, hadaka-jime; kari, osoto-gari.
+guide ja | Spelling on the belt exam | Escrita no exame de faixa
+  en Dojo spelling drops the long vowels: ōsoto-gari is written o-soto-gari, jūdō is judo. Both are accepted here.
+  pt A escrita de dojô larga as vogais longas: ōsoto-gari se escreve o-soto-gari, jūdō vira judô. Aqui as duas são aceitas.

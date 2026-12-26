@@ -1,0 +1,374 @@
+module actions | Actions | Ações | verb
+picture run
+about Eat, read, write, sleep, work, train | Comer, ler, escrever, dormir, trabalhar, treinar
+
+lesson Eat, read, write | Comer, ler, escrever
+
+eat | to eat | comer | eating
+  la edō, ēsse, ēdī, ēsum
+  la# edō, ēs, ēst, edimus, ēstis, edunt
+  la! Irregular: ēst, with a long ē, is "he eats"; est, short, is "he is". | Irregular: ēst, com ē longo, é "ele come"; est, breve, é "ele é".
+  la~ edere
+  en eat, ate, eaten
+  ja {食:た}べる | 2 | v1
+  fr manger
+  fr# mange, manges, mange, mangeons, mangez, mangent
+  fr! The e in mangeons keeps the soft g. | O e de mangeons guarda o som do g.
+
+drink | to drink | beber | drinking
+  la bibō, bibere, bibī
+  la# bibō, bibis, bibit, bibimus, bibitis, bibunt
+  en drink, drank, drunk
+  ja {飲:の}む | 1 | v5
+  fr boire
+  fr# bois, bois, boit, buvons, buvez, boivent
+
+read | to read | ler | read
+  la legō, legere, lēgī, lēctum
+  la# legō, legis, legit, legimus, legitis, legunt
+  la! First "to gather": reading is picking up letters. | Antes "colher": ler é recolher as letras.
+  en read, read, read
+  en! Escreve-se igual nos três tempos, mas o passado se fala "réd".
+  ja {読:よ}む | 1 | v5
+  fr lire
+  fr# lis, lis, lit, lisons, lisez, lisent
+
+write | to write | escrever | quill-ink
+  la scrībō, scrībere, scrīpsī, scrīptum
+  la# scrībō, scrībis, scrībit, scrībimus, scrībitis, scrībunt
+  en write, wrote, written
+  en! O w não se pronuncia.
+  ja {書:か}く | 1 | v5
+  fr écrire
+  fr# écris, écris, écrit, écrivons, écrivez, écrivent
+
+speak | to speak | falar | talk
+  la loquor, loquī, locūtus sum
+  la# loquor, loqueris, loquitur, loquimur, loquiminī, loquuntur
+  la! Passive in form, active in meaning: a deponent verb. | Passivo na forma, ativo no sentido: um verbo depoente.
+  en speak, spoke, spoken
+  ja {話:はな}す | 2 | v5
+  fr parler
+  fr# parle, parles, parle, parlons, parlez, parlent
+
+listen | to listen | escutar | human-ear
+  la audiō, audīre, audīvī, audītum
+  la= to hear, to listen | ouvir, escutar
+  la# audiō, audīs, audit, audīmus, audītis, audiunt
+  en listen, listened, listened
+  en! Pede to: listen to me. Ouvir sem querer é hear.
+  ja {聞:き}く | 0 | v5
+  ja! Also "to ask". | Também é "perguntar".
+  fr écouter
+  fr# écoute, écoutes, écoute, écoutons, écoutez, écoutent
+  fr! No preposition: écouter la musique. | Sem preposição: écouter la musique.
+
+lesson From morning to night | Da manhã à noite
+
+wake-up | to wake up | acordar | ringing-alarm
+  la expergīscor, expergīscī, experrēctus sum
+  la# expergīscor, expergīsceris, expergīscitur, expergīscimur, expergīsciminī, expergīscuntur
+  en wake up, woke up, woken up
+  ja {起:お}きる | 2 | v1
+  ja= to wake up, to get up | acordar, levantar-se
+  fr se réveiller
+  fr# me réveille, te réveilles, se réveille, nous réveillons, vous réveillez, se réveillent
+
+get-up | to get up | levantar-se
+  la surgō, surgere, surrēxī, surrēctum
+  la# surgō, surgis, surgit, surgimus, surgitis, surgunt
+  en get up, got up, gotten up
+  no ja
+  fr se lever
+  fr# me lève, te lèves, se lève, nous levons, vous levez, se lèvent
+
+work | to work | trabalhar | hammer-nails
+  la labōrō, labōrāre, labōrāvī, labōrātum
+  la# labōrō, labōrās, labōrat, labōrāmus, labōrātis, labōrant
+  en work, worked, worked
+  ja {働:はたら}く | 0 | v5
+  fr travailler
+  fr# travaille, travailles, travaille, travaillons, travaillez, travaillent
+
+rest | to rest | descansar | meditation
+  la quiēscō, quiēscere, quiēvī, quiētum
+  la# quiēscō, quiēscis, quiēscit, quiēscimus, quiēscitis, quiēscunt
+  la! Requiēscat in pāce, R.I.P.: may he rest in peace. | Requiēscat in pāce, R.I.P.: descanse em paz.
+  en rest, rested, rested
+  ja {休:やす}む | 2 | v5
+  fr se reposer
+  fr# me repose, te reposes, se repose, nous reposons, vous reposez, se reposent
+
+cook | to cook | cozinhar | cook
+  la coquō, coquere, coxī, coctum
+  la# coquō, coquis, coquit, coquimus, coquitis, coquunt
+  en cook, cooked, cooked
+  en! Cook também é o cozinheiro. Cooker é o fogão.
+  ja {料理:りょうり} する | 1 | vs
+  fr cuisiner
+  fr~ faire la cuisine
+  fr# cuisine, cuisines, cuisine, cuisinons, cuisinez, cuisinent
+
+sleep | to sleep | dormir | night-sleep
+  la dormiō, dormīre, dormīvī, dormītum
+  la# dormiō, dormīs, dormit, dormīmus, dormītis, dormiunt
+  en sleep, slept, slept
+  ja {寝:ね}る | 0 | v1
+  ja~ {眠:ねむ}る
+  ja! To go to bed and sleep. The sleep itself is 眠る (nemuru). | Deitar e dormir. O sono em si é 眠る (nemuru).
+  fr dormir
+  fr# dors, dors, dort, dormons, dormez, dorment
+
+lesson Study and train | Estudar e treinar
+
+study | to study | estudar | open-book
+  la studeō, studēre, studuī
+  la# studeō, studēs, studet, studēmus, studētis, student
+  la! With the dative: linguae Latīnae studeō. First of all, "to be eager". | Com dativo: linguae Latīnae studeō. Antes de tudo, "ter gosto por".
+  en study, studied, studied
+  ja {勉強:べんきょう} する | 0 | vs
+  fr étudier
+  fr# étudie, étudies, étudie, étudions, étudiez, étudient
+
+learn | to learn | aprender | graduate-cap
+  la discō, discere, didicī
+  la# discō, discis, discit, discimus, discitis, discunt
+  en learn, learned, learned
+  ja {習:なら}う | 2 | v5
+  ja~ {学:まな}ぶ
+  ja! From a teacher. To learn in a wider sense, 学ぶ (manabu). | Com um professor. Aprender em sentido amplo, 学ぶ (manabu).
+  fr apprendre
+  fr# apprends, apprends, apprend, apprenons, apprenez, apprennent
+
+teach | to teach | ensinar | teacher
+  la doceō, docēre, docuī, doctum
+  la# doceō, docēs, docet, docēmus, docētis, docent
+  en teach, taught, taught
+  ja {教:おし}える | 0 | v1
+  fr enseigner
+  fr# enseigne, enseignes, enseigne, enseignons, enseignez, enseignent
+
+train | to train | treinar | weight-lifting-up
+  la exerceō, exercēre, exercuī, exercitum
+  la# exerceō, exercēs, exercet, exercēmus, exercētis, exercent
+  la! To train yourself, mē exerceō. Exercitus, the trained body of men, is the army. | Treinar a si mesmo, mē exerceō. Exercitus, os treinados, é o exército.
+  en train, trained, trained
+  ja {練習:れんしゅう} する | 0 | vs
+  ja~ {稽古:けいこ}する, トレーニングする
+  ja! In the martial arts it is 稽古 (keiko). | Nas artes marciais é 稽古 (keiko).
+  fr s'entraîner
+  fr# m'entraîne, t'entraînes, s'entraîne, nous entraînons, vous entraînez, s'entraînent
+
+fight | to fight | lutar | high-kick
+  la pugnō, pugnāre, pugnāvī, pugnātum
+  la# pugnō, pugnās, pugnat, pugnāmus, pugnātis, pugnant
+  la! From pugnus, fist. | De pugnus, punho.
+  en fight, fought, fought
+  ja {戦:たたか}う | 0 | v5
+  fr se battre
+  fr~ combattre, lutter
+  fr# me bats, te bats, se bat, nous battons, vous battez, se battent
+
+run | to run | correr | run
+  la currō, currere, cucurrī, cursum
+  la# currō, curris, currit, currimus, curritis, currunt
+  en run, ran, run
+  ja {走:はし}る | 2 | v5
+  fr courir
+  fr# cours, cours, court, courons, courez, courent
+
+walk | to walk | andar, caminhar | walk
+  la ambulō, ambulāre, ambulāvī, ambulātum
+  la# ambulō, ambulās, ambulat, ambulāmus, ambulātis, ambulant
+  en walk, walked, walked
+  en! O l não se pronuncia.
+  ja {歩:ある}く | 2 | v5
+  ja! In judo, ayumi-ashi: the walking step. | No judô, ayumi-ashi: a passada de andar.
+  fr marcher
+  fr# marche, marches, marche, marchons, marchez, marchent
+
+lesson Have fun, see, love | Divertir-se, ver, amar
+
+have-fun | to have fun | divertir-se | party-popper
+  la mē oblectō, mē oblectāre, mē oblectāvī
+  la# mē oblectō, tē oblectās, sē oblectat, nōs oblectāmus, vōs oblectātis, sē oblectant
+  en have fun, had fun, had fun
+  ja {楽:たの}しむ | 3 | v5
+  fr s'amuser
+  fr# m'amuse, t'amuses, s'amuse, nous amusons, vous amusez, s'amusent
+
+play | to play | brincar, jogar | card-play
+  la lūdō, lūdere, lūsī, lūsum
+  la# lūdō, lūdis, lūdit, lūdimus, lūditis, lūdunt
+  la! Lūdus is both game and school. | Lūdus é tanto jogo como escola.
+  en play, played, played
+  ja {遊:あそ}ぶ | 0 | v5
+  ja! For fun, not for sports: a sport takes する. | Por diversão, não para esportes: esporte leva する.
+  fr jouer
+  fr# joue, joues, joue, jouons, jouez, jouent
+  fr! Jouer à for games, jouer de for instruments. | Jouer à para jogos, jouer de para instrumentos.
+
+see | to see | ver | eyeball
+  la videō, vidēre, vīdī, vīsum
+  la# videō, vidēs, videt, vidēmus, vidētis, vident
+  en see, saw, seen
+  ja {見:み}る | 1 | v1
+  ja! Also "to watch" and "to look at". | Também é "assistir" e "olhar".
+  fr voir
+  fr# vois, vois, voit, voyons, voyez, voient
+
+love | to love | amar | lovers
+  la amō, amāre, amāvī, amātum
+  la# amō, amās, amat, amāmus, amātis, amant
+  en love, loved, loved
+  ja {愛:あい} する | 3 | va
+  ja! Strong and rare in speech. People say 好き (suki). | Forte e raro na fala. As pessoas dizem 好き (suki).
+  fr aimer
+  fr# aime, aimes, aime, aimons, aimez, aiment
+  fr! Also "to like". For people, aimer bien is only liking. | Também é "gostar". Para pessoas, aimer bien é só gostar.
+
+think | to think | pensar | think
+  la cōgitō, cōgitāre, cōgitāvī, cōgitātum
+  la# cōgitō, cōgitās, cōgitat, cōgitāmus, cōgitātis, cōgitant
+  en think, thought, thought
+  ja {考:かんが}える | 4 | v1
+  ja~ {思:おも}う
+  ja! To think something through. An opinion takes 思う (omou). | Pensar com cuidado. Opinião leva 思う (omou).
+  fr penser
+  fr# pense, penses, pense, pensons, pensez, pensent
+
+lesson Go, come, do | Ir, vir, fazer
+
+go | to go | ir | exit-door
+  la eō, īre, iī, itum
+  la# eō, īs, it, īmus, ītis, eunt
+  en go, went, gone
+  ja {行:い}く | 0 | v5
+  fr aller
+  fr# vais, vas, va, allons, allez, vont
+
+come | to come | vir | entry-door
+  la veniō, venīre, vēnī, ventum
+  la# veniō, venīs, venit, venīmus, venītis, veniunt
+  en come, came, come
+  ja {来:く}る | 1 | vk
+  ja! Irregular: 来ます is kimasu, 来ない is konai. | Irregular: 来ます é kimasu, 来ない é konai.
+  fr venir
+  fr# viens, viens, vient, venons, venez, viennent
+
+sit | to sit down | sentar-se
+  la cōnsīdō, cōnsīdere, cōnsēdī
+  la# cōnsīdō, cōnsīdis, cōnsīdit, cōnsīdimus, cōnsīditis, cōnsīdunt
+  en sit down, sat down, sat down
+  ja {座:すわ}る | 0 | v5
+  fr s'asseoir
+  fr# m'assieds, t'assieds, s'assied, nous asseyons, vous asseyez, s'asseyent
+
+do | to do, to make | fazer
+  la faciō, facere, fēcī, factum
+  la# faciō, facis, facit, facimus, facitis, faciunt
+  en do, did, done
+  en~ make
+  en! Do é realizar (do the work); make é criar (make a cake).
+  ja する | 0 | vs
+  ja! Turns nouns into verbs: 勉強する, to study. | Transforma substantivos em verbos: 勉強する, estudar.
+  fr faire
+  fr# fais, fais, fait, faisons, faites, font
+
+want | to want | querer
+  la volō, velle, voluī
+  la# volō, vīs, vult, volumus, vultis, volunt
+  en want, wanted, wanted
+  no ja
+  fr vouloir
+  fr# veux, veux, veut, voulons, voulez, veulent
+  fr! When asking for something, je voudrais: I would like. | Ao pedir algo, je voudrais: eu gostaria.
+
+say read | I read a book every night. | Eu leio um livro toda noite.
+  la Omnī nocte librum legō.
+  ja {毎晩:まいばん} {本:ほん} を {読:よ}みます。
+  fr Je lis un livre tous les soirs.
+
+say write | He writes a letter to his mother. | Ele escreve uma carta para a mãe.
+  la Epistulam ad mātrem scrībit.
+  ja {彼:かれ} は お{母:かあ}さん に {手紙:てがみ} を {書:か}きます。
+  fr Il écrit une lettre à sa mère.
+
+say eat drink | We eat bread and drink water. | Nós comemos pão e bebemos água.
+  la Pānem edimus et aquam bibimus.
+  ja パン を {食:た}べて、 {水:みず} を {飲:の}みます。
+  fr Nous mangeons du pain et nous buvons de l'eau.
+
+say wake-up | I wake up early. | Eu acordo cedo.
+  la Māne expergīscor.
+  ja {早:はや}く {起:お}きます。
+  fr Je me réveille tôt.
+
+say train | I train every day. | Eu treino todos os dias.
+  la Cottīdiē mē exerceō.
+  ja {毎日:まいにち} {練習:れんしゅう} します。
+  fr Je m'entraîne tous les jours.
+
+say study | She is studying Japanese. | Ela está estudando japonês.
+  la Linguae Iapōnicae studet.
+  ja {彼女:かのじょ} は {日本語:にほんご} を {勉強:べんきょう} して います。
+  fr Elle étudie le japonais.
+
+say speak | Speak slowly, please. | Fale devagar, por favor.
+  la Lentē loquere, quaesō.
+  ja ゆっくり {話:はな}して ください。
+  fr Parlez lentement, s'il vous plaît.
+
+say work want | I don't want to work today. | Não quero trabalhar hoje.
+  la Hodiē labōrāre nōlō.
+  ja {今日:きょう} は {働:はたら}きたく ない です。
+  fr Je ne veux pas travailler aujourd'hui.
+
+say go | Where are you going? | Aonde você vai?
+  la Quō īs?
+  ja どこ へ {行:い}きます か。
+  fr Où vas-tu ?
+
+say have-fun | We had fun yesterday. | Nós nos divertimos ontem.
+  la Herī nōs oblectāvimus.
+  ja {昨日:きのう} は {楽:たの}しかった です。
+  fr Nous nous sommes amusés hier.
+
+say think | I think, therefore I am. | Penso, logo existo.
+  la Cōgitō, ergō sum.
+  ja {我:われ} {思:おも}う、 ゆえに {我:われ} あり。
+  fr Je pense, donc je suis.
+
+say come see | I came, I saw, I conquered. | Vim, vi, venci.
+  la Vēnī, vīdī, vīcī.
+  ja {来:き}た、 {見:み}た、 {勝:か}った。
+  fr Je suis venu, j'ai vu, j'ai vaincu.
+
+guide la | Four principal parts | Quatro partes principais
+  en Legō, legere, lēgī, lēctum: I read, to read, I have read, read. With these four you can build every form of the verb.
+  pt Legō, legere, lēgī, lēctum: leio, ler, li, lido. Com essas quatro se constrói qualquer forma do verbo.
+guide la | Who acts | Quem age
+  en The endings -ō, -s, -t, -mus, -tis, -nt say I, you, he, we, you all, they. No pronoun needed.
+  pt As terminações -ō, -s, -t, -mus, -tis, -nt dizem eu, tu, ele, nós, vós, eles. Sem pronome.
+
+guide en | Three forms | Três formas
+  pt Presente, passado e particípio: write, wrote, written. Os regulares só ganham -ed: work, worked, worked. No presente, he, she e it levam s: he writes.
+guide en | Now or always | Agora ou sempre
+  pt I work é o costume; I am working é agora. Em português "trabalho" serve para os dois.
+
+guide ja | One form for everyone | Uma forma para todos
+  en The verb does not change with the person: 食べます is I eat, you eat, they eat. It also covers the future: 明日食べます, I will eat tomorrow.
+  pt O verbo não muda com a pessoa: 食べます é eu como, você come, eles comem. Também cobre o futuro: 明日食べます, vou comer amanhã.
+guide ja | Dictionary and polite | Dicionário e educado
+  en Lists give 食べる and 書く. With people you do not know well use -ます: 食べます, 書きます. The negative is -ません, the past -ました.
+  pt As listas dão 食べる e 書く. Com quem você não conhece bem use -ます: 食べます, 書きます. A negação é -ません, o passado, -ました.
+guide ja | The verb closes the sentence | O verbo fecha a frase
+  en The thing comes first with を, the verb last: 本を読みます, book, read.
+  pt A coisa vem antes, com を, e o verbo por último: 本を読みます, livro, ler.
+
+guide fr | Silent endings | Terminações mudas
+  en Parle, parles and parlent sound the same. The ear waits for the pronoun: je, tu, ils.
+  pt Parle, parles e parlent soam iguais. O ouvido depende do pronome: je, tu, ils.
+guide fr | Se and me | Se e me
+  en Waking, resting, having fun and training are done to oneself: je me réveille, tu te reposes, il s'amuse.
+  pt Acordar, descansar, divertir-se e treinar se fazem a si mesmo: je me réveille, tu te reposes, il s'amuse.

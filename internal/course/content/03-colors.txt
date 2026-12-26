@@ -1,0 +1,198 @@
+module colors | Colors | Cores | adj
+picture palette
+about From black and white to gold | Do preto e branco ao dourado
+
+lesson The first six | As seis primeiras
+
+black | black | preto | #000000
+  la niger, nigra, nigrum
+  la! Glossy black. A dull, dark black is āter. | Preto brilhante. O preto fosco e sombrio é āter.
+  la~ āter
+  ja {黒:くろ}い | 2
+  ja~ {黒:くろ}
+  ja! In 黒帯 (kuroobi), black belt, it is the bare noun kuro. | Em 黒帯 (kuroobi), faixa preta, aparece só o substantivo kuro.
+  fr noir, noire
+
+white | white | branco | #ffffff
+  la albus, alba, album
+  la! Plain white. Shining white is candidus: a candidate wore a whitened toga. | Branco comum. O branco que brilha é candidus: o candidato vestia toga branqueada.
+  la~ candidus
+  ja {白:しろ}い | 2
+  ja~ {白:しろ}
+  fr blanc, blanche
+
+red | red | vermelho | #d3202a
+  la ruber, rubra, rubrum
+  ja {赤:あか}い | 0
+  ja~ {赤:あか}
+  fr rouge
+
+blue | blue | azul | #1f5fbf
+  la caeruleus, caerulea, caeruleum
+  la! From caelum, sky. | De caelum, céu.
+  ja {青:あお}い | 2
+  ja~ {青:あお}
+  ja! It also covers some greens: a green traffic light is 青. | Também cobre alguns verdes: o sinal verde do trânsito é 青.
+  fr bleu, bleue
+
+green | green | verde | #1f8a4c
+  la viridis, viride
+  ja {緑:みどり} | 1
+  ja! A noun: before another noun it needs の, as in 緑の帯, green belt. | É substantivo: antes de outro precisa de の, como em 緑の帯, faixa verde.
+  fr vert, verte
+
+yellow | yellow | amarelo | #f2cf1d
+  la flāvus, flāva, flāvum
+  la! Golden yellow, also said of blond hair. | Amarelo dourado, também dito do cabelo loiro.
+  ja {黄色:きいろ}い | 0
+  ja~ {黄色:きいろ}
+  fr jaune
+
+lesson More colors | Mais cores
+
+orange | orange | laranja | #ee7a1a
+  la lūteus, lūtea, lūteum
+  la~ aurantius, aurantiacus, croceus
+  la! Romans had no word for orange: lūteus is the color of saffron and egg yolk. Aurantius is modern. | Os romanos não tinham palavra para laranja: lūteus é a cor do açafrão e da gema. Aurantius é moderno.
+  ja オレンジ{色:いろ} | 0
+  ja~ オレンジ, {橙色:だいだいいろ}
+  fr orange
+  fr! Named after the fruit, so it never changes: des ceintures orange. | Vem da fruta, por isso nunca muda: des ceintures orange.
+
+purple | purple | roxo | #6b3fa0
+  la purpureus, purpurea, purpureum
+  la! The dye came from a sea snail and only the powerful wore it. | A tinta vinha de um caramujo do mar e só os poderosos a vestiam.
+  ja {紫:むらさき} | 2
+  fr violet, violette
+  fr! Pourpre is a deep red, not purple. | Pourpre é um vermelho escuro, e não roxo.
+
+pink | pink | rosa | #ef8fb4
+  la roseus, rosea, roseum
+  ja ピンク | 1
+  ja~ {桃色:ももいろ}, ピンク{色:いろ}
+  fr rose
+
+brown | brown | marrom | #7a4a26
+  la fuscus, fusca, fuscum
+  la! Dark brown. A chestnut horse was badius. | Marrom escuro. O cavalo castanho era badius.
+  ja {茶色:ちゃいろ} | 0
+  ja~ {茶色:ちゃいろ}い
+  ja! Literally "tea color". | Ao pé da letra, "cor de chá".
+  fr marron
+  fr~ brun
+  fr! Never changes, like orange. For hair and beer, brun. | Nunca muda, como orange. Para cabelo e cerveja, brun.
+
+gray | gray | cinza | #8a8a8a
+  la cinereus, cinerea, cinereum
+  la! From cinis, ash. Gray hair is cānus. | De cinis, cinza. O cabelo grisalho é cānus.
+  en~ grey
+  en! Gray nos Estados Unidos, grey no Reino Unido.
+  ja {灰色:はいいろ} | 0
+  ja~ グレー
+  ja! Literally "ash color". | Ao pé da letra, "cor de cinza".
+  fr gris, grise
+
+lesson Gold, silver and shades | Ouro, prata e tons
+
+golden | gold | dourado | #d4a62a
+  la aureus, aurea, aureum
+  en~ golden
+  ja {金色:きんいろ} | 0
+  fr doré, dorée
+
+silver | silver | prateado | #c4c9ce
+  la argenteus, argentea, argenteum
+  la! From argentum, silver, the root of Argentina. | De argentum, prata, a raiz de Argentina.
+  ja {銀色:ぎんいろ} | 0
+  fr argenté, argentée
+
+light | light (color) | claro (cor)
+  la clārus, clāra, clārum
+  en light
+  ja {薄:うす}い | 0
+  ja! Thin, pale. For a bright room, 明るい (akarui). | Fino, desbotado. Para um quarto claro, 明るい (akarui).
+  fr clair, claire
+  fr! With another color neither one changes: des yeux bleu clair. | Junto de outra cor, nenhuma das duas muda: des yeux bleu clair.
+
+dark | dark (color) | escuro (cor)
+  la obscūrus, obscūra, obscūrum
+  en dark
+  ja {濃:こ}い | 1
+  ja! Dense, strong; also said of coffee and tea. For a dark room, 暗い (kurai). | Denso, forte; também se diz do café e do chá. Para um quarto escuro, 暗い (kurai).
+  fr foncé, foncée
+  fr! For a dark room, sombre. | Para um quarto escuro, sombre.
+
+color | color | cor | | noun
+  la color, colōris | m.
+  en~ colour
+  en! Color nos Estados Unidos, colour no Reino Unido.
+  ja {色:いろ} | 2
+  fr la couleur | f.
+
+say blue | The sky is blue. | O céu é azul.
+  la Caelum caeruleum est.
+  ja {空:そら} は {青:あお}い です。
+  fr Le ciel est bleu.
+
+say white | The snow is white. | A neve é branca.
+  la Nix alba est.
+  ja {雪:ゆき} は {白:しろ}い です。
+  fr La neige est blanche.
+
+say color | What color is your belt? | De que cor é a sua faixa?
+  la Quō colōre est cingulum tuum?
+  ja {帯:おび} は {何色:なにいろ} です か。
+  fr De quelle couleur est ta ceinture ?
+
+say green | My belt is green. | Minha faixa é verde.
+  la Cingulum meum viride est.
+  ja {私:わたし} の {帯:おび} は {緑:みどり} です。
+  fr Ma ceinture est verte.
+
+say black | The cat is black. | O gato é preto.
+  la Fēlēs nigra est.
+  ja {猫:ねこ} は {黒:くろ}い です。
+  fr Le chat est noir.
+
+say yellow | In autumn the leaves turn yellow. | No outono as folhas ficam amarelas.
+  la Autumnō folia flāva fīunt.
+  ja {秋:あき} に {葉:は} が {黄色:きいろ}く なります。
+  fr En automne, les feuilles deviennent jaunes.
+
+say purple | She is wearing a purple dress. | Ela está com um vestido roxo.
+  la Vestem purpuream gerit.
+  ja {彼女:かのじょ} は {紫:むらさき} の ドレス を {着:き}て います。
+  fr Elle porte une robe violette.
+
+say golden | The gold ring is beautiful. | O anel dourado é bonito.
+  la Ānulus aureus pulcher est.
+  ja {金色:きんいろ} の {指輪:ゆびわ} は きれい です。
+  fr La bague dorée est belle.
+
+say dark color | I like dark colors. | Eu gosto de cores escuras.
+  la Colōrēs obscūrī mihi placent.
+  ja {私:わたし} は {濃:こ}い {色:いろ} が {好:す}き です。
+  fr J'aime les couleurs foncées.
+
+say red white | The flag is red and white. | A bandeira é vermelha e branca.
+  la Vexillum rubrum et album est.
+  ja {旗:はた} は {赤:あか} と {白:しろ} です。
+  fr Le drapeau est rouge et blanc.
+
+guide la | Three genders | Três gêneros
+  en A color agrees with its noun: equus albus, a white horse; rosa alba, a white rose; vīnum album, white wine. Those in -is have two forms: viridis for masculine and feminine, viride for neuter.
+  pt A cor concorda com o substantivo: equus albus, cavalo branco; rosa alba, rosa branca; vīnum album, vinho branco. As em -is têm duas formas: viridis para masculino e feminino, viride para neutro.
+
+guide en | Before the noun | Antes do substantivo
+  pt A cor vem antes e nunca muda: a black belt, black belts. Claro e escuro vêm antes da cor: light blue, dark green.
+
+guide ja | Two families | Duas famílias
+  en Black, white, red, blue and yellow are true adjectives in い: 赤い花, a red flower. The others are nouns and link with の: 紫の花, a purple flower.
+  pt Preto, branco, vermelho, azul e amarelo são adjetivos em い: 赤い花, flor vermelha. As outras são substantivos e se ligam com の: 紫の花, flor roxa.
+guide ja | The color of things | A cor das coisas
+  en Many names are a thing plus 色 (iro, color): tea, ash, gold, silver, peach.
+  pt Muitos nomes são uma coisa mais 色 (iro, cor): chá, cinza, ouro, prata, pêssego.
+
+guide fr | After the noun, and agreeing | Depois do substantivo, concordando
+  en The color follows and agrees: un chat noir, une ceinture noire, des ceintures noires. Orange and marron, named after a fruit and a chestnut, never change.
+  pt A cor vem depois e concorda: un chat noir, une ceinture noire, des ceintures noires. Orange e marron, nomes de uma fruta e de uma castanha, nunca mudam.

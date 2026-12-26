@@ -1,0 +1,300 @@
+module greetings | Greetings | Cumprimentos | phrase
+picture shaking-hands
+about Hello, please, thank you, goodbye | Oi, por favor, obrigado, tchau
+
+lesson Hello and goodbye | Oi e tchau
+
+hello | hello | olá
+  la salvē
+  la! A command: "be well". It works at any hour. | É uma ordem: "esteja bem". Serve a qualquer hora.
+  ja こんにちは | 0
+  ja= hello, good afternoon | olá, boa tarde
+  ja! The last は is said "wa": it was once "as for today...". | O は final se fala "wa": era "quanto ao dia de hoje...".
+  fr bonjour
+  fr= hello, good morning | olá, bom dia
+  fr! Used until evening, also for "good afternoon". | Usa-se até o fim da tarde, também para "boa tarde".
+
+hi | hi | oi
+  la avē
+  la! "Avē, Caesar" is the famous one. In the Church it became Ave Maria. | O famoso é "Avē, Caesar". Na Igreja virou Ave Maria.
+  no ja
+  fr salut
+  fr= hi, bye | oi, tchau
+  fr! Only among friends, arriving or leaving. | Só entre amigos, ao chegar ou ao sair.
+
+hello-all | hello (to several people) | olá (a várias pessoas)
+  la salvēte
+  no en ja fr
+
+good-morning | good morning | bom dia
+  no la fr
+  ja おはよう ございます | -
+  ja~ おはよう
+  ja! To friends and family, only ohayō. | Para amigos e família, só ohayō.
+
+good-afternoon | good afternoon | boa tarde
+  no la ja fr
+  en! Do meio-dia até umas seis da tarde.
+
+good-evening | good evening | boa noite (ao chegar)
+  no la
+  en! É para chegar. Para se despedir ou ir dormir, good night.
+  ja こんばんは | 5
+  ja! Said on arriving, and the last は is "wa" again. | Diz-se ao chegar, e o は final é "wa" de novo.
+  fr bonsoir
+
+good-night | good night | boa noite (ao se despedir)
+  la bonam noctem
+  la! Modern spoken Latin. A Roman would simply say valē. | Latim falado moderno. Um romano diria só valē.
+  ja おやすみなさい | 6
+  ja~ おやすみ
+  ja! From yasumu, to rest. | De yasumu, descansar.
+  fr bonne nuit
+  fr! Only when someone is going to bed. | Só quando alguém vai dormir.
+
+goodbye | goodbye | tchau, adeus
+  la valē
+  en~ bye
+  ja さようなら | 5
+  ja! Sounds final. Day to day, people say また明日 or じゃあね. | Soa definitivo. No dia a dia se diz また明日 ou じゃあね.
+  ja~ さよなら
+  fr au revoir
+
+goodbye-all | goodbye (to several people) | tchau (a várias pessoas)
+  la valēte
+  no en ja fr
+
+lesson Please and thank you | Por favor e obrigado
+
+please | please | por favor
+  la quaesō
+  la~ amābō tē, sīs
+  la! "I ask". In Plautus, amābō tē: "I will love you" if you do it. | "Eu peço". Em Plauto, amābō tē: "vou te amar" se você fizer.
+  ja お{願:ねが}い します | -
+  ja! "I ask you." Also said to a partner before training judo. | "Eu lhe peço." Também se diz ao colega antes de treinar judô.
+  fr s'il vous plaît
+  fr~ s'il te plaît
+  fr! To a friend, s'il te plaît. | Para um amigo, s'il te plaît.
+
+thank-you | thank you | obrigado
+  la grātiās tibi agō
+  la~ grātiās agō, grātiās vōbīs agō, grātiās
+  la! To several people, grātiās vōbīs agō. | A várias pessoas, grātiās vōbīs agō.
+  en~ thanks
+  ja ありがとう | 2
+  fr merci
+
+thank-you-very-much | thank you very much | muito obrigado
+  la maximās grātiās tibi agō
+  la~ grātiās maximās tibi agō, maximās grātiās agō, maximās grātiās
+  ja どうも ありがとう ございます | -
+  ja~ ありがとう ございます
+  ja! After something is over, gozaimashita: at the end of a judo class, arigatō gozaimashita. | Depois que algo terminou, gozaimashita: no fim da aula de judô, arigatō gozaimashita.
+  fr merci beaucoup
+
+you-are-welcome | you're welcome | de nada
+  la libenter
+  la! "Gladly." Nihil est, "it is nothing", also works. | "Com prazer." Nihil est, "não é nada", também serve.
+  la~ nihil est
+  ja どう いたしまして | -
+  fr de rien
+  fr~ je vous en prie, je t'en prie
+
+excuse-me | excuse me | com licença
+  la ignōsce mihi
+  la! "Forgive me." To several people, ignōscite mihi. | "Perdoe-me." A várias pessoas, ignōscite mihi.
+  ja すみません | 4
+  ja= excuse me, sorry | com licença, desculpe
+  ja! Calls the waiter, asks for passage and also apologizes. | Chama o garçom, pede passagem e também pede desculpas.
+  fr excusez-moi
+  fr~ excuse-moi, pardon
+
+sorry | I'm sorry | desculpe, sinto muito
+  la mē paenitet
+  la! "It makes me regret." | "Isso me faz arrepender."
+  ja ごめんなさい | 5
+  ja~ ごめん
+  fr désolé, désolée
+  fr~ je suis désolé, je suis désolée
+
+lesson How are you? | Como vai?
+
+yes | yes | sim
+  la ita vērō
+  la~ ita, sīc, certē, etiam
+  la! Latin had no plain "yes": people repeated the verb. Vīdistīne? Vīdī. Did you see? I saw. | O latim não tinha um "sim": repetia-se o verbo. Vīdistīne? Vīdī. Você viu? Vi.
+  ja はい | 1
+  fr oui
+  fr! To contradict a "no", si: Tu ne viens pas ? Si ! | Para contrariar um "não", si: Tu ne viens pas ? Si !
+
+no | no | não
+  la minimē
+  la~ nōn
+  la! "Not in the least." Inside a sentence, nōn. | "De modo nenhum." Dentro da frase, nōn.
+  ja いいえ | 3
+  fr non
+
+how-are-you | how are you? | como vai?
+  la quid agis?
+  la~ ut valēs?, quōmodo valēs?, quōmodo tē habēs?
+  la! Literally "what are you doing?". | Ao pé da letra, "o que você faz?".
+  ja お{元気:げんき} です か | -
+  ja! Genki is health and energy. Asked when you have not met for a while. | Genki é saúde e energia. Pergunta-se quando faz tempo que não se vê a pessoa.
+  fr comment allez-vous ?
+  fr~ comment ça va ?, ça va ?, comment vas-tu ?
+  fr! Among friends, ça va ? | Entre amigos, ça va ?
+
+i-am-fine | I'm fine | estou bem
+  la bene valeō
+  la~ valeō, bene mē habeō
+  en~ I am fine
+  ja {元気:げんき} です | -
+  fr je vais bien
+  fr~ ça va bien, ça va
+
+and-you | and you? | e você?
+  la et tū?
+  la~ quid tū?
+  no ja
+  fr et vous ?
+  fr~ et toi ?
+
+welcome | welcome | bem-vindo
+  la exspectātus venīs
+  la! "You come awaited." To a woman, exspectāta venīs. | "Você chega esperado." A uma mulher, exspectāta venīs.
+  la~ exspectāta venīs, salvē
+  ja ようこそ | 1
+  ja! In shops you hear いらっしゃいませ (irasshaimase). | Nas lojas se ouve いらっしゃいませ (irasshaimase).
+  fr bienvenue
+
+lesson Introductions | Apresentações
+
+what-is-your-name | what's your name? | como você se chama?
+  la quod nōmen tibi est?
+  la~ quid est nōmen tibi?, quod est nōmen tibi?, quid nōmen tibi est?
+  en~ what is your name?
+  ja お{名前:なまえ} は {何:なん} です か | -
+  fr comment vous appelez-vous ?
+  fr~ comment t'appelles-tu ?, comment tu t'appelles ?
+
+my-name-is | my name is... | meu nome é...
+  la mihi nōmen est...
+  la~ nōmen mihi est
+  la! "To me the name is." | "A mim o nome é."
+  en~ I'm, I am
+  ja {私:わたし} の {名前:なまえ} は … です | -
+  ja! Most people just say the name and です: カイオです. | Quase todos dizem só o nome e です: カイオです.
+  fr je m'appelle...
+
+nice-to-meet-you | nice to meet you | prazer em conhecer
+  la mihi pergrātum est tē convenīre
+  la! A modern phrase: Romans had no set formula. | Frase moderna: os romanos não tinham fórmula pronta.
+  ja はじめまして | 4
+  ja! "For the first time." It opens the introduction, before the name. | "Pela primeira vez." Abre a apresentação, antes do nome.
+  fr enchanté, enchantée
+  fr! A woman writes enchantée. The sound is the same. | Uma mulher escreve enchantée. O som é igual.
+
+i-do-not-understand | I don't understand | não entendo
+  la nōn intellegō
+  en~ I do not understand
+  ja わかりません | 5
+  fr je ne comprends pas
+
+lesson Until next time | Até a próxima
+
+see-you-tomorrow | see you tomorrow | até amanhã
+  la crās tē vidēbō
+  la! "Tomorrow I will see you." | "Amanhã vou ver você."
+  ja また {明日:あした} | -
+  ja! Mata is "again". | Mata é "de novo".
+  fr à demain
+
+see-you-later | see you later | até mais
+  la mox tē vidēbō
+  ja また {後:あと} で | -
+  fr à plus tard
+  fr~ à tout à l'heure, à bientôt
+  fr! À tout à l'heure if it is still today; à bientôt if it may take days. | À tout à l'heure se ainda é hoje; à bientôt se pode levar dias.
+
+good-luck | good luck | boa sorte
+  la fēlīciter
+  la~ bonam fortūnam
+  la! The shout of Romans at weddings and races. | O grito dos romanos em casamentos e corridas.
+  ja {頑張:がんば}って | 3
+  ja~ {頑張:がんば}って ください
+  ja! "Do your best!" Japanese cheers the effort, not the luck. | "Dê o seu melhor!" O japonês torce pelo esforço, não pela sorte.
+  fr bonne chance
+
+congratulations | congratulations | parabéns
+  la grātulor tibi
+  la! "I congratulate you." To several people, grātulor vōbīs. | "Eu parabenizo você." A várias pessoas, grātulor vōbīs.
+  ja おめでとう ございます | -
+  ja~ おめでとう
+  fr félicitations
+
+say how-are-you | Hello, how are you? | Olá, como vai?
+  la Salvē, quid agis?
+  ja こんにちは。 お{元気:げんき} です か。
+  fr Bonjour, comment allez-vous ?
+
+say i-am-fine thank-you | I'm fine, thank you. | Estou bem, obrigado.
+  la Bene valeō, grātiās tibi agō.
+  ja {元気:げんき} です。 ありがとう ございます。
+  fr Je vais bien, merci.
+
+say my-name-is | My name is Caio. | Meu nome é Caio.
+  la Mihi nōmen est Gāius.
+  la! Caio is the Portuguese form of Gāius, one of the most common Roman first names. | Caio é a forma portuguesa de Gāius, um dos prenomes romanos mais comuns.
+  ja {私:わたし} の {名前:なまえ} は カイオ です。
+  fr Je m'appelle Caio.
+
+say excuse-me | Excuse me, do you speak English? | Com licença, você fala inglês?
+  la Ignōsce mihi, loquerisne Anglicē?
+  ja すみません、 {英語:えいご} を {話:はな}します か。
+  fr Excusez-moi, parlez-vous anglais ?
+
+say thank-you-very-much see-you-tomorrow | Thank you very much, see you tomorrow. | Muito obrigado, até amanhã.
+  la Maximās grātiās tibi agō, crās tē vidēbō.
+  ja どうも ありがとう ございます。 また {明日:あした}。
+  fr Merci beaucoup, à demain.
+
+say sorry i-do-not-understand | I'm sorry, I don't understand. | Desculpe, não entendo.
+  la Ignōsce mihi, nōn intellegō.
+  ja すみません、 わかりません。
+  fr Désolé, je ne comprends pas.
+
+say welcome please | Welcome, sit down, please. | Bem-vindo, sente-se, por favor.
+  la Salvē, cōnsīde, quaesō.
+  ja ようこそ。 どうぞ {座:すわ}って ください。
+  fr Bienvenue, asseyez-vous, s'il vous plaît.
+
+say good-night | Good night, sleep well. | Boa noite, durma bem.
+  la Bonam noctem, bene dormī.
+  ja おやすみなさい。 ゆっくり {休:やす}んで ください。
+  fr Bonne nuit, dors bien.
+
+guide la | One person or several | Uma pessoa ou várias
+  en Salvē and valē are commands. For more than one person add -te: salvēte, valēte. The same with ignōsce and ignōscite.
+  pt Salvē e valē são ordens. Para mais de uma pessoa, some -te: salvēte, valēte. O mesmo com ignōsce e ignōscite.
+guide la | Who thanks whom | Quem agradece a quem
+  en Tibi is "to you" (one), vōbīs "to you all": grātiās tibi agō, grātiās vōbīs agō.
+  pt Tibi é "a você", vōbīs é "a vocês": grātiās tibi agō, grātiās vōbīs agō.
+
+guide en | Excuse me or sorry | Excuse me ou sorry
+  pt Excuse me vem antes: para chamar alguém ou pedir passagem. Sorry vem depois: quando você já errou ou já esbarrou.
+guide en | How are you? | How are you?
+  pt Muitas vezes é só um cumprimento. Responda I'm fine, thanks. And you? e siga a conversa.
+
+guide ja | Two levels of politeness | Dois níveis de educação
+  en The long form (ございます, です) is for strangers, teachers and older people. The short one (おはよう, ありがとう) is for friends and family.
+  pt A forma longa (ございます, です) é para desconhecidos, professores e pessoas mais velhas. A curta (おはよう, ありがとう) é para amigos e família.
+guide ja | A bow goes along | A reverência vai junto
+  en These phrases come with a small bow. In the dojo it has its own name: 礼, rei.
+  pt Essas frases vêm com uma pequena reverência. No dojô ela tem nome próprio: 礼, rei.
+
+guide fr | Tu or vous | Tu ou vous
+  en Vous is for strangers, older people and work; tu for friends, family and children. In doubt, vous. The set phrases change with it: s'il vous plaît, s'il te plaît.
+  pt Vous é para desconhecidos, mais velhos e trabalho; tu para amigos, família e crianças. Na dúvida, vous. As frases prontas mudam junto: s'il vous plaît, s'il te plaît.
+guide fr | Bonjour first | Bonjour primeiro
+  en In France every contact opens with bonjour, even before asking the price of bread. Skipping it sounds rude.
+  pt Na França toda conversa começa com bonjour, até antes de perguntar o preço do pão. Pular isso soa grosseiro.

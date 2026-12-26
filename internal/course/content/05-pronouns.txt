@@ -1,0 +1,331 @@
+module pronouns | Pronouns | Pronomes | pron
+picture discussion
+about I, you, he, she, and how to address people | Eu, você, ele, ela, e como tratar as pessoas
+
+lesson I, you, he, she | Eu, você, ele, ela
+
+i | I | eu
+  la ego
+  la! Only for emphasis: labōrō is already "I work". | Só para dar ênfase: labōrō já é "eu trabalho".
+  la# nominative: ego; accusative: mē; genitive: meī; dative: mihi; ablative: mē
+  en! Sempre maiúsculo, até no meio da frase.
+  ja {私:わたし} | 0
+  ja! Neutral and polite, for anyone. | Neutro e educado, para qualquer pessoa.
+  ja~ {私:わたくし}, {俺:おれ}
+  fr je
+  fr! Before a vowel, j': j'aime. | Antes de vogal, j': j'aime.
+
+boku | I (casual, said by men) | eu (informal, masculino)
+  ja {僕:ぼく} | 1
+  ja! Boys and men among people they know. Rougher still: 俺 (ore). | Meninos e homens entre conhecidos. Mais bruto ainda: 俺 (ore).
+  no la en fr
+
+you | you (one person) | você, tu
+  la tū
+  la! For anyone, friend or emperor: Latin has no polite "you". | Para qualquer um, amigo ou imperador: o latim não tem "senhor" no lugar de "você".
+  la# nominative: tū; accusative: tē; genitive: tuī; dative: tibi; ablative: tē
+  en you
+  en! Uma forma só para você, tu, vocês, o senhor.
+  ja あなた | 2
+  ja! Rarely used: Japanese prefers the name plus さん. | Pouco usado: o japonês prefere o nome mais さん.
+  fr tu
+  fr! For friends, family, children and animals. | Para amigos, família, crianças e bichos.
+
+he | he | ele
+  la is
+  la~ ille
+  la# nominative: is; accusative: eum; genitive: eius; dative: eī; ablative: eō
+  ja {彼:かれ} | 1
+  ja! Also "boyfriend". | Também é "namorado".
+  fr il
+
+she | she | ela
+  la ea
+  la~ illa
+  la# nominative: ea; accusative: eam; genitive: eius; dative: eī; ablative: eā
+  ja {彼女:かのじょ} | 1
+  ja! Also "girlfriend". | Também é "namorada".
+  fr elle
+
+it | it | isso (coisa ou bicho)
+  la id
+  la~ illud
+  la# nominative: id; accusative: id; genitive: eius; dative: eī; ablative: eō
+  en! Para coisas, bichos, tempo e hora: it is raining, it is late.
+  no ja fr
+
+lesson We, you all, they | Nós, vocês, eles
+
+we | we | nós
+  la nōs
+  la# nominative: nōs; accusative: nōs; genitive: nostrī, nostrum; dative: nōbīs; ablative: nōbīs
+  ja {私:わたし}たち | 3
+  ja! Tachi makes a group: 彼女たち, the women; 子供たち, the children. | Tachi forma grupo: 彼女たち, elas; 子供たち, as crianças.
+  fr nous
+  fr! In speech, on takes its place: on y va, let's go. | Na fala, on toma o lugar: on y va, vamos.
+
+on | we, people (in speech) | a gente
+  fr on
+  fr! The verb goes with il: on mange, we eat. | O verbo vai com il: on mange, a gente come.
+  no la en ja
+
+you-all | you (several people) | vocês, vós
+  la vōs
+  la# nominative: vōs; accusative: vōs; genitive: vestrī, vestrum; dative: vōbīs; ablative: vōbīs
+  en you
+  ja {皆:みな}さん | 2
+  ja! "Everyone", the polite way to address a group. | "Todos", o jeito educado de falar a um grupo.
+  fr vous
+  fr= you (several people, or polite) | vocês, o senhor, a senhora
+  fr! Several people, or one person treated with respect. | Várias pessoas, ou uma só tratada com respeito.
+
+they | they | eles
+  la eī
+  la~ iī, illī
+  la# nominative: eī, iī; accusative: eōs; genitive: eōrum; dative: eīs, iīs; ablative: eīs, iīs
+  en! Serve para eles e elas, e também para uma pessoa só quando não se diz o gênero.
+  ja {彼:かれ}ら | 1
+  fr ils
+  fr! One man in the group is enough for ils. The s is silent. | Um homem no grupo basta para ils. O s é mudo.
+
+they-women | they (women) | elas
+  la eae
+  la~ illae
+  la# nominative: eae; accusative: eās; genitive: eārum; dative: eīs, iīs; ablative: eīs, iīs
+  no en
+  ja {彼女:かのじょ}たち | 1
+  fr elles
+
+lesson Forms of address | Formas de tratamento
+
+sir | sir | senhor (ao chamar)
+  la domine
+  la! The form for calling someone. The dictionary form is dominus. | A forma de chamar alguém. No dicionário, dominus.
+  no ja
+  fr monsieur
+  fr= sir, Mr. | senhor
+  fr! Say "messieu". Plural: messieurs. | Fala-se "messiê". Plural: messieurs.
+
+madam | ma'am | senhora (ao chamar)
+  la domina
+  no ja
+  fr madame
+  fr= ma'am, Mrs. | senhora
+  fr! Plural: mesdames. | Plural: mesdames.
+
+mr | Mr. | Sr. (antes do sobrenome)
+  no la ja fr
+  en! Fala-se "mister". Vai com o sobrenome: Mr. Almeida.
+
+mrs | Mrs. | Sra. (mulher casada)
+  no la ja fr
+  en! Fala-se "missiz".
+
+ms | Ms. | Sra. (sem dizer se é casada)
+  no la ja fr
+  en! Fala-se "miz". É a escolha segura.
+
+mademoiselle | miss | senhorita
+  no la en ja
+  fr mademoiselle
+  fr! Gone from official forms since 2012. In doubt, madame. | Saiu dos documentos oficiais em 2012. Na dúvida, madame.
+
+san | Mr., Ms. (after a name) | senhor, senhora (depois do nome)
+  ja さん | -
+  ja! After the name, first or last: 田中さん. Never after your own. | Depois do nome ou do sobrenome: 田中さん. Nunca depois do seu.
+  no la en fr
+
+sama | Mr., Ms. (very respectful) | senhor, senhora (muito respeitoso)
+  ja {様:さま} | -
+  ja! For customers, gods and envelopes. | Para clientes, deuses e envelopes.
+  no la en fr
+
+kun | after a boy's name | depois do nome de um rapaz
+  ja {君:くん} | -
+  ja! For boys and younger men. | Para meninos e homens mais novos.
+  no la en fr
+
+chan | after a child's name | depois do nome de uma criança
+  ja ちゃん | -
+  ja! Affection: children, close friends, pets. | Carinho: crianças, amigas próximas, bichos.
+  no la en fr
+
+sensei | teacher, doctor (title) | professor, doutor (título)
+  ja {先生:せんせい} | 3
+  ja! Alone or after the name: teachers, doctors, masters. | Sozinho ou depois do nome: professores, médicos, mestres.
+  no la en fr
+
+lesson Mine and yours | Meu e seu
+
+my | my | meu, minha
+  la meus, mea, meum
+  ja {私:わたし} の | 0
+  ja! Any pronoun plus の makes a possessive. | Qualquer pronome mais の vira possessivo.
+  fr mon, ma, mes
+  fr! Before a vowel, mon even for the feminine: mon amie. | Antes de vogal, mon até no feminino: mon amie.
+
+your | your | seu, sua (de você)
+  la tuus, tua, tuum
+  ja あなた の | 2
+  fr ton, ta, tes
+
+his | his | dele
+  la eius
+  la= his, her, its | dele, dela
+  la! The same for his, her and its. When it goes back to the subject, suus. | Igual para dele e dela. Quando volta ao sujeito da frase, suus.
+  ja {彼:かれ} の | 1
+  fr son, sa, ses
+  fr= his, her, its | dele, dela
+  fr! It agrees with the thing, not the owner: sa mère is his mother or her mother. | Concorda com a coisa, não com o dono: sa mère é a mãe dele ou dela.
+
+her | her | dela
+  no la fr
+  ja {彼女:かのじょ} の | 1
+
+our | our | nosso, nossa
+  la noster, nostra, nostrum
+  ja {私:わたし}たち の | 3
+  fr notre, nos
+
+your-all | your (of several people) | de vocês, vosso
+  la vester, vestra, vestrum
+  no en ja
+  fr votre, vos
+
+their | their | deles, delas
+  la eōrum
+  la! For women, eārum. | Para mulheres, eārum.
+  la~ eārum
+  ja {彼:かれ}ら の | 1
+  fr leur, leurs
+
+lesson This, that, who | Este, aquele, quem
+
+this | this | este, isto
+  la hic, haec, hoc
+  la! Plural: hī, hae, haec. | Plural: hī, hae, haec.
+  en! Plural: these.
+  ja これ | 0
+  ja! Alone. Before a noun it is この: この本, this book. | Sozinho. Antes de substantivo é この: この本, este livro.
+  fr ce, cette, ces
+  fr= this, that (before a noun) | este, esse (antes de substantivo)
+  fr! Before a masculine noun with a vowel, cet: cet homme. | Antes de masculino com vogal, cet: cet homme.
+
+that | that | aquele, aquilo
+  la ille, illa, illud
+  la! The father of il, elle, el, ele and of the articles le, la, o. | O pai de il, elle, el, ele e dos artigos le, la, o.
+  en! Plural: those.
+  ja あれ | 0
+  ja! Far from both. Near the listener, それ. | Longe dos dois. Perto de quem ouve, それ.
+  ja~ それ
+  fr ça
+  fr= that, it | isso, aquilo
+  fr~ cela, ceci
+  fr! In writing, cela. | Na escrita, cela.
+
+who | who | quem
+  la quis
+  ja {誰:だれ} | 1
+  fr qui
+
+what | what | o que
+  la quid
+  ja {何:なに} | 1
+  ja! Before です it becomes nan: 何ですか. | Antes de です vira nan: 何ですか.
+  fr quoi
+  fr! Alone or at the end. At the beginning, que: que fais-tu ? | Sozinho ou no fim. No começo, que: que fais-tu ?
+
+everyone | everyone | todo mundo
+  la omnēs
+  en~ everybody
+  en! O verbo fica no singular: everyone is here.
+  ja みんな | 3
+  fr tout le monde
+  fr! The verb is singular: tout le monde est là. | O verbo fica no singular: tout le monde est là.
+
+nobody | nobody | ninguém
+  la nēmō
+  la! Captain Nemo is "Captain Nobody". | O capitão Nemo é o "capitão Ninguém".
+  en~ no one
+  en! Já é negativo: nobody knows, nunca nobody doesn't know.
+  no ja
+  fr personne
+  fr! With ne before the verb: personne ne sait. | Com ne antes do verbo: personne ne sait.
+
+someone | someone | alguém
+  la aliquis
+  en~ somebody
+  ja {誰:だれ}か | 1
+  fr quelqu'un
+
+say we | We are friends. | Nós somos amigos.
+  la Nōs amīcī sumus.
+  ja {私:わたし}たち は {友達:ともだち} です。
+  fr Nous sommes amis.
+
+say who she | Who is she? | Quem é ela?
+  la Quis est ea?
+  ja {彼女:かのじょ} は {誰:だれ} です か。
+  fr Qui est-elle ?
+
+say this my | This is my house. | Esta é a minha casa.
+  la Haec est domus mea.
+  ja これ は {私:わたし} の {家:いえ} です。
+  fr C'est ma maison.
+
+say what that | What is that? | O que é aquilo?
+  la Quid est illud?
+  ja あれ は {何:なん} です か。
+  fr Qu'est-ce que c'est ?
+
+say he my | He is my teacher. | Ele é meu professor.
+  la Is magister meus est.
+  ja {彼:かれ} は {私:わたし} の {先生:せんせい} です。
+  fr C'est mon professeur.
+
+say they-women they | They are sisters. | Elas são irmãs.
+  la Eae sorōrēs sunt.
+  ja {彼女:かのじょ}たち は {姉妹:しまい} です。
+  fr Elles sont sœurs.
+
+say i you | I know you, but you don't know me. | Eu conheço você, mas você não me conhece.
+  la Ego tē nōvī, sed tū mē nōn nōvistī.
+  ja {私:わたし} は あなた を {知:し}って います が、 あなた は {私:わたし} を {知:し}りません。
+  fr Je te connais, mais tu ne me connais pas.
+
+say nobody | Nobody is at home. | Não tem ninguém em casa.
+  la Nēmō domī est.
+  ja {家:いえ} に {誰:だれ} も いません。
+  ja+ who
+  fr Il n'y a personne à la maison.
+
+say your | Your name is beautiful. | Seu nome é bonito.
+  la Nōmen tuum pulchrum est.
+  ja あなた の {名前:なまえ} は きれい です。
+  fr Ton nom est beau.
+
+guide la | The verb already knows | O verbo já sabe
+  en The ending of the verb tells the person: amō I love, amās you love, amat he or she loves. Pronouns enter only to insist or to contrast.
+  pt A terminação do verbo diz a pessoa: amō eu amo, amās tu amas, amat ele ou ela ama. O pronome só entra para insistir ou contrastar.
+guide la | He, she, it | Ele, ela, isso
+  en Is, ea, id points without a finger; ille, illa, illud points far. From ille came il, ele, el and the articles of French, Italian and Spanish.
+  pt Is, ea, id aponta sem dedo; ille, illa, illud aponta para longe. De ille vieram il, ele, el e os artigos do francês, do italiano e do espanhol.
+
+guide en | Subject and object | Sujeito e objeto
+  pt Antes do verbo: I, he, she, we, they. Depois dele: me, him, her, us, them. You e it não mudam.
+guide en | Always a subject | Sempre com sujeito
+  pt O inglês não deixa o verbo sozinho: "está chovendo" é it is raining, "trabalho aqui" é I work here.
+
+guide ja | Leave the pronoun out | Deixe o pronome de fora
+  en If it is clear who, nobody says it: 食べます can be I eat, you eat, he eats. Too many 私 and あなた sound foreign.
+  pt Se está claro quem é, ninguém diz: 食べます pode ser eu como, você come, ele come. 私 e あなた demais soam estrangeiros.
+guide ja | Name plus title | Nome mais título
+  en To talk to someone, use the name: 田中さんは行きますか, "are you going, Tanaka?". The title shows the distance: 様, さん, 君, ちゃん.
+  pt Para falar com alguém, use o nome: 田中さんは行きますか, "você vai, Tanaka?". O título mostra a distância: 様, さん, 君, ちゃん.
+
+guide fr | Possessives look at the thing | O possessivo olha para a coisa
+  en Mon livre, ma maison, mes livres: masculine, feminine, plural. The owner does not matter.
+  pt Mon livre, ma maison, mes livres: masculino, feminino, plural. O dono não importa.
+guide fr | Moi, toi, lui | Moi, toi, lui
+  en Alone or after a preposition the pronoun changes: moi aussi, avec toi, pour lui.
+  pt Sozinho ou depois de preposição o pronome muda: moi aussi, avec toi, pour lui.

@@ -1,0 +1,289 @@
+module weapons | Weapons | Armas | noun
+picture crossed-swords
+about Swords, shields, bows, firearms | Espadas, escudos, arcos, armas de fogo
+
+lesson Blades | Lâminas
+
+weapon | weapon | arma | crossed-swords
+  la arma, armōrum | n. pl.
+  la! Always plural. What is thrown or strikes from afar is tēlum. | Sempre no plural. O que se arremessa ou fere de longe é tēlum.
+  la~ tēlum
+  en! Fala-se "uépon". Arm, no singular, é o braço.
+  ja {武器:ぶき} | 1
+  ja! 武 is the war of 武道 (budō) and 武士 (bushi). | 武 é a guerra de 武道 (budō) e 武士 (bushi).
+  fr l'arme | f.
+
+sword | sword | espada | broadsword
+  la gladius, gladiī | m.
+  la~ ēnsis
+  la! The short sword of the legions, whence gladiator. Poets say ēnsis. | A espada curta das legiões, de onde vem gladiador. Os poetas dizem ēnsis.
+  en! O w não se pronuncia: "sórd".
+  ja {剣:けん} | 1
+  ja! Double-edged or from anywhere. The ken of kendō. | De dois gumes ou de qualquer lugar. O ken de kendō.
+  fr l'épée | f.
+
+katana | katana | katana | katana
+  no la
+  ja {刀:かたな} | 3
+  ja! Single curved edge, worn with the edge up. | Um só gume, curva, usada com o fio para cima.
+  fr le katana | m.
+  fr~ le sabre
+
+knife | knife | faca | bowie-knife
+  la culter, cultrī | m.
+  la! Its little one, cultellus, became cutelo, couteau and cutlery. | Seu diminutivo, cultellus, virou cutelo e couteau.
+  en knife, knives
+  en! O k não se pronuncia. Plural: knives.
+  ja ナイフ | 1
+  ja! The kitchen knife is 包丁 (hōchō). | A faca de cozinha é 包丁 (hōchō).
+  fr le couteau | m.
+  fr! Plural with x: les couteaux. | Plural com x: les couteaux.
+
+dagger | dagger | punhal, adaga | plain-dagger
+  la pūgiō, pūgiōnis | m.
+  la! The weapon of the Ides of March. | A arma dos idos de março.
+  ja {短剣:たんけん} | 0
+  ja! "Short sword". | "Espada curta".
+  fr le poignard | m.
+  fr~ la dague
+
+axe | axe | machado | battle-axe
+  la secūris, secūris | f. | secūrium
+  la# accusative: secūrim; ablative: secūrī
+  la! Accusative secūrim, ablative secūrī. | Acusativo secūrim, ablativo secūrī.
+  en~ ax
+  ja {斧:おの} | 1
+  fr la hache | f.
+  fr! The h blocks the elision: la hache, never l'hache. | O h impede a elisão: la hache, nunca l'hache.
+
+blade | blade | lâmina
+  la lāmina, lāminae | f.
+  ja {刃:は} | 1
+  ja! Same sound as tooth (歯): both bite. | Mesmo som de dente (歯): os dois mordem.
+  fr la lame | f.
+
+lesson Spear, bow and shield | Lança, arco e escudo
+
+spear | spear | lança | stone-spear
+  la hasta, hastae | f.
+  la! The legionary's javelin was the pīlum. | O dardo do legionário era o pīlum.
+  ja {槍:やり} | 0
+  fr la lance | f.
+
+shield | shield | escudo | roman-shield
+  la scūtum, scūtī | n.
+  la! Tall and curved. The round one is clipeus. | Alto e curvo. O redondo é clipeus.
+  ja {盾:たて} | 1
+  fr le bouclier | m.
+
+bow | bow | arco | pocket-bow
+  la arcus, arcūs | m.
+  la# plural dative: arcubus; plural ablative: arcubus
+  en! Rima com go. Quando rima com now, bow é a reverência.
+  ja {弓:ゆみ} | 2
+  ja! 弓道 (kyūdō) is the way of the bow. | 弓道 (kyūdō) é o caminho do arco.
+  fr l'arc | m.
+
+arrow | arrow | flecha | broadhead-arrow
+  la sagitta, sagittae | f.
+  la! The archer, Sagittārius, is in the sky. | O arqueiro, Sagittārius, está no céu.
+  ja {矢:や} | 1
+  fr la flèche | f.
+
+crossbow | crossbow | besta | crossbow
+  la arcuballista, arcuballistae | f.
+  la! Arcus plus ballista. In French it wore down to arbalète. | Arcus mais ballista. Em francês se desgastou até arbalète.
+  ja クロスボウ | -
+  ja~ {石弓:いしゆみ}, ボウガン
+  fr l'arbalète | f.
+
+sling | sling | funda | sling
+  la funda, fundae | f.
+  la! David's weapon against Goliath. | A arma de Davi contra Golias.
+  no ja
+  fr la fronde | f.
+
+lesson Armor and blunt weapons | Armadura e armas de impacto
+
+helmet | helmet | capacete, elmo | crested-helmet
+  la galea, galeae | f.
+  la~ cassis
+  ja {兜:かぶと} | 1
+  ja~ ヘルメット
+  ja! Of a warrior. A motorcycle helmet is ヘルメット. | De guerreiro. O de moto é ヘルメット.
+  fr le casque | m.
+  fr! Also "headphones". | Também é "fone de ouvido".
+
+armor | armor | armadura | lamellar
+  la lōrīca, lōrīcae | f.
+  la! The cuirass on the chest. | A couraça do peito.
+  en~ armour
+  ja {鎧:よろい} | 0
+  fr l'armure | f.
+
+club | club | clava, porrete | wood-club
+  la clāva, clāvae | f.
+  la! The weapon of Hercules. | A arma de Hércules.
+  ja {棍棒:こんぼう} | 0
+  fr la massue | f.
+  fr~ le gourdin
+
+whip | whip | chicote | whip
+  la flagellum, flagellī | n.
+  la! A little flagrum. Biology took it for the tail of cells. | Um pequeno flagrum. A biologia o tomou para a cauda das células.
+  ja {鞭:むち} | 1
+  fr le fouet | m.
+
+lesson Firearms | Armas de fogo
+
+firearm | firearm, gun | arma de fogo
+  la sclopētum, sclopētī | n.
+  la! Latin of the 1600s, for any handheld gun. | Latim dos anos 1600, para qualquer arma de fogo de mão.
+  en gun
+  en~ firearm
+  en! Gun é a palavra de todo dia; firearm, a do documento.
+  ja {銃:じゅう} | 1
+  fr l'arme à feu | f.
+
+pistol | pistol | pistola | pistol-gun
+  la manuballistula, manuballistulae | f.
+  la~ pistolium
+  la! Modern Latin: "little hand ballista". | Latim moderno: "pequena balista de mão".
+  en~ handgun
+  ja {拳銃:けんじゅう} | 0
+  ja~ ピストル
+  ja! 拳 is the fist: a gun for the fist. | 拳 é o punho: arma de punho.
+  fr le pistolet | m.
+
+revolver | revolver | revólver | revolver
+  no la
+  ja リボルバー | 2
+  fr le revolver | m.
+  fr! Say "revolvér", with the stress at the end. | Fala-se "revolvér", com força no fim.
+
+rifle | rifle | fuzil, rifle | winchester-rifle
+  no la
+  ja ライフル | 1
+  ja~ {小銃:しょうじゅう}
+  fr le fusil | m.
+  fr! The l is silent: "fuzi". | O l é mudo: "fuzi".
+
+shotgun | shotgun | espingarda, escopeta | sawed-off-shotgun
+  no la
+  ja {散弾銃:さんだんじゅう} | 3
+  ja~ ショットガン
+  fr le fusil de chasse | m.
+  fr! "Hunting gun". | "Fuzil de caça".
+
+machine-gun | machine gun | metralhadora | machine-gun
+  la polybolum, polybolī | n.
+  la! Modern Latin, from the Greek polybolos, "many-thrower", an ancient repeating ballista. | Latim moderno, do grego polybolos, "que atira muitos", uma antiga balista de repetição.
+  ja {機関銃:きかんじゅう} | -
+  ja~ マシンガン
+  fr la mitrailleuse | f.
+
+bullet | bullet | bala | silver-bullet
+  la glāns, glandis | f. | glandium
+  la! "Acorn": the lead shot of slingers had that shape. In full, glāns plumbea. | "Bolota": o chumbo dos fundeiros tinha essa forma. Completo, glāns plumbea.
+  la~ glāns plumbea
+  ja {弾:たま} | 2
+  ja~ {弾丸:だんがん}, {銃弾:じゅうだん}
+  fr la balle | f.
+  fr! Also a small ball, as in tennis. | Também é bola pequena, como a de tênis.
+
+lesson Cannon and powder | Canhão e pólvora
+
+cannon | cannon | canhão | cannon
+  la tormentum, tormentī | n.
+  la! In Rome, any engine that hurls with twisted ropes; later the cannon. | Em Roma, toda máquina que arremessa com cordas torcidas; depois, o canhão.
+  ja {大砲:たいほう} | 0
+  fr le canon | m.
+
+gunpowder | gunpowder | pólvora
+  la pulvis pyrius | m.
+  la! Modern Latin: "fire powder". | Latim moderno: "pó de fogo".
+  ja {火薬:かやく} | 0
+  ja! 火 fire and 薬 medicine: it was born among alchemists. | 火 fogo e 薬 remédio: nasceu entre alquimistas.
+  fr la poudre | f.
+  fr~ la poudre à canon
+
+bomb | bomb | bomba | unlit-bomb
+  la pyrobolus, pyrobolī | m.
+  la! Modern Latin. | Latim moderno.
+  en! O segundo b não se pronuncia: "bóm".
+  ja {爆弾:ばくだん} | 0
+  fr la bombe | f.
+
+grenade | grenade | granada | stick-grenade
+  la pyrobolus manuālis | m.
+  la! "Hand bomb", in the Latin of the Vatican. | "Bomba de mão", no latim do Vaticano.
+  ja {手榴弾:しゅりゅうだん} | 2
+  ja~ {手榴弾:てりゅうだん}
+  ja! 榴 is the pomegranate, as in "grenade". | 榴 é a romã, como em "granada".
+  fr la grenade | f.
+  fr! Also the pomegranate. | Também é a romã.
+
+say sword shield | The soldier has a sword and a shield. | O soldado tem uma espada e um escudo.
+  la Mīles gladium et scūtum habet.
+  ja {兵士:へいし} は {剣:けん} と {盾:たて} を {持:も}って います。
+  fr Le soldat a une épée et un bouclier.
+
+say knife | The knife is on the table. | A faca está em cima da mesa.
+  la Culter in mēnsā est.
+  ja ナイフ は テーブル の {上:うえ} に あります。
+  fr Le couteau est sur la table.
+
+say arrow | The archer shoots an arrow. | O arqueiro atira uma flecha.
+  la Sagittārius sagittam mittit.
+  ja {射手:いて} は {矢:や} を {射:い}ます。
+  fr L'archer tire une flèche.
+
+say weapon | If you want peace, prepare for war. | Se quer paz, prepare-se para a guerra.
+  la Sī vīs pācem, parā bellum.
+  ja {平和:へいわ} を {望:のぞ}む なら、 {戦争:せんそう} に {備:そな}えよ。
+  fr Si tu veux la paix, prépare la guerre.
+
+say katana | Samurai carried two swords. | Os samurais levavam duas espadas.
+  ja {侍:さむらい} は {刀:かたな} を {二本:にほん} {持:も}って いました。
+  fr Les samouraïs portaient deux sabres.
+
+say helmet | The helmet protects the head. | O capacete protege a cabeça.
+  la Galea caput tegit.
+  ja {兜:かぶと} は {頭:あたま} を {守:まも}ります。
+  fr Le casque protège la tête.
+
+say bullet | The bullet is made of lead. | A bala é de chumbo.
+  la Glāns ex plumbō facta est.
+  ja {弾:たま} は {鉛:なまり} で できて います。
+  fr La balle est en plomb.
+
+say weapon | Drop your weapon! | Largue a arma!
+  la Dēpōne arma!
+  ja {武器:ぶき} を {捨:す}てろ！
+  fr Lâche ton arme !
+
+say sword | The pen is mightier than the sword. | A pena é mais forte que a espada.
+  la Calamus gladiō fortior est.
+  ja ペン は {剣:けん} より も {強:つよ}し。
+  fr La plume est plus forte que l'épée.
+
+guide la | With what? The ablative | Com quê? O ablativo
+  en The tool of an action goes into the ablative with no preposition: gladiō pugnat, he fights with a sword; sagittā eum necat, he kills him with an arrow.
+  pt O instrumento vai para o ablativo, sem preposição: gladiō pugnat, luta com a espada; sagittā eum necat, mata-o com uma flecha.
+guide la | Names after Rome | Nomes depois de Roma
+  en Gunpowder came more than a thousand years later. Scholars kept writing in Latin and coined sclopētum, pulvis pyrius and pyrobolus, still used by the Vatican.
+  pt A pólvora chegou mais de mil anos depois. Os eruditos seguiram escrevendo em latim e criaram sclopētum, pulvis pyrius e pyrobolus, ainda usados pelo Vaticano.
+
+guide en | Shoot, fire, aim | Shoot, fire, aim
+  pt Atirar é shoot ou fire (fire a gun), mirar é aim at. Shoot, shot, shot é irregular.
+
+guide ja | 銃 at the end, 刀 at the start | 銃 no fim, 刀 no começo
+  en Every firearm ends in 銃: 拳銃 pistol, 小銃 rifle, 散弾銃 shotgun, 機関銃 machine gun. The first part tells the kind.
+  pt Toda arma de fogo termina em 銃: 拳銃 pistola, 小銃 fuzil, 散弾銃 escopeta, 機関銃 metralhadora. O começo diz o tipo.
+guide ja | Weapons of the martial ways | Armas dos caminhos marciais
+  en 剣道 kendō (sword), 弓道 kyūdō (bow), 居合道 iaidō (drawing the sword), 槍術 sōjutsu (spear). Judo is 柔道, the way without weapons.
+  pt 剣道 kendō (espada), 弓道 kyūdō (arco), 居合道 iaidō (saque da espada), 槍術 sōjutsu (lança). O judô é 柔道, o caminho sem armas.
+
+guide fr | À for the purpose | À para a finalidade
+  en À joins the thing to what makes it work: arme à feu, firearm; poudre à canon, gunpowder; bateau à voile, sailing boat.
+  pt À liga a coisa ao que a faz funcionar: arme à feu, arma de fogo; poudre à canon, pólvora; bateau à voile, barco a vela.

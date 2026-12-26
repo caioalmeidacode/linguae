@@ -1,0 +1,349 @@
+module family | Family and friends | Família e amigos | noun
+picture family-tree
+about Parents, brothers, uncles, neighbors | Pais, irmãos, tios, vizinhos
+
+lesson Parents and children | Pais e filhos
+
+mother | mother | mãe
+  la māter, mātris | f.
+  en~ mom
+  ja お{母:かあ}さん | 2
+  ja! Someone else's mother, and what you call your own. To speak of yours to others, 母 (haha). | A mãe de outra pessoa, e como você chama a sua. Para falar da sua aos outros, 母 (haha).
+  fr la mère | f.
+  fr! Same sound as la mer (sea) and le maire (mayor). | Mesmo som de la mer (mar) e le maire (prefeito).
+
+my-mother | my mother (said to others) | minha mãe (falando a outros)
+  ja {母:はは} | 1
+  no la en fr
+
+father | father | pai
+  la pater, patris | m.
+  en~ dad
+  ja お{父:とう}さん | 2
+  fr le père | m.
+
+my-father | my father (said to others) | meu pai (falando a outros)
+  ja {父:ちち} | 2
+  no la en fr
+
+parents | parents | pais (pai e mãe)
+  la parentēs, parentum | m. pl.
+  en! Falso amigo: parente é relative.
+  ja {両親:りょうしん} | 1
+  fr les parents | m. pl.
+
+son | son | filho
+  la fīlius, fīliī | m.
+  ja {息子:むすこ} | 0
+  fr le fils | m.
+  fr! Say "fiss": the l is silent and the s is not. | Fala-se "fiss": o l é mudo e o s não.
+
+daughter | daughter | filha
+  la fīlia, fīliae | f.
+  la# plural dative: fīliābus; plural ablative: fīliābus
+  la! Dative and ablative plural in -ābus, so as not to be taken for the sons. | Dativo e ablativo plural em -ābus, para não confundir com os filhos.
+  ja {娘:むすめ} | 3
+  fr la fille | f.
+  fr! Also "girl". The ll sounds like y. | Também é "menina". O ll soa como i.
+
+child | child | criança
+  la īnfāns, īnfantis | m. f. | īnfantium
+  la! "The one who does not speak." The children of the house are līberī, "the free ones". | "Quem não fala." Os filhos da casa são līberī, "os livres".
+  en child, children
+  en! Plural irregular: one child, two children.
+  ja {子供:こども} | 0
+  fr l'enfant | m. f.
+
+baby | baby | bebê | baby-face
+  no la
+  ja {赤:あか}ちゃん | 1
+  ja! "Little red one". | "Vermelhinho".
+  fr le bébé | m.
+
+lesson Brothers and sisters | Irmãos e irmãs
+
+brother | brother | irmão
+  la frāter, frātris | m.
+  no ja
+  fr le frère | m.
+
+sister | sister | irmã
+  la soror, sorōris | f.
+  no ja
+  fr la sœur | f.
+
+older-brother | older brother | irmão mais velho
+  la frāter māior | m.
+  ja お{兄:にい}さん | 2
+  ja~ {兄:あに}
+  ja! Your own, spoken of to others: 兄 (ani). | O seu, falando a outros: 兄 (ani).
+  fr le grand frère | m.
+  fr~ le frère aîné
+
+older-sister | older sister | irmã mais velha
+  la soror māior | f.
+  ja お{姉:ねえ}さん | 2
+  ja~ {姉:あね}
+  ja! Your own, spoken of to others: 姉 (ane). | A sua, falando a outros: 姉 (ane).
+  fr la grande sœur | f.
+  fr~ la sœur aînée
+
+younger-brother | younger brother | irmão mais novo
+  la frāter minor | m.
+  ja {弟:おとうと} | 4
+  fr le petit frère | m.
+  fr~ le frère cadet
+
+younger-sister | younger sister | irmã mais nova
+  la soror minor | f.
+  ja {妹:いもうと} | 4
+  fr la petite sœur | f.
+  fr~ la sœur cadette
+
+lesson Grandparents and grandchildren | Avós e netos
+
+grandfather | grandfather | avô
+  la avus, avī | m.
+  en~ grandpa
+  ja お{祖父:じい}さん | 2
+  ja! Also any old man. Your own, to others: 祖父 (sofu). | Também qualquer velhinho. O seu, falando a outros: 祖父 (sofu).
+  fr le grand-père | m.
+
+grandmother | grandmother | avó
+  la avia, aviae | f.
+  en~ grandma
+  ja お{祖母:ばあ}さん | 2
+  ja! Mind the length: obāsan is grandmother, obasan is aunt. | Atenção ao tamanho: obāsan é avó, obasan é tia.
+  fr la grand-mère | f.
+
+grandson | grandson | neto
+  la nepōs, nepōtis | m.
+  la! Later also "nephew". Popes who gave jobs to their nepōtēs gave us nepotism. | Mais tarde também "sobrinho". Papas que davam cargos aos nepōtēs nos deram o nepotismo.
+  ja {孫:まご} | 2
+  ja= grandchild | neto, neta
+  fr le petit-fils | m.
+
+granddaughter | granddaughter | neta
+  la neptis, neptis | f. | neptium
+  no ja
+  fr la petite-fille | f.
+  fr! With a hyphen, granddaughter. Without it, little girl. | Com hífen, neta. Sem hífen, menininha.
+
+family | family | família | family-house
+  la familia, familiae | f.
+  la! The whole household, slaves included. | Toda a casa, escravos inclusive.
+  ja {家族:かぞく} | 1
+  fr la famille | f.
+
+lesson Uncles and cousins | Tios e primos
+
+uncle | uncle | tio
+  la patruus, patruī | m.
+  la= uncle (father's brother) | tio (irmão do pai)
+  ja おじさん | 0
+  ja! Short: ojisan is uncle, ojiisan is grandfather. | Curto: ojisan é tio, ojiisan é avô.
+  fr l'oncle | m.
+
+uncle-mother | uncle (mother's brother) | tio (irmão da mãe)
+  la avunculus, avunculī | m.
+  la! The source of oncle and uncle. | A origem de oncle e uncle.
+  no en ja fr
+
+aunt | aunt | tia
+  la amita, amitae | f.
+  la= aunt (father's sister) | tia (irmã do pai)
+  la! The source of aunt and tante. | A origem de aunt e tante.
+  ja おばさん | 0
+  fr la tante | f.
+
+aunt-mother | aunt (mother's sister) | tia (irmã da mãe)
+  la mātertera, māterterae | f.
+  no en ja fr
+
+cousin | cousin | primo, prima
+  la cōnsōbrīnus, cōnsōbrīnī | m.
+  la! A girl cousin is cōnsōbrīna. | A prima é cōnsōbrīna.
+  en! Serve para primo e prima.
+  ja いとこ | 2
+  fr le cousin, la cousine | m. f.
+
+nephew | nephew | sobrinho
+  no la
+  ja {甥:おい} | 0
+  fr le neveu | m.
+
+niece | niece | sobrinha
+  no la
+  ja {姪:めい} | 1
+  fr la nièce | f.
+
+lesson Couples and friends | Casais e amigos
+
+husband | husband | marido
+  la marītus, marītī | m.
+  la~ vir, coniūnx
+  ja {夫:おっと} | 0
+  ja! Yours. Someone else's: ご主人 (goshujin). | O seu. O de outra pessoa: ご主人 (goshujin).
+  fr le mari | m.
+
+wife | wife | esposa | big-diamond-ring
+  la uxor, uxōris | f.
+  la~ coniūnx
+  en wife, wives
+  ja {妻:つま} | 1
+  ja! Yours. Someone else's: 奥さん (okusan). | A sua. A de outra pessoa: 奥さん (okusan).
+  fr l'épouse | f.
+  fr~ la femme
+  fr! Day to day, ma femme: the same word as "woman". | No dia a dia, ma femme: a mesma palavra de "mulher".
+
+boyfriend | boyfriend | namorado
+  no la
+  ja {彼氏:かれし} | 1
+  fr le petit ami | m.
+  fr~ le copain
+  fr! In speech, mon copain. | Na fala, mon copain.
+
+girlfriend | girlfriend | namorada
+  no la
+  ja {彼女:かのじょ} | 1
+  fr la petite amie | f.
+  fr~ la copine
+
+friend | friend | amigo, amiga | three-friends
+  la amīcus, amīcī | m.
+  la! A woman friend is amīca. | A amiga é amīca.
+  la~ amīca
+  ja {友達:ともだち} | 0
+  fr l'ami, l'amie | m. f.
+  fr~ le copain, la copine
+
+neighbor | neighbor | vizinho, vizinha
+  la vīcīnus, vīcīnī | m.
+  la! From vīcus, street or village. | De vīcus, rua ou aldeia.
+  en~ neighbour
+  ja {隣:となり} の {人:ひと} | -
+  ja! "The person next door". | "A pessoa do lado".
+  fr le voisin, la voisine | m. f.
+
+lesson People | Pessoas
+
+man | man | homem
+  la vir, virī | m.
+  la! Vir is the male; homō is the human being. | Vir é o macho; homō é o ser humano.
+  en man, men
+  en! Plural irregular: one man, two men.
+  ja {男:おとこ} の {人:ひと} | -
+  ja! Otoko alone sounds blunt, like "male". | Otoko sozinho soa seco, como "macho".
+  fr l'homme | m.
+
+woman | woman | mulher
+  la fēmina, fēminae | f.
+  la~ mulier
+  en woman, women
+  en! O plural women se fala "uímen".
+  ja {女:おんな} の {人:ひと} | -
+  fr la femme | f.
+  fr! Say "fam". | Fala-se "fam".
+
+boy | boy | menino
+  la puer, puerī | m.
+  ja {男:おとこ} の {子:こ} | 3
+  fr le garçon | m.
+
+girl | girl | menina
+  la puella, puellae | f.
+  ja {女:おんな} の {子:こ} | 3
+  fr la petite fille | f.
+  fr~ la fille
+
+person | person | pessoa | person
+  la homō, hominis | m.
+  la! Homo sapiens: the wise human. | Homo sapiens: o humano sábio.
+  en person, people
+  en! Plural irregular: one person, two people.
+  ja {人:ひと} | 0
+  ja! In nationalities it is read jin: ブラジル人. | Em nacionalidades lê-se jin: ブラジル人.
+  fr la personne | f.
+  fr! Always feminine, even for a man. | Sempre feminino, até para um homem.
+
+say brother | My brother is older than me. | Meu irmão é mais velho que eu.
+  la Frāter meus maior nātū est quam ego.
+  ja {兄:あに} は {私:わたし} より {年上:としうえ} です。
+  ja+ older-brother
+  fr Mon frère est plus âgé que moi.
+
+say sister | I have two sisters. | Eu tenho duas irmãs.
+  la Duās sorōrēs habeō.
+  ja {私:わたし} に は {姉:あね} と {妹:いもうと} が います。
+  ja= I have an older sister and a younger sister. | Tenho uma irmã mais velha e uma mais nova.
+  ja+ older-sister younger-sister
+  fr J'ai deux sœurs.
+
+say mother daughter | The mother loves her daughter. | A mãe ama a filha.
+  la Māter fīliam amat.
+  ja お{母:かあ}さん は {娘:むすめ} を {愛:あい}して います。
+  fr La mère aime sa fille.
+
+say friend | This is my friend. | Este é meu amigo.
+  la Hic est amīcus meus.
+  ja こちら は {私:わたし} の {友達:ともだち} です。
+  fr Voici mon ami.
+
+say grandfather | My grandfather is eighty years old. | Meu avô tem oitenta anos.
+  la Avus meus octōgintā annōs nātus est.
+  ja {祖父:そふ} は {八十歳:はちじゅっさい} です。
+  fr Mon grand-père a quatre-vingts ans.
+
+say family | Where is your family? | Onde está a sua família?
+  la Ubi est familia tua?
+  ja ご{家族:かぞく} は どこ です か。
+  fr Où est ta famille ?
+
+say boy girl | The boy is playing with the girl. | O menino está brincando com a menina.
+  la Puer cum puellā lūdit.
+  ja {男:おとこ} の {子:こ} と {女:おんな} の {子:こ} が {遊:あそ}んで います。
+  fr Le garçon joue avec la fille.
+
+say husband | Her husband is a doctor. | O marido dela é médico.
+  la Marītus eius medicus est.
+  ja {彼女:かのじょ} の ご{主人:しゅじん} は {医者:いしゃ} です。
+  fr Son mari est médecin.
+
+say child baby | The baby is sleeping. | O bebê está dormindo.
+  la Īnfāns dormit.
+  ja {赤:あか}ちゃん が {寝:ね}て います。
+  fr Le bébé dort.
+
+say neighbor | My neighbor has three children. | Meu vizinho tem três filhos.
+  la Vīcīnus meus trēs līberōs habet.
+  ja {隣:となり} の {人:ひと} に は {子供:こども} が {三人:さんにん} います。
+  fr Mon voisin a trois enfants.
+
+guide la | Two uncles, two aunts | Dois tios, duas tias
+  en Latin names each side of the family: patruus and amita are the father's brother and sister, avunculus and mātertera the mother's. The mother's brother is the one who gave us "uncle".
+  pt O latim dá nome a cada lado da família: patruus e amita são irmão e irmã do pai, avunculus e mātertera os da mãe. Foi o irmão da mãe que deu "uncle" e "oncle".
+guide la | Whose? | De quem?
+  en The owner goes into the genitive: fīlia mātris, the mother's daughter; amīcus frātris, my brother's friend.
+  pt O dono vai para o genitivo: fīlia mātris, a filha da mãe; amīcus frātris, o amigo do irmão.
+
+guide en | 's for the owner | 's para o dono
+  pt O dono vem antes, com 's: my mother's house, a casa da minha mãe; my brother's friend, o amigo do meu irmão.
+guide en | A doctor, a teacher | A doctor, a teacher
+  pt Profissão leva artigo em inglês: he is a doctor.
+
+guide ja | My family, your family | Minha família, sua família
+  en There are two sets of words. Plain for your own when talking to others: 母, 父, 兄, 姉. With お and さん for other people's, and for calling your own at home: お母さん, お父さん, お兄さん, お姉さん.
+  pt Há dois jogos de palavras. Simples para os seus, ao falar com outros: 母, 父, 兄, 姉. Com お e さん para os dos outros, e para chamar os seus em casa: お母さん, お父さん, お兄さん, お姉さん.
+guide ja | Always older or younger | Sempre mais velho ou mais novo
+  en Japanese has no plain "brother": it is 兄 if he is older and 弟 if he is younger. Age comes first, in the family as in the dojo.
+  pt O japonês não tem um "irmão" simples: é 兄 se for mais velho e 弟 se for mais novo. A idade vem antes, na família como no dojô.
+guide ja | Counting people | Contar pessoas
+  en 一人 (hitori), 二人 (futari), then number plus 人 (nin): 三人, 四人 (yonin).
+  pt 一人 (hitori), 二人 (futari), depois número mais 人 (nin): 三人, 四人 (yonin).
+
+guide fr | Grand and petit | Grand e petit
+  en Two adjectives build half the family: grand-père, grand-mère, petit-fils, petite-fille, grand frère, petite sœur.
+  pt Dois adjetivos montam metade da família: grand-père, grand-mère, petit-fils, petite-fille, grand frère, petite sœur.
+guide fr | No article for jobs | Profissão sem artigo
+  en Il est médecin, elle est professeur: no un or une after être.
+  pt Il est médecin, elle est professeur: sem un nem une depois de être.

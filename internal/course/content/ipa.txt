@@ -1,0 +1,1337 @@
+en.actions.come kʌm
+en.actions.cook kʊk
+en.actions.do duː
+en.actions.drink drɪŋk
+en.actions.eat iːt
+en.actions.fight faɪt
+en.actions.get-up ˌɡɛt ˈʌp
+en.actions.go ɡoʊ
+en.actions.have-fun ˌhæv ˈfʌn
+en.actions.learn lɜːrn
+en.actions.listen ˈlɪsən
+en.actions.love lʌv
+en.actions.play pleɪ
+en.actions.read riːd
+en.actions.rest rɛst
+en.actions.run rʌn
+en.actions.see siː
+en.actions.sit ˌsɪt ˈdaʊn
+en.actions.sleep sliːp
+en.actions.speak spiːk
+en.actions.study ˈstʌdi
+en.actions.teach tiːtʃ
+en.actions.think θɪŋk
+en.actions.train treɪn
+en.actions.wake-up ˌweɪk ˈʌp
+en.actions.walk wɔːk
+en.actions.want wɑːnt
+en.actions.work wɜːrk
+en.actions.write raɪt
+en.body.arm ɑːrm
+en.body.back bæk
+en.body.belly ˈbɛli
+en.body.blood blʌd
+en.body.bone boʊn
+en.body.chest tʃɛst
+en.body.ear ɪr
+en.body.elbow ˈɛlboʊ
+en.body.eye aɪ
+en.body.face feɪs
+en.body.finger ˈfɪŋɡər
+en.body.foot fʊt
+en.body.hair hɛr
+en.body.hand hænd
+en.body.head hɛd
+en.body.heart hɑːrt
+en.body.knee niː
+en.body.leg lɛɡ
+en.body.mouth maʊθ
+en.body.neck nɛk
+en.body.nose noʊz
+en.body.shoulder ˈʃoʊldər
+en.body.skin skɪn
+en.body.tongue tʌŋ
+en.body.tooth tuːθ
+en.colors.black blæk
+en.colors.blue bluː
+en.colors.brown braʊn
+en.colors.color ˈkʌlər
+en.colors.dark dɑːrk
+en.colors.golden ɡoʊld
+en.colors.gray ɡreɪ
+en.colors.green ɡriːn
+en.colors.light laɪt
+en.colors.orange ˈɔːrɪndʒ
+en.colors.pink pɪŋk
+en.colors.purple ˈpɜːrpəl
+en.colors.red rɛd
+en.colors.silver ˈsɪlvər
+en.colors.white waɪt
+en.colors.yellow ˈjɛloʊ
+en.family.aunt ænt
+en.family.baby ˈbeɪbi
+en.family.boy bɔɪ
+en.family.boyfriend ˈbɔɪfrɛnd
+en.family.brother ˈbrʌðər
+en.family.child tʃaɪld
+en.family.cousin ˈkʌzən
+en.family.daughter ˈdɔːtər
+en.family.family ˈfæməli
+en.family.father ˈfɑːðər
+en.family.friend frɛnd
+en.family.girl ɡɜːrl
+en.family.girlfriend ˈɡɜːrlfrɛnd
+en.family.granddaughter ˈɡrændɔːtər
+en.family.grandfather ˈɡrænfɑːðər
+en.family.grandmother ˈɡrænmʌðər
+en.family.grandson ˈɡrænsʌn
+en.family.husband ˈhʌzbənd
+en.family.man mæn
+en.family.mother ˈmʌðər
+en.family.neighbor ˈneɪbər
+en.family.nephew ˈnɛfju
+en.family.niece niːs
+en.family.older-brother ˌoʊldər ˈbrʌðər
+en.family.older-sister ˌoʊldər ˈsɪstər
+en.family.parents ˈpɛrənts
+en.family.person ˈpɜːrsən
+en.family.sister ˈsɪstər
+en.family.son sʌn
+en.family.uncle ˈʌŋkəl
+en.family.wife waɪf
+en.family.woman ˈwʊmən
+en.family.younger-brother ˌjʌŋɡər ˈbrʌðər
+en.family.younger-sister ˌjʌŋɡər ˈsɪstər
+en.food.apple ˈæpəl
+en.food.beef biːf
+en.food.beer bɪr
+en.food.bread brɛd
+en.food.breakfast ˈbrɛkfəst
+en.food.butter ˈbʌtər
+en.food.cheese tʃiːz
+en.food.chicken ˈtʃɪkən
+en.food.coffee ˈkɔːfi
+en.food.delicious dɪˈlɪʃəs
+en.food.dinner ˈdɪnər
+en.food.egg ɛɡ
+en.food.fish fɪʃ
+en.food.food fuːd
+en.food.fruit fruːt
+en.food.honey ˈhʌni
+en.food.hungry aɪm ˈhʌŋɡri
+en.food.juice dʒuːs
+en.food.lunch lʌntʃ
+en.food.meat miːt
+en.food.milk mɪlk
+en.food.oil ɔɪl
+en.food.pork pɔːrk
+en.food.potato pəˈteɪtoʊ
+en.food.rice raɪs
+en.food.salt sɔːlt
+en.food.soup suːp
+en.food.sugar ˈʃʊɡər
+en.food.tea tiː
+en.food.thirsty aɪm ˈθɜːrsti
+en.food.tomato təˈmeɪtoʊ
+en.food.vegetable ˈvɛdʒtəbəl
+en.food.water ˈwɔːtər
+en.food.wine waɪn
+en.greetings.and-you ənd ˈjuː
+en.greetings.congratulations kənˌɡrætʃəˈleɪʃənz
+en.greetings.excuse-me ɪkˈskjuːz mi
+en.greetings.good-afternoon ˌɡʊd ˌæftərˈnuːn
+en.greetings.good-evening ˌɡʊd ˈiːvnɪŋ
+en.greetings.good-luck ˌɡʊd ˈlʌk
+en.greetings.good-morning ˌɡʊd ˈmɔːrnɪŋ
+en.greetings.good-night ˌɡʊd ˈnaɪt
+en.greetings.goodbye ˌɡʊdˈbaɪ
+en.greetings.hello həˈloʊ
+en.greetings.hi haɪ
+en.greetings.how-are-you ˌhaʊ ˈɑːr ju
+en.greetings.i-am-fine aɪm ˈfaɪn
+en.greetings.i-do-not-understand aɪ ˌdoʊnt ˌʌndərˈstænd
+en.greetings.my-name-is maɪ ˈneɪm ɪz
+en.greetings.nice-to-meet-you ˌnaɪs tə ˈmiːt ju
+en.greetings.no noʊ
+en.greetings.please pliːz
+en.greetings.see-you-later ˌsiː ju ˈleɪtər
+en.greetings.see-you-tomorrow ˌsiː ju təˈmɑːroʊ
+en.greetings.sorry aɪm ˈsɑːri
+en.greetings.thank-you ˈθæŋk juː
+en.greetings.thank-you-very-much ˌθæŋk ju ˌvɛri ˈmʌtʃ
+en.greetings.welcome ˈwɛlkəm
+en.greetings.what-is-your-name ˌwʌts jʊr ˈneɪm
+en.greetings.yes jɛs
+en.greetings.you-are-welcome jʊr ˈwɛlkəm
+en.money.bank bæŋk
+en.money.bill bɪl
+en.money.buy baɪ
+en.money.card kɑːrd
+en.money.change tʃeɪndʒ
+en.money.cheap tʃiːp
+en.money.coin kɔɪn
+en.money.cost kɔːst
+en.money.customer ˈkʌstəmər
+en.money.debt dɛt
+en.money.discount ˈdɪskaʊnt
+en.money.expensive ɪkˈspɛnsɪv
+en.money.free friː
+en.money.gift ɡɪft
+en.money.how-much ˌhaʊ ˈmʌtʃ ɪz ɪt
+en.money.market ˈmɑːrkɪt
+en.money.money ˈmʌni
+en.money.pay peɪ
+en.money.poor pʊr
+en.money.price praɪs
+en.money.receipt rɪˈsiːt
+en.money.rich rɪtʃ
+en.money.save seɪv
+en.money.sell sɛl
+en.money.seller ˈsɛlər
+en.money.shop stɔːr
+en.money.spend spɛnd
+en.money.wallet ˈwɑːlɪt
+en.numbers.angle ˈæŋɡəl
+en.numbers.circle ˈsɜːrkəl
+en.numbers.count kaʊnt
+en.numbers.divided-by dɪˈvaɪdɪd baɪ
+en.numbers.double ˈdʌbəl
+en.numbers.equals ˈiːkwəlz
+en.numbers.even ˈiːvən
+en.numbers.first fɜːrst
+en.numbers.greater-than ˈɡreɪtər ðən
+en.numbers.half hæf
+en.numbers.less-than ˈlɛs ðən
+en.numbers.line laɪn
+en.numbers.minus ˈmaɪnəs
+en.numbers.n0 ˈzɪroʊ
+en.numbers.n1 wʌn
+en.numbers.n10 tɛn
+en.numbers.n100 wʌn ˈhʌndrəd
+en.numbers.n1000 wʌn ˈθaʊzənd
+en.numbers.n10000 tɛn ˈθaʊzənd
+en.numbers.n1000000 wʌn ˈmɪljən
+en.numbers.n11 ɪˈlɛvən
+en.numbers.n12 twɛlv
+en.numbers.n13 ˌθɜːrˈtiːn
+en.numbers.n14 ˌfɔːrˈtiːn
+en.numbers.n15 ˌfɪfˈtiːn
+en.numbers.n16 ˌsɪksˈtiːn
+en.numbers.n17 ˌsɛvənˈtiːn
+en.numbers.n18 ˌeɪˈtiːn
+en.numbers.n19 ˌnaɪnˈtiːn
+en.numbers.n2 tuː
+en.numbers.n20 ˈtwɛnti
+en.numbers.n3 θriː
+en.numbers.n30 ˈθɜːrti
+en.numbers.n4 fɔːr
+en.numbers.n40 ˈfɔːrti
+en.numbers.n5 faɪv
+en.numbers.n50 ˈfɪfti
+en.numbers.n6 sɪks
+en.numbers.n60 ˈsɪksti
+en.numbers.n7 ˈsɛvən
+en.numbers.n70 ˈsɛvənti
+en.numbers.n8 eɪt
+en.numbers.n80 ˈeɪti
+en.numbers.n9 naɪn
+en.numbers.n90 ˈnaɪnti
+en.numbers.number ˈnʌmbər
+en.numbers.odd ɑːd
+en.numbers.percent pərˈsɛnt
+en.numbers.plus plʌs
+en.numbers.quarter ə ˈkwɔːrtər
+en.numbers.second ˈsɛkənd
+en.numbers.square skwɛr
+en.numbers.sum sʌm
+en.numbers.third θɜːrd
+en.numbers.times taɪmz
+en.numbers.triangle ˈtraɪæŋɡəl
+en.pronouns.everyone ˈɛvriwʌn
+en.pronouns.he hiː
+en.pronouns.her hɜːr
+en.pronouns.his hɪz
+en.pronouns.i aɪ
+en.pronouns.it ɪt
+en.pronouns.madam mæm
+en.pronouns.mr ˈmɪstər
+en.pronouns.mrs ˈmɪsɪz
+en.pronouns.ms mɪz
+en.pronouns.my maɪ
+en.pronouns.nobody ˈnoʊbədi
+en.pronouns.our ˈaʊər
+en.pronouns.she ʃiː
+en.pronouns.sir sɜːr
+en.pronouns.someone ˈsʌmwʌn
+en.pronouns.that ðæt
+en.pronouns.their ðɛr
+en.pronouns.they ðeɪ
+en.pronouns.this ðɪs
+en.pronouns.we wiː
+en.pronouns.what wʌt
+en.pronouns.who huː
+en.pronouns.you juː
+en.pronouns.you-all juː
+en.pronouns.your jʊr
+en.time.april ˈeɪprəl
+en.time.august ˈɔːɡəst
+en.time.day deɪ
+en.time.december dɪˈsɛmbər
+en.time.every-day ˌɛvri ˈdeɪ
+en.time.every-year ˌɛvri ˈjɪr
+en.time.february ˈfɛbruˌɛri
+en.time.friday ˈfraɪdeɪ
+en.time.january ˈdʒænjuˌɛri
+en.time.july dʒʊˈlaɪ
+en.time.june dʒuːn
+en.time.last-month læst ˈmʌnθ
+en.time.last-week læst ˈwiːk
+en.time.last-year læst ˈjɪr
+en.time.march mɑːrtʃ
+en.time.may meɪ
+en.time.monday ˈmʌndeɪ
+en.time.month mʌnθ
+en.time.morning ˈmɔːrnɪŋ
+en.time.next-month nɛkst ˈmʌnθ
+en.time.next-week nɛkst ˈwiːk
+en.time.next-year nɛkst ˈjɪr
+en.time.night naɪt
+en.time.november noʊˈvɛmbər
+en.time.now naʊ
+en.time.october ɑːkˈtoʊbər
+en.time.saturday ˈsætərdeɪ
+en.time.september sɛpˈtɛmbər
+en.time.sunday ˈsʌndeɪ
+en.time.this-month ðɪs ˈmʌnθ
+en.time.this-week ðɪs ˈwiːk
+en.time.this-year ðɪs ˈjɪr
+en.time.thursday ˈθɜːrzdeɪ
+en.time.today təˈdeɪ
+en.time.tomorrow təˈmɑːroʊ
+en.time.tuesday ˈtuːzdeɪ
+en.time.wednesday ˈwɛnzdeɪ
+en.time.week wiːk
+en.time.year jɪr
+en.time.yesterday ˈjɛstərdeɪ
+en.weapons.armor ˈɑːrmər
+en.weapons.arrow ˈæroʊ
+en.weapons.axe æks
+en.weapons.blade bleɪd
+en.weapons.bomb bɑːm
+en.weapons.bow boʊ
+en.weapons.bullet ˈbʊlɪt
+en.weapons.cannon ˈkænən
+en.weapons.club klʌb
+en.weapons.crossbow ˈkrɔːsboʊ
+en.weapons.dagger ˈdæɡər
+en.weapons.firearm ɡʌn
+en.weapons.grenade ɡrəˈneɪd
+en.weapons.gunpowder ˈɡʌnpaʊdər
+en.weapons.helmet ˈhɛlmɪt
+en.weapons.katana kəˈtɑːnə
+en.weapons.knife naɪf
+en.weapons.machine-gun məˈʃiːn ɡʌn
+en.weapons.pistol ˈpɪstəl
+en.weapons.revolver rɪˈvɑːlvər
+en.weapons.rifle ˈraɪfəl
+en.weapons.shield ʃiːld
+en.weapons.shotgun ˈʃɑːtɡʌn
+en.weapons.sling slɪŋ
+en.weapons.spear spɪr
+en.weapons.sword sɔːrd
+en.weapons.weapon ˈwɛpən
+en.weapons.whip wɪp
+fr.actions.come vəniʁ
+fr.actions.cook kɥizine
+fr.actions.do fɛʁ
+fr.actions.drink bwaʁ
+fr.actions.eat mɑ̃ʒe
+fr.actions.fight sə batʁ
+fr.actions.get-up sə ləve
+fr.actions.go ale
+fr.actions.have-fun samyze
+fr.actions.learn apʁɑ̃dʁ
+fr.actions.listen ekute
+fr.actions.love ɛme
+fr.actions.play ʒwe
+fr.actions.read liʁ
+fr.actions.rest sə ʁəpoze
+fr.actions.run kuʁiʁ
+fr.actions.see vwaʁ
+fr.actions.sit saswaʁ
+fr.actions.sleep dɔʁmiʁ
+fr.actions.speak paʁle
+fr.actions.study etydje
+fr.actions.teach ɑ̃sɛɲe
+fr.actions.think pɑ̃se
+fr.actions.train sɑ̃tʁɛne
+fr.actions.wake-up sə ʁevɛje
+fr.actions.walk maʁʃe
+fr.actions.want vulwaʁ
+fr.actions.work tʁavaje
+fr.actions.write ekʁiʁ
+fr.body.arm lə bʁa
+fr.body.back lə do
+fr.body.belly lə vɑ̃tʁ
+fr.body.blood lə sɑ̃
+fr.body.bone lɔs
+fr.body.chest la pwatʁin
+fr.body.ear lɔʁɛj
+fr.body.elbow lə kud
+fr.body.eye lœj
+fr.body.face lə vizaʒ
+fr.body.finger lə dwa
+fr.body.foot lə pje
+fr.body.hair le ʃəvø
+fr.body.hand la mɛ̃
+fr.body.head la tɛt
+fr.body.heart lə kœʁ
+fr.body.knee lə ʒənu
+fr.body.leg la ʒɑ̃b
+fr.body.mouth la buʃ
+fr.body.neck lə ku
+fr.body.nose lə ne
+fr.body.shoulder lepol
+fr.body.skin la po
+fr.body.tongue la lɑ̃ɡ
+fr.body.tooth la dɑ̃
+fr.colors.black nwaʁ
+fr.colors.blue blø
+fr.colors.brown maʁɔ̃
+fr.colors.color la kulœʁ
+fr.colors.dark fɔ̃se
+fr.colors.golden dɔʁe
+fr.colors.gray ɡʁi, ɡʁiz
+fr.colors.green vɛʁ, vɛʁt
+fr.colors.light klɛʁ
+fr.colors.orange ɔʁɑ̃ʒ
+fr.colors.pink ʁoz
+fr.colors.purple vjɔlɛ, vjɔlɛt
+fr.colors.red ʁuʒ
+fr.colors.silver aʁʒɑ̃te
+fr.colors.white blɑ̃, blɑ̃ʃ
+fr.colors.yellow ʒon
+fr.family.aunt la tɑ̃t
+fr.family.baby lə bebe
+fr.family.boy lə ɡaʁsɔ̃
+fr.family.boyfriend lə pətit ami
+fr.family.brother lə fʁɛʁ
+fr.family.child lɑ̃fɑ̃
+fr.family.cousin lə kuzɛ̃, la kuzin
+fr.family.daughter la fij
+fr.family.family la famij
+fr.family.father lə pɛʁ
+fr.family.friend lami
+fr.family.girl la pətit fij
+fr.family.girlfriend la pətit ami
+fr.family.granddaughter la pətit fij
+fr.family.grandfather lə ɡʁɑ̃ pɛʁ
+fr.family.grandmother la ɡʁɑ̃ mɛʁ
+fr.family.grandson lə pəti fis
+fr.family.husband lə maʁi
+fr.family.man lɔm
+fr.family.mother la mɛʁ
+fr.family.neighbor lə vwazɛ̃, la vwazin
+fr.family.nephew lə nəvø
+fr.family.niece la njɛs
+fr.family.older-brother lə ɡʁɑ̃ fʁɛʁ
+fr.family.older-sister la ɡʁɑ̃d sœʁ
+fr.family.parents le paʁɑ̃
+fr.family.person la pɛʁsɔn
+fr.family.sister la sœʁ
+fr.family.son lə fis
+fr.family.uncle lɔ̃kl
+fr.family.wife lepuz
+fr.family.woman la fam
+fr.family.younger-brother lə pəti fʁɛʁ
+fr.family.younger-sister la pətit sœʁ
+fr.food.apple la pɔm
+fr.food.beef lə bœf
+fr.food.beer la bjɛʁ
+fr.food.bread lə pɛ̃
+fr.food.breakfast lə pəti deʒœne
+fr.food.butter lə bœʁ
+fr.food.cheese lə fʁɔmaʒ
+fr.food.chicken lə pulɛ
+fr.food.coffee lə kafe
+fr.food.delicious delisjø, delisjøz
+fr.food.dinner lə dine
+fr.food.egg lœf
+fr.food.fish lə pwasɔ̃
+fr.food.food la nuʁityʁ
+fr.food.fruit lə fʁɥi
+fr.food.honey lə mjɛl
+fr.food.hungry ʒɛ fɛ̃
+fr.food.juice lə ʒy
+fr.food.lunch lə deʒœne
+fr.food.meat la vjɑ̃d
+fr.food.milk lə lɛ
+fr.food.oil lɥil
+fr.food.pork lə pɔʁ
+fr.food.potato la pɔm də tɛʁ
+fr.food.rice lə ʁi
+fr.food.salt lə sɛl
+fr.food.soup la sup
+fr.food.sugar lə sykʁ
+fr.food.tea lə te
+fr.food.thirsty ʒɛ swaf
+fr.food.tomato la tɔmat
+fr.food.vegetable lə leɡym
+fr.food.water lo
+fr.food.wine lə vɛ̃
+fr.greetings.and-you e vu
+fr.greetings.congratulations felisitasjɔ̃
+fr.greetings.excuse-me ɛkskyze mwa
+fr.greetings.good-evening bɔ̃swaʁ
+fr.greetings.good-luck bɔn ʃɑ̃s
+fr.greetings.good-night bɔn nɥi
+fr.greetings.goodbye o ʁəvwaʁ
+fr.greetings.hello bɔ̃ʒuʁ
+fr.greetings.hi saly
+fr.greetings.how-are-you kɔmɑ̃t ale vu
+fr.greetings.i-am-fine ʒə vɛ bjɛ̃
+fr.greetings.i-do-not-understand ʒə nə kɔ̃pʁɑ̃ pa
+fr.greetings.my-name-is ʒə mapɛl
+fr.greetings.nice-to-meet-you ɑ̃ʃɑ̃te
+fr.greetings.no nɔ̃
+fr.greetings.please sil vu plɛ
+fr.greetings.see-you-later a ply taʁ
+fr.greetings.see-you-tomorrow a dəmɛ̃
+fr.greetings.sorry dezɔle
+fr.greetings.thank-you mɛʁsi
+fr.greetings.thank-you-very-much mɛʁsi boku
+fr.greetings.welcome bjɛ̃vny
+fr.greetings.what-is-your-name kɔmɑ̃ vu aple vu
+fr.greetings.yes wi
+fr.greetings.you-are-welcome də ʁjɛ̃
+fr.money.bank la bɑ̃k
+fr.money.bill lə bijɛ
+fr.money.buy aʃte
+fr.money.card la kaʁt
+fr.money.change la mɔnɛ
+fr.money.cheap bɔ̃ maʁʃe
+fr.money.coin la pjɛs
+fr.money.cost kute
+fr.money.customer lə klijɑ̃, la klijɑ̃t
+fr.money.debt la dɛt
+fr.money.discount la ʁedyksjɔ̃
+fr.money.expensive ʃɛʁ
+fr.money.free ɡʁatɥi, ɡʁatɥit
+fr.money.gift lə kado
+fr.money.how-much sɛ kɔ̃bjɛ̃
+fr.money.market lə maʁʃe
+fr.money.money laʁʒɑ̃
+fr.money.pay pɛje
+fr.money.poor povʁ
+fr.money.price lə pʁi
+fr.money.receipt lə ʁəsy
+fr.money.rich ʁiʃ
+fr.money.save ekɔnɔmize
+fr.money.sell vɑ̃dʁ
+fr.money.seller lə vɑ̃dœʁ, la vɑ̃døz
+fr.money.shop lə maɡazɛ̃
+fr.money.spend depɑ̃se
+fr.money.wallet lə pɔʁtəfœj
+fr.numbers.angle lɑ̃ɡl
+fr.numbers.circle lə sɛʁkl
+fr.numbers.count kɔ̃te
+fr.numbers.divided-by divize paʁ
+fr.numbers.double lə dubl
+fr.numbers.equals eɡal
+fr.numbers.even pɛʁ
+fr.numbers.first pʁəmje, pʁəmjɛʁ
+fr.numbers.greater-than ply ɡʁɑ̃ kə
+fr.numbers.half la mwatje
+fr.numbers.less-than ply pəti kə
+fr.numbers.line la liɲ
+fr.numbers.minus mwɛ̃
+fr.numbers.n0 zeʁo
+fr.numbers.n1 œ̃, yn
+fr.numbers.n10 dis
+fr.numbers.n100 sɑ̃
+fr.numbers.n1000 mil
+fr.numbers.n10000 di mil
+fr.numbers.n1000000 œ̃ miljɔ̃
+fr.numbers.n11 ɔ̃z
+fr.numbers.n12 duz
+fr.numbers.n13 tʁɛz
+fr.numbers.n14 katɔʁz
+fr.numbers.n15 kɛ̃z
+fr.numbers.n16 sɛz
+fr.numbers.n17 disɛt
+fr.numbers.n18 dizɥit
+fr.numbers.n19 diznœf
+fr.numbers.n2 dø
+fr.numbers.n20 vɛ̃
+fr.numbers.n3 tʁwa
+fr.numbers.n30 tʁɑ̃t
+fr.numbers.n4 katʁ
+fr.numbers.n40 kaʁɑ̃t
+fr.numbers.n5 sɛ̃k
+fr.numbers.n50 sɛ̃kɑ̃t
+fr.numbers.n6 sis
+fr.numbers.n60 swasɑ̃t
+fr.numbers.n7 sɛt
+fr.numbers.n70 swasɑ̃tdis
+fr.numbers.n8 ɥit
+fr.numbers.n80 katʁəvɛ̃
+fr.numbers.n9 nœf
+fr.numbers.n90 katʁəvɛ̃dis
+fr.numbers.number lə nɔ̃bʁ
+fr.numbers.odd ɛ̃pɛʁ
+fr.numbers.percent puʁ sɑ̃
+fr.numbers.plus plys
+fr.numbers.quarter œ̃ kaʁ
+fr.numbers.second døzjɛm
+fr.numbers.square lə kaʁe
+fr.numbers.sum la sɔm
+fr.numbers.third tʁwazjɛm
+fr.numbers.times fwa
+fr.numbers.triangle lə tʁijɑ̃ɡl
+fr.pronouns.everyone tu lə mɔ̃d
+fr.pronouns.he il
+fr.pronouns.his sɔ̃, sa, se
+fr.pronouns.i ʒə
+fr.pronouns.madam madam
+fr.pronouns.mademoiselle madmwazɛl
+fr.pronouns.my mɔ̃, ma, me
+fr.pronouns.nobody pɛʁsɔn
+fr.pronouns.on ɔ̃
+fr.pronouns.our nɔtʁ, no
+fr.pronouns.she ɛl
+fr.pronouns.sir məsjø
+fr.pronouns.someone kɛlkœ̃
+fr.pronouns.that sa
+fr.pronouns.their lœʁ
+fr.pronouns.they il
+fr.pronouns.they-women ɛl
+fr.pronouns.this sə, sɛt, se
+fr.pronouns.we nu
+fr.pronouns.what kwa
+fr.pronouns.who ki
+fr.pronouns.you ty
+fr.pronouns.you-all vu
+fr.pronouns.your tɔ̃, ta, te
+fr.pronouns.your-all vɔtʁ, vo
+fr.time.april avʁil
+fr.time.august ut
+fr.time.day lə ʒuʁ
+fr.time.december desɑ̃bʁ
+fr.time.every-day tu le ʒuʁ
+fr.time.every-year tu lez ɑ̃
+fr.time.february fevʁije
+fr.time.friday vɑ̃dʁədi
+fr.time.january ʒɑ̃vje
+fr.time.july ʒɥijɛ
+fr.time.june ʒɥɛ̃
+fr.time.last-month lə mwa dɛʁnje
+fr.time.last-week la smɛn dɛʁnjɛʁ
+fr.time.last-year lane dɛʁnjɛʁ
+fr.time.march maʁs
+fr.time.may mɛ
+fr.time.monday lœ̃di
+fr.time.month lə mwa
+fr.time.morning lə matɛ̃
+fr.time.next-month lə mwa pʁɔʃɛ̃
+fr.time.next-week la smɛn pʁɔʃɛn
+fr.time.next-year lane pʁɔʃɛn
+fr.time.night la nɥi
+fr.time.november nɔvɑ̃bʁ
+fr.time.now mɛ̃tnɑ̃
+fr.time.october ɔktɔbʁ
+fr.time.saturday samdi
+fr.time.september sɛptɑ̃bʁ
+fr.time.sunday dimɑ̃ʃ
+fr.time.this-month sə mwa si
+fr.time.this-week sɛt smɛn
+fr.time.this-year sɛt ane
+fr.time.thursday ʒødi
+fr.time.today oʒuʁdɥi
+fr.time.tomorrow dəmɛ̃
+fr.time.tuesday maʁdi
+fr.time.wednesday mɛʁkʁədi
+fr.time.week la smɛn
+fr.time.year lane
+fr.time.yesterday ijɛʁ
+fr.weapons.armor laʁmyʁ
+fr.weapons.arrow la flɛʃ
+fr.weapons.axe la aʃ
+fr.weapons.blade la lam
+fr.weapons.bomb la bɔ̃b
+fr.weapons.bow laʁk
+fr.weapons.bullet la bal
+fr.weapons.cannon lə kanɔ̃
+fr.weapons.club la masy
+fr.weapons.crossbow laʁbalɛt
+fr.weapons.dagger lə pwaɲaʁ
+fr.weapons.firearm laʁm a fø
+fr.weapons.grenade la ɡʁənad
+fr.weapons.gunpowder la pudʁ
+fr.weapons.helmet lə kask
+fr.weapons.katana lə katana
+fr.weapons.knife lə kuto
+fr.weapons.machine-gun la mitʁajøz
+fr.weapons.pistol lə pistɔlɛ
+fr.weapons.revolver lə ʁevɔlvɛʁ
+fr.weapons.rifle lə fyzi
+fr.weapons.shield lə buklije
+fr.weapons.shotgun lə fyzi də ʃas
+fr.weapons.sling la fʁɔ̃d
+fr.weapons.spear la lɑ̃s
+fr.weapons.sword lepe
+fr.weapons.weapon laʁm
+fr.weapons.whip lə fwɛ
+la.actions.come ˈwɛnɪoː
+la.actions.come+church ˈvɛniɔ
+la.actions.cook ˈkɔkwoː
+la.actions.cook+church ˈkɔkwɔ
+la.actions.do ˈfakɪoː
+la.actions.do+church ˈfatʃiɔ
+la.actions.drink ˈbɪboː
+la.actions.drink+church ˈbibɔ
+la.actions.eat ˈɛdoː
+la.actions.eat+church ˈɛdɔ
+la.actions.fight ˈpʊŋnoː
+la.actions.fight+church ˈpuɲɔ
+la.actions.get-up ˈsʊrɡoː
+la.actions.get-up+church ˈsurɡɔ
+la.actions.go ˈɛoː
+la.actions.go+church ˈɛɔ
+la.actions.have-fun meː ɔˈblɛktoː
+la.actions.have-fun+church mɛ ɔˈblɛktɔ
+la.actions.learn ˈdɪskoː
+la.actions.learn+church ˈdiskɔ
+la.actions.listen ˈaʊdɪoː
+la.actions.listen+church ˈaʊdiɔ
+la.actions.love ˈamoː
+la.actions.love+church ˈamɔ
+la.actions.play ˈluːdoː
+la.actions.play+church ˈludɔ
+la.actions.read ˈlɛɡoː
+la.actions.read+church ˈlɛɡɔ
+la.actions.rest kwɪˈeːskoː
+la.actions.rest+church kwiˈɛskɔ
+la.actions.run ˈkʊrroː
+la.actions.run+church ˈkurːɔ
+la.actions.see ˈwɪdɛoː
+la.actions.see+church ˈvidɛɔ
+la.actions.sit koːnˈsiːdoː
+la.actions.sit+church kɔnˈsidɔ
+la.actions.sleep ˈdɔrmɪoː
+la.actions.sleep+church ˈdɔrmiɔ
+la.actions.speak ˈlɔkwɔr
+la.actions.speak+church ˈlɔkwɔr
+la.actions.study ˈstʊdɛoː
+la.actions.study+church ˈstudɛɔ
+la.actions.teach ˈdɔkɛoː
+la.actions.teach+church ˈdɔtʃɛɔ
+la.actions.think ˈkoːɡɪtoː
+la.actions.think+church ˈkɔdʒitɔ
+la.actions.train ɛˈksɛrkɛoː
+la.actions.train+church ɛkˈsɛrtʃɛɔ
+la.actions.wake-up ɛkspɛrˈɡiːskɔr
+la.actions.wake-up+church ɛkspɛrˈdʒiskɔr
+la.actions.walk ˈambʊloː
+la.actions.walk+church ˈambulɔ
+la.actions.want ˈwɔloː
+la.actions.want+church ˈvɔlɔ
+la.actions.work laˈboːroː
+la.actions.work+church laˈbɔrɔ
+la.actions.write ˈskriːboː
+la.actions.write+church ˈskribɔ
+la.body.arm ˈbrakkʰɪʊm
+la.body.arm+church ˈbrakːium
+la.body.back ˈtɛrɡʊm
+la.body.back+church ˈtɛrɡum
+la.body.belly ˈwɛntɛr
+la.body.belly+church ˈvɛntɛr
+la.body.blood ˈsaŋɡwɪs
+la.body.blood+church ˈsanɡwis
+la.body.bone ɔs
+la.body.bone+church ˈɔs
+la.body.chest ˈpɛktʊs
+la.body.chest+church ˈpɛktus
+la.body.ear ˈaʊrɪs
+la.body.ear+church ˈaʊris
+la.body.elbow ˈkʊbɪtʊm
+la.body.elbow+church ˈkubitum
+la.body.eye ˈɔkʊlʊs
+la.body.eye+church ˈɔkulus
+la.body.face ˈfakɪeːs
+la.body.face+church ˈfatʃiɛs
+la.body.finger ˈdɪɡɪtʊs
+la.body.finger+church ˈdidʒitus
+la.body.foot peːs
+la.body.foot+church ˈpɛs
+la.body.hair kaˈpɪllʊs
+la.body.hair+church kaˈpilːus
+la.body.hand ˈmanʊs
+la.body.hand+church ˈmanus
+la.body.head ˈkapʊt
+la.body.head+church ˈkaput
+la.body.heart kɔr
+la.body.heart+church ˈkɔr
+la.body.knee ˈɡɛnuː
+la.body.knee+church ˈdʒɛnu
+la.body.leg kruːs
+la.body.leg+church ˈkrus
+la.body.mouth oːs
+la.body.mouth+church ˈɔs
+la.body.neck ˈkɔllʊm
+la.body.neck+church ˈkɔlːum
+la.body.nose ˈnaːsʊs
+la.body.nose+church ˈnazus
+la.body.shoulder ˈʊmɛrʊs
+la.body.shoulder+church ˈumɛrus
+la.body.skin ˈkʊtɪs
+la.body.skin+church ˈkutis
+la.body.tongue ˈlɪŋɡwa
+la.body.tongue+church ˈlinɡwa
+la.body.tooth deːns
+la.body.tooth+church ˈdɛns
+la.colors.black ˈnɪɡɛr
+la.colors.black+church ˈnidʒɛr
+la.colors.blue kaɪˈrʊlɛʊs
+la.colors.blue+church tʃɛˈrulɛus
+la.colors.brown ˈfʊskʊs
+la.colors.brown+church ˈfuskus
+la.colors.color ˈkɔlɔr
+la.colors.color+church ˈkɔlɔr
+la.colors.dark ɔpsˈkuːrʊs
+la.colors.dark+church ɔbsˈkurus
+la.colors.golden ˈaʊrɛʊs
+la.colors.golden+church ˈaʊrɛus
+la.colors.gray kɪˈnɛrɛʊs
+la.colors.gray+church tʃiˈnɛrɛus
+la.colors.green ˈwɪrɪdɪs
+la.colors.green+church ˈviridis
+la.colors.light ˈklaːrʊs
+la.colors.light+church ˈklarus
+la.colors.orange ˈluːtɛʊs
+la.colors.orange+church ˈlutɛus
+la.colors.pink ˈrɔsɛʊs
+la.colors.pink+church ˈrɔzɛus
+la.colors.purple pʊrˈpʊrɛʊs
+la.colors.purple+church purˈpurɛus
+la.colors.red ˈrʊbɛr
+la.colors.red+church ˈrubɛr
+la.colors.silver arˈɡɛntɛʊs
+la.colors.silver+church arˈdʒɛntɛus
+la.colors.white ˈalbʊs
+la.colors.white+church ˈalbus
+la.colors.yellow ˈflaːwʊs
+la.colors.yellow+church ˈflavus
+la.family.aunt ˈamɪta
+la.family.aunt+church ˈamita
+la.family.aunt-mother maːˈtɛrtɛra
+la.family.aunt-mother+church maˈtɛrtɛra
+la.family.boy ˈpʊɛr
+la.family.boy+church ˈpuɛr
+la.family.brother ˈfraːtɛr
+la.family.brother+church ˈfratɛr
+la.family.child ˈiːnfaːns
+la.family.child+church ˈinfans
+la.family.cousin koːnsoːˈbriːnʊs
+la.family.cousin+church kɔnsɔˈbrinus
+la.family.daughter ˈfiːlɪa
+la.family.daughter+church ˈfilia
+la.family.family faˈmɪlɪa
+la.family.family+church faˈmilia
+la.family.father ˈpatɛr
+la.family.father+church ˈpatɛr
+la.family.friend aˈmiːkʊs
+la.family.friend+church aˈmikus
+la.family.girl pʊˈɛlla
+la.family.girl+church puˈɛlːa
+la.family.granddaughter ˈnɛptɪs
+la.family.granddaughter+church ˈnɛptis
+la.family.grandfather ˈawʊs
+la.family.grandfather+church ˈavus
+la.family.grandmother ˈawɪa
+la.family.grandmother+church ˈavia
+la.family.grandson ˈnɛpoːs
+la.family.grandson+church ˈnɛpɔs
+la.family.husband maˈriːtʊs
+la.family.husband+church maˈritus
+la.family.man wɪr
+la.family.man+church ˈvir
+la.family.mother ˈmaːtɛr
+la.family.mother+church ˈmatɛr
+la.family.neighbor wiːˈkiːnʊs
+la.family.neighbor+church viˈtʃinus
+la.family.older-brother ˈfraːtɛr ˈmaːjɔr
+la.family.older-brother+church ˈfratɛr ˈmajɔr
+la.family.older-sister ˈsɔrɔr ˈmaːjɔr
+la.family.older-sister+church ˈsɔrɔr ˈmajɔr
+la.family.parents paˈrɛnteːs
+la.family.parents+church paˈrɛntɛs
+la.family.person ˈhɔmoː
+la.family.person+church ˈɔmɔ
+la.family.sister ˈsɔrɔr
+la.family.sister+church ˈsɔrɔr
+la.family.son ˈfiːlɪʊs
+la.family.son+church ˈfilius
+la.family.uncle ˈpatrʊʊs
+la.family.uncle+church ˈpatruus
+la.family.uncle-mother aˈwʊŋkʊlʊs
+la.family.uncle-mother+church aˈvunkulus
+la.family.wife ˈʊksɔr
+la.family.wife+church ˈuksɔr
+la.family.woman ˈfeːmɪna
+la.family.woman+church ˈfɛmina
+la.family.younger-brother ˈfraːtɛr ˈmɪnɔr
+la.family.younger-brother+church ˈfratɛr ˈminɔr
+la.family.younger-sister ˈsɔrɔr ˈmɪnɔr
+la.family.younger-sister+church ˈsɔrɔr ˈminɔr
+la.food.apple ˈmaːlʊm
+la.food.apple+church ˈmalum
+la.food.beef ˈbuːbʊla
+la.food.beef+church ˈbubula
+la.food.beer kɛrˈwiːsɪa
+la.food.beer+church tʃɛrˈvizia
+la.food.bread ˈpaːnɪs
+la.food.bread+church ˈpanis
+la.food.breakfast jɛnˈtaːkʊlʊm
+la.food.breakfast+church jɛnˈtakulum
+la.food.butter buːˈtyːrʊm
+la.food.butter+church buˈtirum
+la.food.cheese ˈkaːsɛʊs
+la.food.cheese+church ˈkazɛus
+la.food.chicken ˈpʊllʊs
+la.food.chicken+church ˈpulːus
+la.food.coffee ˈkaffɛa
+la.food.coffee+church ˈkafːɛa
+la.food.delicious ˈswaːwɪs
+la.food.delicious+church ˈsvavis
+la.food.dinner ˈkeːna
+la.food.dinner+church ˈtʃɛna
+la.food.egg ˈoːwʊm
+la.food.egg+church ˈɔvum
+la.food.fish ˈpɪskɪs
+la.food.fish+church ˈpiʃis
+la.food.food ˈkɪbʊs
+la.food.food+church ˈtʃibus
+la.food.fruit ˈpoːmʊm
+la.food.fruit+church ˈpɔmum
+la.food.honey mɛl
+la.food.honey+church ˈmɛl
+la.food.hungry eːˈsʊrɪoː
+la.food.hungry+church ɛˈzuriɔ
+la.food.juice ˈsuːkʊs
+la.food.juice+church ˈsukus
+la.food.lunch ˈprandɪʊm
+la.food.lunch+church ˈprandium
+la.food.meat ˈkaroː
+la.food.meat+church ˈkarɔ
+la.food.milk lak
+la.food.milk+church ˈlak
+la.food.oil ˈɔlɛʊm
+la.food.oil+church ˈɔlɛum
+la.food.pork pɔrˈkiːna
+la.food.pork+church pɔrˈtʃina
+la.food.rice ɔˈryːza
+la.food.rice+church ɔˈridza
+la.food.salt saːl
+la.food.salt+church ˈsal
+la.food.soup juːs
+la.food.soup+church ˈjus
+la.food.sugar ˈsakkʰarʊm
+la.food.sugar+church ˈsakːarum
+la.food.tea ˈtʰɛa
+la.food.tea+church ˈtɛa
+la.food.thirsty ˈsɪtɪoː
+la.food.thirsty+church ˈsitsiɔ
+la.food.vegetable ˈhɔlʊs
+la.food.vegetable+church ˈɔlus
+la.food.water ˈakwa
+la.food.water+church ˈakwa
+la.food.wine ˈwiːnʊm
+la.food.wine+church ˈvinum
+la.greetings.and-you ɛt tuː
+la.greetings.and-you+church ɛt ˈtu
+la.greetings.congratulations ˈɡraːtʊlɔr ˈtɪbɪ
+la.greetings.congratulations+church ˈɡratulɔr ˈtibi
+la.greetings.excuse-me ɪŋˈnoːskɛ ˈmɪhɪ
+la.greetings.excuse-me+church iˈɲɔʃɛ ˈmiki
+la.greetings.good-luck feːˈliːkɪtɛr
+la.greetings.good-luck+church fɛˈlitʃitɛr
+la.greetings.good-night ˈbɔnam ˈnɔktɛm
+la.greetings.good-night+church ˈbɔnam ˈnɔktɛm
+la.greetings.goodbye ˈwaleː
+la.greetings.goodbye+church ˈvalɛ
+la.greetings.goodbye-all waˈleːtɛ
+la.greetings.goodbye-all+church vaˈlɛtɛ
+la.greetings.hello ˈsalweː
+la.greetings.hello+church ˈsalvɛ
+la.greetings.hello-all salˈweːtɛ
+la.greetings.hello-all+church salˈvɛtɛ
+la.greetings.hi ˈaweː
+la.greetings.hi+church ˈavɛ
+la.greetings.how-are-you kwɪd ˈaɡɪs
+la.greetings.how-are-you+church ˈkwid ˈadʒis
+la.greetings.i-am-fine ˈbɛnɛ ˈwalɛoː
+la.greetings.i-am-fine+church ˈbɛnɛ ˈvalɛɔ
+la.greetings.i-do-not-understand noːn ɪnˈtɛllɛɡoː
+la.greetings.i-do-not-understand+church nɔn inˈtɛlːɛɡɔ
+la.greetings.my-name-is ˈmɪhɪ ˈnoːmɛn ɛst
+la.greetings.my-name-is+church ˈmiki ˈnɔmɛn ɛst
+la.greetings.nice-to-meet-you ˈmɪhɪ pɛrˈɡraːtʊm ɛst teː kɔnwɛˈniːrɛ
+la.greetings.nice-to-meet-you+church ˈmiki pɛrˈɡratum ɛst tɛ kɔnvɛˈnirɛ
+la.greetings.no ˈmɪnɪmeː
+la.greetings.no+church ˈminimɛ
+la.greetings.please ˈkwaɪsoː
+la.greetings.please+church ˈkwɛzɔ
+la.greetings.see-you-later mɔks teː wɪˈdeːboː
+la.greetings.see-you-later+church ˈmɔks tɛ viˈdɛbɔ
+la.greetings.see-you-tomorrow kraːs teː wɪˈdeːboː
+la.greetings.see-you-tomorrow+church ˈkras tɛ viˈdɛbɔ
+la.greetings.sorry meː ˈpaɪnɪtɛt
+la.greetings.sorry+church mɛ ˈpɛnitɛt
+la.greetings.thank-you ˈɡraːtɪaːs ˈtɪbɪ ˈaɡoː
+la.greetings.thank-you+church ˈɡratsias ˈtibi ˈaɡɔ
+la.greetings.thank-you-very-much ˈmaksɪmaːs ˈɡraːtɪaːs ˈtɪbɪ ˈaɡoː
+la.greetings.thank-you-very-much+church ˈmaksimas ˈɡratsias ˈtibi ˈaɡɔ
+la.greetings.welcome ɛkspɛkˈtaːtʊs ˈwɛniːs
+la.greetings.welcome+church ɛkspɛkˈtatus ˈvɛnis
+la.greetings.what-is-your-name kwɔd ˈnoːmɛn ˈtɪbɪ ɛst
+la.greetings.what-is-your-name+church ˈkwɔd ˈnɔmɛn ˈtibi ɛst
+la.greetings.yes ˈɪta ˈweːroː
+la.greetings.yes+church ˈita ˈvɛrɔ
+la.greetings.you-are-welcome lɪˈbɛntɛr
+la.greetings.you-are-welcome+church liˈbɛntɛr
+la.money.bank arɡɛnˈtaːrɪa
+la.money.bank+church ardʒɛnˈtaria
+la.money.buy ˈɛmoː
+la.money.buy+church ˈɛmɔ
+la.money.cheap ˈwiːlɪs
+la.money.cheap+church ˈvilis
+la.money.coin ˈnʊmmʊs
+la.money.coin+church ˈnumːus
+la.money.cost ˈkoːnstoː
+la.money.cost+church ˈkɔnstɔ
+la.money.customer ˈeːmptɔr
+la.money.customer+church ˈɛmptɔr
+la.money.debt ˈdeːbɪtʊm
+la.money.debt+church ˈdɛbitum
+la.money.expensive ˈkaːrʊs
+la.money.expensive+church ˈkarus
+la.money.free ˈɡraːtiːs
+la.money.free+church ˈɡratis
+la.money.gift ˈdoːnʊm
+la.money.gift+church ˈdɔnum
+la.money.how-much ˈkwantiː ˈkoːnstat
+la.money.how-much+church ˈkwanti ˈkɔnstat
+la.money.market ˈfɔrʊm
+la.money.market+church ˈfɔrum
+la.money.money pɛˈkuːnɪa
+la.money.money+church pɛˈkunia
+la.money.pay ˈsɔlwoː
+la.money.pay+church ˈsɔlvɔ
+la.money.poor ˈpaʊpɛr
+la.money.poor+church ˈpaʊpɛr
+la.money.price ˈprɛtɪʊm
+la.money.price+church ˈprɛtsium
+la.money.receipt ˈapɔkʰa
+la.money.receipt+church ˈapɔka
+la.money.rich ˈdiːwɛs
+la.money.rich+church ˈdivɛs
+la.money.save rɛˈpoːnoː
+la.money.save+church rɛˈpɔnɔ
+la.money.sell ˈweːndoː
+la.money.sell+church ˈvɛndɔ
+la.money.seller ˈweːndɪtɔr
+la.money.seller+church ˈvɛnditɔr
+la.money.shop taˈbɛrna
+la.money.shop+church taˈbɛrna
+la.money.spend ɪmˈpɛndoː
+la.money.spend+church imˈpɛndɔ
+la.money.wallet marˈsʊppɪʊm
+la.money.wallet+church marˈsupːium
+la.numbers.angle ˈaŋɡʊlʊs
+la.numbers.angle+church ˈanɡulus
+la.numbers.circle ˈkɪrkʊlʊs
+la.numbers.circle+church ˈtʃirkulus
+la.numbers.count ˈnʊmɛroː
+la.numbers.count+church ˈnumɛrɔ
+la.numbers.divided-by diːˈwiːsʊm pɛr
+la.numbers.divided-by+church diˈvizum pɛr
+la.numbers.double ˈdʊplʊm
+la.numbers.double+church ˈduplum
+la.numbers.equals ˈaɪkwat
+la.numbers.equals+church ˈɛkwat
+la.numbers.even paːr
+la.numbers.even+church ˈpar
+la.numbers.first ˈpriːmʊs
+la.numbers.first+church ˈprimus
+la.numbers.greater-than ˈmajjɔr kwam
+la.numbers.greater-than+church ˈmajɔr kwam
+la.numbers.half diːˈmɪdɪʊm
+la.numbers.half+church diˈmidium
+la.numbers.less-than ˈmɪnɔr kwam
+la.numbers.less-than+church ˈminɔr kwam
+la.numbers.line ˈliːnɛa
+la.numbers.line+church ˈlinɛa
+la.numbers.minus ˈmɪnʊs
+la.numbers.minus+church ˈminus
+la.numbers.n0 ˈzeːrʊm
+la.numbers.n0+church ˈdzɛrum
+la.numbers.n1 ˈuːnʊs
+la.numbers.n1+church ˈunus
+la.numbers.n10 ˈdɛkɛm
+la.numbers.n10+church ˈdɛtʃɛm
+la.numbers.n100 ˈkɛntʊm
+la.numbers.n100+church ˈtʃɛntum
+la.numbers.n1000 ˈmiːllɛ
+la.numbers.n1000+church ˈmilːɛ
+la.numbers.n10000 ˈdɛkɛm ˈmiːlɪa
+la.numbers.n10000+church ˈdɛtʃɛm ˈmilia
+la.numbers.n1000000 ˈdɛkɪeːs kɛnˈteːna ˈmiːlɪa
+la.numbers.n1000000+church ˈdɛtʃiɛs tʃɛnˈtɛna ˈmilia
+la.numbers.n11 ˈuːndɛkɪm
+la.numbers.n11+church ˈundɛtʃim
+la.numbers.n12 dʊˈɔdɛkɪm
+la.numbers.n12+church duˈɔdɛtʃim
+la.numbers.n13 ˈtrɛdɛkɪm
+la.numbers.n13+church ˈtrɛdɛtʃim
+la.numbers.n14 kwattʊˈɔrdɛkɪm
+la.numbers.n14+church kwatːuˈɔrdɛtʃim
+la.numbers.n15 ˈkwiːndɛkɪm
+la.numbers.n15+church ˈkwindɛtʃim
+la.numbers.n16 ˈseːdɛkɪm
+la.numbers.n16+church ˈsɛdɛtʃim
+la.numbers.n17 sɛpˈtɛndɛkɪm
+la.numbers.n17+church sɛpˈtɛndɛtʃim
+la.numbers.n18 dʊɔdeːwiːˈɡɪntiː
+la.numbers.n18+church duɔdɛviˈdʒinti
+la.numbers.n19 uːndeːwiːˈɡɪntiː
+la.numbers.n19+church undɛviˈdʒinti
+la.numbers.n2 ˈdʊɔ
+la.numbers.n2+church ˈduɔ
+la.numbers.n20 wiːˈɡɪntiː
+la.numbers.n20+church viˈdʒinti
+la.numbers.n3 treːs
+la.numbers.n3+church ˈtrɛs
+la.numbers.n30 triːˈɡɪntaː
+la.numbers.n30+church triˈdʒinta
+la.numbers.n4 ˈkwattʊɔr
+la.numbers.n4+church ˈkwatːuɔr
+la.numbers.n40 kwadraːˈɡɪntaː
+la.numbers.n40+church kwadraˈdʒinta
+la.numbers.n5 ˈkwiːŋkwɛ
+la.numbers.n5+church ˈkwinkwɛ
+la.numbers.n50 kwiːŋkwaːˈɡɪntaː
+la.numbers.n50+church kwinkwaˈdʒinta
+la.numbers.n6 sɛks
+la.numbers.n6+church ˈsɛks
+la.numbers.n60 sɛksaːˈɡɪntaː
+la.numbers.n60+church sɛksaˈdʒinta
+la.numbers.n7 ˈsɛptɛm
+la.numbers.n7+church ˈsɛptɛm
+la.numbers.n70 sɛptʊaːˈɡɪntaː
+la.numbers.n70+church sɛptuaˈdʒinta
+la.numbers.n8 ˈɔktoː
+la.numbers.n8+church ˈɔktɔ
+la.numbers.n80 ɔktoːˈɡɪntaː
+la.numbers.n80+church ɔktɔˈdʒinta
+la.numbers.n9 ˈnɔwɛm
+la.numbers.n9+church ˈnɔvɛm
+la.numbers.n90 noːnaːˈɡɪntaː
+la.numbers.n90+church nɔnaˈdʒinta
+la.numbers.number ˈnʊmɛrʊs
+la.numbers.number+church ˈnumɛrus
+la.numbers.odd ˈɪmpaːr
+la.numbers.odd+church ˈimpar
+la.numbers.percent proː ˈkɛntʊm
+la.numbers.percent+church prɔ ˈtʃɛntum
+la.numbers.plus ɛt
+la.numbers.plus+church ɛt
+la.numbers.quarter ˈkwaːrta pars
+la.numbers.quarter+church ˈkwarta ˈpars
+la.numbers.second sɛˈkʊndʊs
+la.numbers.second+church sɛˈkundus
+la.numbers.square kwaˈdraːtʊm
+la.numbers.square+church kwaˈdratum
+la.numbers.sum ˈsʊmma
+la.numbers.sum+church ˈsumːa
+la.numbers.third ˈtɛrtɪʊs
+la.numbers.third+church ˈtɛrtsius
+la.numbers.times mʊltɪplɪˈkaːtʊm pɛr
+la.numbers.times+church multipliˈkatum pɛr
+la.numbers.triangle trɪˈaŋɡʊlʊm
+la.numbers.triangle+church triˈanɡulum
+la.pronouns.everyone ˈɔmneːs
+la.pronouns.everyone+church ˈɔmnɛs
+la.pronouns.he ɪs
+la.pronouns.he+church ˈis
+la.pronouns.his ˈɛjjʊs
+la.pronouns.his+church ˈɛjus
+la.pronouns.i ˈɛɡɔ
+la.pronouns.i+church ˈɛɡɔ
+la.pronouns.it ɪd
+la.pronouns.it+church ˈid
+la.pronouns.madam ˈdɔmɪna
+la.pronouns.madam+church ˈdɔmina
+la.pronouns.my ˈmɛʊs
+la.pronouns.my+church ˈmɛus
+la.pronouns.nobody ˈneːmoː
+la.pronouns.nobody+church ˈnɛmɔ
+la.pronouns.our ˈnɔstɛr
+la.pronouns.our+church ˈnɔstɛr
+la.pronouns.she ˈɛa
+la.pronouns.she+church ˈɛa
+la.pronouns.sir ˈdɔmɪnɛ
+la.pronouns.sir+church ˈdɔminɛ
+la.pronouns.someone ˈalɪkwɪs
+la.pronouns.someone+church ˈalikwis
+la.pronouns.that ˈɪllɛ
+la.pronouns.that+church ˈilːɛ
+la.pronouns.their ɛˈoːrʊm
+la.pronouns.their+church ɛˈɔrum
+la.pronouns.they ˈɛiː
+la.pronouns.they+church ˈɛi
+la.pronouns.they-women ˈɛaɪ
+la.pronouns.they-women+church ˈɛɛ
+la.pronouns.this hɪk
+la.pronouns.this+church ˈik
+la.pronouns.we noːs
+la.pronouns.we+church nɔs
+la.pronouns.what kwɪd
+la.pronouns.what+church ˈkwid
+la.pronouns.who kwɪs
+la.pronouns.who+church ˈkwis
+la.pronouns.you tuː
+la.pronouns.you+church ˈtu
+la.pronouns.you-all woːs
+la.pronouns.you-all+church vɔs
+la.pronouns.your ˈtʊʊs
+la.pronouns.your+church ˈtuus
+la.pronouns.your-all ˈwɛstɛr
+la.pronouns.your-all+church ˈvɛstɛr
+la.time.april aˈpriːlɪs
+la.time.april+church aˈprilis
+la.time.august aʊˈɡʊstʊs
+la.time.august+church aʊˈɡustus
+la.time.day ˈdɪeːs
+la.time.day+church ˈdiɛs
+la.time.december dɛˈkɛmbɛr
+la.time.december+church dɛˈtʃɛmbɛr
+la.time.every-day kɔtˈtiːdɪeː
+la.time.every-day+church kɔtˈtidiɛ
+la.time.every-year kwɔˈtanniːs
+la.time.every-year+church kwɔˈtanːis
+la.time.february fɛbrʊˈaːrɪʊs
+la.time.february+church fɛbruˈarius
+la.time.friday ˈdɪeːs ˈwɛnɛrɪs
+la.time.friday+church ˈdiɛs ˈvɛnɛris
+la.time.january jaːnʊˈaːrɪʊs
+la.time.january+church januˈarius
+la.time.july ˈjuːlɪʊs
+la.time.july+church ˈjulius
+la.time.june ˈjuːnɪʊs
+la.time.june+church ˈjunius
+la.time.last-month sʊpɛrɪˈoːrɛ ˈmeːnsɛ
+la.time.last-month+church supɛriˈɔrɛ ˈmɛnsɛ
+la.time.last-week sʊpɛrɪˈoːrɛ hɛbˈdɔmadɛ
+la.time.last-week+church supɛriˈɔrɛ ɛbˈdɔmadɛ
+la.time.last-year sʊpɛrɪˈoːrɛ ˈannoː
+la.time.last-year+church supɛriˈɔrɛ ˈanːɔ
+la.time.march ˈmaːrtɪʊs
+la.time.march+church ˈmartsius
+la.time.may ˈmaːjʊs
+la.time.may+church ˈmajus
+la.time.monday ˈdɪeːs ˈluːnaɪ
+la.time.monday+church ˈdiɛs ˈlunɛ
+la.time.month ˈmeːnsɪs
+la.time.month+church ˈmɛnsis
+la.time.morning ˈmaːnɛ
+la.time.morning+church ˈmanɛ
+la.time.next-month ˈprɔksɪmoː ˈmeːnsɛ
+la.time.next-month+church ˈprɔksimɔ ˈmɛnsɛ
+la.time.next-week ˈprɔksɪmaː hɛbˈdɔmadɛ
+la.time.next-week+church ˈprɔksima ɛbˈdɔmadɛ
+la.time.next-year ˈprɔksɪmoː ˈannoː
+la.time.next-year+church ˈprɔksimɔ ˈanːɔ
+la.time.night nɔks
+la.time.night+church ˈnɔks
+la.time.november nɔˈwɛmbɛr
+la.time.november+church nɔˈvɛmbɛr
+la.time.now nʊŋk
+la.time.now+church ˈnunk
+la.time.october ɔkˈtoːbɛr
+la.time.october+church ɔkˈtɔbɛr
+la.time.saturday ˈdɪeːs saːˈtʊrniː
+la.time.saturday+church ˈdiɛs saˈturni
+la.time.september sɛpˈtɛmbɛr
+la.time.september+church sɛpˈtɛmbɛr
+la.time.sunday ˈdɪeːs ˈsoːlɪs
+la.time.sunday+church ˈdiɛs ˈsɔlis
+la.time.this-month hoːk ˈmeːnsɛ
+la.time.this-month+church ˈɔk ˈmɛnsɛ
+la.time.this-week haːk hɛbˈdɔmadɛ
+la.time.this-week+church ˈak ɛbˈdɔmadɛ
+la.time.this-year hoːk ˈannoː
+la.time.this-year+church ˈɔk ˈanːɔ
+la.time.thursday ˈdɪeːs ˈjɔwɪs
+la.time.thursday+church ˈdiɛs ˈjɔvis
+la.time.today ˈhɔdɪeː
+la.time.today+church ˈɔdiɛ
+la.time.tomorrow kraːs
+la.time.tomorrow+church ˈkras
+la.time.tuesday ˈdɪeːs ˈmaːrtɪs
+la.time.tuesday+church ˈdiɛs ˈmartis
+la.time.wednesday ˈdɪeːs mɛrˈkʊrɪiː
+la.time.wednesday+church ˈdiɛs mɛrˈkurii
+la.time.week ˈhɛbdɔmas
+la.time.week+church ˈɛbdɔmas
+la.time.year ˈannʊs
+la.time.year+church ˈanːus
+la.time.yesterday ˈhɛriː
+la.time.yesterday+church ˈɛri
+la.weapons.armor loːˈriːka
+la.weapons.armor+church lɔˈrika
+la.weapons.arrow saˈɡɪtta
+la.weapons.arrow+church saˈdʒitːa
+la.weapons.axe sɛˈkuːrɪs
+la.weapons.axe+church sɛˈkuris
+la.weapons.blade ˈlaːmɪna
+la.weapons.blade+church ˈlamina
+la.weapons.bomb pʏˈrɔbɔlʊs
+la.weapons.bomb+church piˈrɔbɔlus
+la.weapons.bow ˈarkʊs
+la.weapons.bow+church ˈarkus
+la.weapons.bullet ɡlaːns
+la.weapons.bullet+church ˈɡlans
+la.weapons.cannon tɔrˈmɛntʊm
+la.weapons.cannon+church tɔrˈmɛntum
+la.weapons.club ˈklaːwa
+la.weapons.club+church ˈklava
+la.weapons.crossbow arkʊbalˈlɪsta
+la.weapons.crossbow+church arkubalˈlista
+la.weapons.dagger ˈpuːɡɪoː
+la.weapons.dagger+church ˈpudʒiɔ
+la.weapons.firearm sklɔˈpeːtʊm
+la.weapons.firearm+church sklɔˈpɛtum
+la.weapons.grenade pʏˈrɔbɔlʊs manʊˈaːlɪs
+la.weapons.grenade+church piˈrɔbɔlus manuˈalis
+la.weapons.gunpowder ˈpʊlwɪs ˈpʏrɪʊs
+la.weapons.gunpowder+church ˈpulvis ˈpirius
+la.weapons.helmet ˈɡalɛa
+la.weapons.helmet+church ˈɡalɛa
+la.weapons.knife ˈkʊltɛr
+la.weapons.knife+church ˈkultɛr
+la.weapons.machine-gun pɔˈlʏbɔlʊm
+la.weapons.machine-gun+church pɔˈlibɔlum
+la.weapons.pistol manʊbalˈlɪstʊla
+la.weapons.pistol+church manubalˈlistula
+la.weapons.shield ˈskuːtʊm
+la.weapons.shield+church ˈskutum
+la.weapons.sling ˈfʊnda
+la.weapons.sling+church ˈfunda
+la.weapons.spear ˈhasta
+la.weapons.spear+church ˈasta
+la.weapons.sword ˈɡladɪʊs
+la.weapons.sword+church ˈɡladius
+la.weapons.weapon ˈarma
+la.weapons.weapon+church ˈarma
+la.weapons.whip flaˈɡɛllʊm
+la.weapons.whip+church flaˈdʒɛlːum

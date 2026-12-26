@@ -1,0 +1,134 @@
+belt k11 | White and gray | Branca e cinza | 11 | #ffffff #8a8a8a
+  throws 1 1
+  holds 1
+  enter rei ritsu-rei za-rei seiza chokuritsu thirty hands ukemi ushiro-ukemi yoko-ukemi sensei
+  prog Ritsu-rei and za-rei | Ritsu-rei e za-rei
+  prog Ushiro-ukemi and yoko-ukemi, starting from the ground | Ushiro-ukemi e yoko-ukemi, a partir de deitado
+  prog 1 throw from the 1st kyo | 1 projeção do 1º kyô
+  prog 1 hold | 1 imobilização
+
+belt k10 | Gray | Cinza | 10 | #8a8a8a
+  throws 1 2
+  holds 2
+  enter numbers.n1 numbers.n2 numbers.n3 numbers.n4 numbers.n5 numbers.n6 numbers.n7 numbers.n8 numbers.n9 numbers.n10 zenpo-kaiten-ukemi mae-ukemi tatami judogi kano
+  prog Yoko-ukemi crouching and standing | Yoko-ukemi agachado e em pé
+  prog Zenpo-kaiten-ukemi | Zempo-kaiten-ukemi
+  prog 2 throws from the 1st kyo | 2 projeções do 1º kyô
+  prog 2 holds | 2 imobilizações
+  prog Counting from 1 to 10 | Contagem de 1 a 10
+  prog Who Jigoro Kano was | Quem foi Jigoro Kano
+
+belt k9 | Gray and blue | Cinza e azul | 9 | #8a8a8a #1f5fbf
+  throws 1 3
+  holds 3
+  enter kumi-kata naka-sode naka-eri hikite tsurite mate hajime sore-made sonomama kiotsuke kodokan
+  prog Ways of gripping (kumi-kata) | Formas de pegada (kumi-kata)
+  prog The three ukemi while moving | Os três ukemi em movimento
+  prog 3 throws from the 1st kyo | 3 projeções do 1º kyô
+  prog 3 holds | 3 imobilizações
+  prog Commands: mate, hajime, soremade, sonomama, kiotsuke | Comandos: mate, hajime, sore-made, sonomama, kiotsuke
+  prog What the Kodokan is | O que é o Kodokan
+
+belt k8 | Blue | Azul | 8 | #1f5fbf
+  throws 1 4
+  holds 3
+  enter kuzushi mae-kuzushi ushiro-kuzushi migi-kuzushi hidari-kuzushi renraku-henka-waza renzoku-waza judogi uwagi shitabaki obi eri sode sode-guchi suso zori close y1882 jujutsu
+  prog Ways of breaking the balance (kuzushi) | Formas de desequilíbrio (kuzushi)
+  prog 1 sequence of throws (renraku) | 1 sequência de golpes (renraku)
+  prog 4 throws from the 1st kyo | 4 projeções do 1º kyô
+  prog 3 holds | 3 imobilizações
+  prog 2 turnovers with uke face down | 2 viradas com uke de bruços
+  prog Parts of the judogi and how to tie the belt | Peças do judogui e amarração da faixa
+  prog Founding of the Kodokan and origin in jujutsu | Fundação do Kodokan e origem no ju-jutsu
+
+belt k7 | Blue and yellow | Azul e amarela | 7 | #1f5fbf #f2cf1d
+  throws 1 5
+  holds 4
+  enter belt11 belt10 belt9 belt8 belt7 belt6 belt5 belt4 belt3 belt2 belt1 d1 d6 d9 kaeshi-waza shisei shizen-hontai migi-shizentai hidari-shizentai jigo-hontai migi-jigotai hidari-jigotai uchi-komi randori dojo shiai shiai-jo born
+  prog Order of the belts | Ordem das faixas
+  prog 2 sequences and 1 counter (kaeshi) | 2 sequências e 1 contragolpe (kaeshi)
+  prog 5 throws from the 1st kyo | 5 projeções do 1º kyô
+  prog 4 holds | 4 imobilizações
+  prog 2 turnovers with uke face down | 2 viradas com uke de bruços
+  prog Postures (shisei) | Posturas (shisei)
+  prog Uchikomi, randori, shiai, dojo, shiai-jo | Uchi-komi, randori, shiai, dojô, shiai-jô
+  prog Birth of Jigoro Kano | Nascimento de Jigoro Kano
+
+belt k6 | Yellow | Amarela | 6 | #f2cf1d
+  throws 1 6
+  holds 5
+  enter ayumi-ashi tsugi-ashi suri-ashi shintai fusegi tori uke died
+  prog 3 sequences and 2 counters | 3 sequências e 2 contragolpes
+  prog 6 throws from the 1st kyo | 6 projeções do 1º kyô
+  prog 5 holds | 5 imobilizações
+  prog 3 turnovers with uke face down | 3 viradas com uke de bruços
+  prog Moving: ayumi-ashi and tsugi-ashi | Deslocamentos: ayumi-ashi e tsugi-ashi
+  prog Defense with the legs on the ground (fusegi) | Defesa com as pernas no solo (fusegi)
+  prog Tori and uke | Tori e uke
+  prog Death of Jigoro Kano | Morte de Jigoro Kano
+
+belt k5 | Yellow and orange | Amarela e laranja | 5 | #f2cf1d #ee7a1a
+  throws 1 8
+  holds 6
+  groups 1
+  enter tai-sabaki tachi-waza ne-waza judo ju do seiryoku-zenyo jita-kyoei br54
+  prog 4 sequences and 3 counters | 4 sequências e 3 contragolpes
+  prog The whole 1st kyo | Todo o 1º kyô
+  prog 6 holds | 6 imobilizações
+  prog 4 turnovers with uke face down | 4 viradas com uke de bruços
+  prog Dodging (tai-sabaki) | Esquiva (tai-sabaki)
+  prog Defense against standing techniques | Defesa contra técnicas em pé
+  prog Meaning of judo | Significado de judô
+  prog Seiryoku-zenyo and jita-kyoei | Seiryoku-zenyo e jita-kyoei
+  prog First Brazilian Championship | 1º Campeonato Brasileiro
+
+belt k4 | Orange | Laranja | 4 | #ee7a1a
+  throws 2 8
+  holds 7
+  groups 2
+  kyos 2
+  enter kuzushi tsukuri kake ukemi happo-no-kuzushi mae-kuzushi ushiro-kuzushi migi-kuzushi hidari-kuzushi migi-mae-sumi-kuzushi hidari-mae-sumi-kuzushi migi-ushiro-sumi-kuzushi hidari-ushiro-sumi-kuzushi nogare-kata oly64 oly72
+  prog 5 sequences and 4 counters | 5 sequências e 4 contragolpes
+  prog The whole 2nd kyo | Todo o 2º kyô
+  prog 7 holds | 7 imobilizações
+  prog 5 turnovers with uke face down | 5 viradas com uke de bruços
+  prog Phases of a throw: kuzushi (eight directions), tsukuri, kake | Fases do golpe: kuzushi (oito direções), tsukuri, kake
+  prog Escapes from holds (nogare-kata) | Saídas de imobilização (nogare-kata)
+  prog Judo at the Olympics | Judô nas Olimpíadas
+
+belt k3 | Green | Verde | 3 | #1f8a4c
+  throws 3 8
+  holds 8
+  groups 3
+  kyos 3
+  ground
+  series uki-otoshi ippon-seoi-nage kata-guruma
+  enter nage-no-kata series kata randori world56 rio
+  prog 6 sequences and 5 counters | 6 sequências e 5 contragolpes
+  prog The whole 3rd kyo | Todo o 3º kyô
+  prog 8 holds | 8 imobilizações
+  prog 6 turnovers or escapes on the ground | 6 viradas ou saídas no solo
+  prog 1 guard pass | 1 passagem de guarda
+  prog Nage-no-kata: the te-waza series | Nage-no-kata: série de te-waza
+  prog Randori, kata and shiai | Randori, kata e shiai
+  prog World Championships | Campeonatos mundiais
+  extra Kesa-gatame in 3 forms | Kesa-gatame em 3 formas
+  extra Sukui-nage in 2 forms | Sukui-nage em 2 formas
+  extra Escapes from holds, guard pass and reversal | Saídas de imobilização, passagem de guarda e inversão
+  extra Chokes and armlocks | Estrangulamentos e chaves de braço
+
+belt k2 | Purple | Roxa | 2 | #6b3fa0
+  throws 4 8
+  holds 9
+  groups 4
+  kyos 4
+  series uki-goshi harai-goshi tsuri-komi-goshi
+  enter tachi-waza ne-waza nage-waza katame-waza atemi-waza te-waza koshi-waza ashi-waza ma-sutemi-waza yoko-sutemi-waza osaekomi-waza shime-waza kansetsu-waza hadaka-jime okuri-eri-jime kataha-jime nami-juji-jime gyaku-juji-jime kata-juji-jime sankaku-jime sode-guruma-jime ude-garami ude-hishigi-juji-gatame ude-gatame hiza-gatame waki-gatame hara-gatame sankaku-gatame osaekomi toketa yoshi ippon waza-ari yuko waza-ari-awasete-ippon shido hansoku-make shidos s20 s10 s5
+  prog 7 sequences and 6 counters | 7 sequências e 6 contragolpes
+  prog The whole 4th kyo | Todo o 4º kyô
+  prog 9 holds | 9 imobilizações
+  prog 2 chokes and 2 elbow locks | 2 estrangulamentos e 2 chaves de cotovelo
+  prog 4 turnovers with uke face down | 4 viradas com uke de bruços
+  prog 2 guard passes with a finish | 2 passagens de guarda com finalização
+  prog Nage-no-kata: the koshi-waza series | Nage-no-kata: série de koshi-waza
+  prog Classification: nage-waza, katame-waza, atemi-waza | Classificação: nage-waza, katame-waza, atemi-waza
